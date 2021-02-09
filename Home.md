@@ -1,3 +1,10 @@
 # GeospatialEngineeringBIM Home
 
 Dieses Projekt bündelt die verschiedenen Arbeiten der HTW Dresden zum Thema GIS-BIM-Integration
+
+Folgende Projekte sind enthalten:
+
+- Revit-Plugin City2BIM
+- BIMGISInteropLibs
+- City2IFC
+
