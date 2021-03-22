@@ -2,8 +2,8 @@
 Welcome to the pages of the standalone software **IFCTerrain** of the HTW Dresden!
 
 ## User documentation
-This document provides description and explains the functionality of the IFCTerrain software tool. The main purpose of IFCTerrain is transforming terrain models of different data formats into IFC (Industry Foundation Classes), which is the common open data exchange format in BIM (Building Information Modeling).
-
-
+The [User documentatation](IfcTerrain/User-documentation) provides: description and explains the functionality of the IFCTerrain software tool.
 
 ## Developer documentation
+
+The [Developer documentation](IfcTerrain/Developer-documentation) provides important information from the developer's point of view.
