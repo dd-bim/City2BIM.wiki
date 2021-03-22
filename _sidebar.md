@@ -10,7 +10,7 @@
     - [IFC schema](IFCTerrain/02_01_IFCScheme)
     - [IFC shape representation](IFCTerrain/02_02_IFCTerrainModels)
     - [IFCTerrain GUI](IFCTerrain/02_03_IFCTerrainGUI)
-    - [Level of Georeferencing](FCTerrain/02_04_LoGeoRef)
+    - [Level of Georeferencing](IFCTerrain/02_04_LoGeoRef)
     - [Metadata](IFCTerrain/02_05_Metadata)
     - [IFCTerrain Command](IFCTerrain/02_06_IFCTerrainCommand)
   - [Developer documentation](IFCTerrain/03_developer-documentation)
