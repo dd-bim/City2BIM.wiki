@@ -13,7 +13,7 @@ We already support in this version:
 - the export of: 
   - STEP Physical File (SPF) (*.ifc)
   - Extensible Markup Language (XML) (*.ifcXML) ([Documentation - buildingSMART](https://technical.buildingsmart.org/standards/ifc/ifc-formats/)) (ISO 10303-28:2007)
-- support shape representation (more information [here](02_02_IFCTerrainModels)): 
+- support shape representation (more information [here](IFCTerrain/Terrain-Models)): 
   - IFC**G**eometric**C**urve**S**et (GCS) 
   - IFC**S**hell**B**ased**S**urface**M**odel (SBSM) 
 
@@ -26,7 +26,7 @@ We support the official version of IFC4 ADD2, which can be read here: [IFC 4 ADD
 In this version we <u>add</u> the support of:
 
 - the export of: **IFCGeographicElement** ([Documentation - buildingSMART](https://standards.buildingsmart.org/MVD/RELEASE/IFC4/ADD2_TC1/RV1_2/HTML/schema/ifcproductextension/lexical/ifcgeographicelement.htm))
-- support shape representation (more information [here](02_02_IFCTerrainModels)): IFC**T**riangulated**F**ace**S**et (TFS)
+- support shape representation (more information [here](IFCTerrain/Terrain-Models)): IFC**T**riangulated**F**ace**S**et (TFS)
 
 
 
