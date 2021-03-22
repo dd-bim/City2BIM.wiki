@@ -1,0 +1,105 @@
+# IFCTerrain Command
+
+As an **alternative** to the graphical user interface, it is possible to use the IFCTerrainCommand.exe for generating terrain models in IFC format.  For that, **a *.json file is required**, that contains the information that  is required to run the application. You can use this for *batch processing*!
+
+[TOC]
+
+## JSON-Settings
+
+The json attributes to convert a dtm are listed below. These are divided into: **file unspecific** and **file specific attributes**.
+
+Keep in mind!: Upper and lower case must be observed!
+
+### Attributes (file unspecific)
+
+| attribute           | value range                                    | description                                                  |
+| ------------------- | ---------------------------------------------- | ------------------------------------------------------------ |
+| fileName            | valid file path string                         | Path and filename of the input file                          |
+| fileType            | LandXML; CityGML; DXF; REB; Grid; OUT [string] | File format of the input file                                |
+| is3D                | true; false                                    | Describes whether the generated terrain model should be 3-dimensional or not |
+| minDist             | double                                         | Sets the minimum distance between nodes in the terrain model |
+| destFileName        | valid file path string                         | Path and filename of the output file                         |
+| projectName         | string                                         | The project name in the output IFC file                      |
+| editorsFamilyName   | string                                         | The editors family name in the output IFC file               |
+| editorsGivenName    | string                                         | The editors given name in the output IFC file                |
+| editorsOrganisation | string                                         | The editors organization name in the output IFC file         |
+| outIFCType          | IFC2x3; IFC4                                   | Sets the IFC version of the output file                      |
+| outFileType         | Step; XML                                      | Sets the file format of the output file                      |
+| surfaceType         | GCS; SBSM; TFS                                 | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
+| geoElement          | true; false                                    | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
+| customOrigin        | true; false                                    | Describes whether the project coordinate origin should  be set to the user defined position or not. If this is not the case, the following three lines are not necessary! |
+| xOrigin             | double                                         | The x component of the custom origin                         |
+| yOrigin             | double                                         | The y component of the custom origin                         |
+| zOrigin             | double                                         | The z component of the custom origin                         |
+| gridSize            | integer                                        | The distance between points in the *grid input file*         |
+
+
+
+### Attributes (file specific)
+
+The attributes of the respective file format are to be added. (All other attributes can be omitted)
+
+#### Drawing Interchange File Format (DXF)
+
+| attribute | vale range  | description                                                  |
+| --------- | ----------- | ------------------------------------------------------------ |
+| layer     | string      | Name of the layer that contains terrain information in an input DXF file |
+| isTin     | true; false | Describes whether an input DXF file contains tin information (faces) or not |
+
+
+
+#### REB (DA45, DA49, DA58)
+
+| attribute | vale range | description                                             |
+| --------- | ---------- | ------------------------------------------------------- |
+| horizon   | integer    | Number of the horizon that contains terrain information |
+
+
+
+#### GRAFBAT (GEOgraf A³)
+
+| attribute       | vale range  | description                                                  |
+| --------------- | ----------- | ------------------------------------------------------------ |
+| isTin           | true; false | Decides whether the processing should be done via Points & Lines (=false) or Faces (=true). |
+| onlyTypes       | true; false | Decides whether all types (=false) or only selected ones (=true) are to be used. If filtering is to be used, the entry must be made via  "layer". |
+| layer           | string      | Designation of the types. Separation via: "/" ";" "," permissible |
+| onlyHorizon     | true; false | Decides whether all horizons (=false) or only selected ones (=true)  are to be used. If filtering is to be used, the entry must be made via  "horizonFilter". |
+| horizonFilter   | string      | Input only if "onlyHorizon" is true. Designation of specific horizons. Separation via: "/" ";" "," permissible |
+| ignPos          | true; false | Decides whether the status code for the location position should be ignored (=true). |
+| ignHeight       | true; false | Decides whether the status code for the height position should be ignored (=true). |
+| breakline       | true; false | Decides whether break edges are to be processed (true). If this is not the case, the following line is not necessary! |
+| breakline_layer | string      | Name of the layer that contains the breakline. (only one layer is allowed) |
+
+
+
+#### OGC - PostGIS
+
+| attribute        | value range | description                                                  |
+| ---------------- | ----------- | ------------------------------------------------------------ |
+| host             | string      | Link to the host database                                    |
+| port             | integer     | Specifying the port for the database connection              |
+| user             | string      | Specification of the user name for authentication with the database |
+| password         | string      | Specification of the password for authentication with the database |
+| database         | string      | Target database                                              |
+| schema           | string      | Target schema                                                |
+| tin_table        | string      | Specify the table that contains the TIN                      |
+| tin_column       | string      | Specify the column that contains the *geometry* of the TIN   |
+| tinid_column     | sting       | Specify the column that contains the *ID* of the TIN         |
+| tin_id           | integer     | Specification of a TIN ID to be read out                     |
+| breakline        | true; false | Decides whether break edges are to be processed (true).  If this is not the case, the following lines are not necessary! |
+| breakline_table  | string      | Specify the table that contains the geometry of the break lines |
+| breakline_column | string      | Specify the column that contains the geometry of the break lines |
+| breakline_tin_id | string      | Specify the column that contains the TIN ID  !Not to be confused with "tin_id". |
+
+
+
+## ~~Testing software for developer~~ [not up to date]
+
+The windows-batch program is a executive testing software. It reads from the ``IFCTerrainTestData``the config data (``IFCTerrainTestData/ 99_JSON``) and is exporting the results of the test data to the export folder (``IFCTerrainTestData/ 00_Export``). This folder will be opened automatically. It creates test IFC-data for:
+
+- [x] TIN (LandXML, CityGML)
+- [x] CAD (DXF)
+- [x] GRID (XYZ)
+- [x] REB (DA45, DA49, DA58)
+- [x] GEOgraf (OUT)
+- [ ] ~~Database (PostGIS)~~ (currently not available) 
