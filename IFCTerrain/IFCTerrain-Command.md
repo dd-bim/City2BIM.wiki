@@ -1,8 +1,6 @@
-# IFCTerrain Command
-
 As an **alternative** to the graphical user interface, it is possible to use the IFCTerrainCommand.exe for generating terrain models in IFC format.  For that, **a *.json file is required**, that contains the information that  is required to run the application. You can use this for *batch processing*!
 
-[TOC]
+[[_TOC_]]
 
 ## JSON-Settings
 

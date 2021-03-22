@@ -1,6 +1,4 @@
-# Level of Georeferencing
-
-[TOC]
+[[_TOC_]]
 
 ## General
 

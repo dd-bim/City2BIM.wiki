@@ -1,6 +1,4 @@
-# Metadata
-
-[TOC]
+[[_TOC_]]
 
 ## IFC project settings
 

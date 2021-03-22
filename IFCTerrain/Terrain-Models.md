@@ -1,10 +1,6 @@
-# Terrain Models
 The IFC data format provides multiple ways to store terrain information. The following subsections contain explanations for these terrain model concepts in IFC, that are supported by IFCTerrain.
 
------
-
-[TOC]
------
+[[_TOC_]]
 
 ## Overview
 
