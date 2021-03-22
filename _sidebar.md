@@ -5,5 +5,5 @@
   - [Entwickler Dokumentation](/Revit-Plugin/Entwickler-Dokumentation)
 - [**BIMGISInteropLibs**](/BIMGISInteropLibs/BIMGIS-InteropLibs)
 - [Standalone Software **IFCTerrain**](/IFCTerrain)
-  - [Anwender Dokumentation](/IFCTerrain#user-documentation)
-  - [Enwickler Dokumentation](/IFCTerrain#developer-documentation)
+  - [Anwender Dokumentation](/IFCTerrain/User-documentation)
+  - [Enwickler Dokumentation](/IFCTerrain/developer-documentation)
