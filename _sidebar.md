@@ -6,7 +6,7 @@
 - [**BIMGISInteropLibs**](/BIMGISInteropLibs/BIMGIS-InteropLibs)
 - [Standalone Software **IFCTerrain**](IFCTerrain/01_MainP)
   - [User documentation](/IFCTerrain/User-documentation)
-    - [Use cases](02_00_UseCases)
+    - [Use cases](IFCTerrain/02_00_UseCases)
     - [IFC schema](IFCTerrain/02_01_IFCScheme)
     - [IFC shape representation](IFCTerrain/02_02_IFCTerrainModels)
     - [IFCTerrain GUI](IFCTerrain/02_03_IFCTerrainGUI)
