@@ -2,7 +2,7 @@ The IFCTerrainGUI application is for inexperienced users who have not worked wit
 
 [[_TOC_]]
 
-![IfcTerrain Main Window](Resources/IFCTerrainGUI_overview.png)
+![IfcTerrain Main Window](Resources/IFCTerrainGUI_overview.PNG)
 
 
 
@@ -66,7 +66,7 @@ In the tool you can **navigate via the different tabs** which data format you wa
 
 XML-files, mainly used in GIS context.
 
-![TIN import](Resources/IFCTerrain_XML.png)
+![TIN import](Resources/IFCTerrain_XML.PNG)
 
 - **Choose** between *LandXML* and *CityGML* after "Read 'LandXML/ CityGML file'".
 
@@ -95,7 +95,7 @@ Vector format, mainly used in CAD context.
 
 "Datenarten" - format, raster - format which contains layers
 
-![REB import](Resources/IFCTerrain_REB.png)
+![REB import](Resources/IFCTerrain_REB.PNG)
 
 - **Open** the file
 - **Select** the horizon in which the terrain data is stored 
@@ -107,7 +107,7 @@ Vector format, mainly used in CAD context.
 
 **Grid**, specifically an elevation grid consisting of points and a regular size of the grid "tiles" (simple .xyz data format)
 
-![Grid import](Resources/IFCTerrain_GRID.png)
+![Grid import](Resources/IFCTerrain_GRID.PNG)
 
 - **Open** the grid file (you may have to distinguish between: *.xyz and *.txt when opening)
 - *Input* (default = 1 m) grid size
@@ -120,7 +120,7 @@ Vector format, mainly used in CAD context.
 Project exchange format (*.out). Mainly used in GEOgraf A³ for project exchange. (Version independent!)
 The official documentation can be found [here](https://vps2.hhk.de/geograf/Hilfe/GEOgraf/Anhang/Formatdokumentation/GRAFBAT_Format/GRAFBAT_Format.htm). (Only formatting according to this documentation is supported!)
 
-![OUT import](Resources/IFCTerrain_Grafbat.png)
+![OUT import](Resources/IFCTerrain_Grafbat.PNG)
 
 - **Open** the *.out - file!
 
@@ -144,7 +144,7 @@ The official documentation can be found [here](https://vps2.hhk.de/geograf/Hilfe
 
 Database - connection to an object-relational database and the PostGIS essay. (Other database types are not supported!)
 
-![PostGIS Import](Resources/IFCTerrain_PostGIS.png)
+![PostGIS Import](Resources/IFCTerrain_PostGIS.PNG)
 
 - **Input** user information & database information to connect and query a DTM
 - An account is required that can send a SELECT command for an existing PostGIS database. 
@@ -188,9 +188,9 @@ Under export settings, the user can customize the IFC file that will be generate
 
 ### **IFC Version**
 
-You can read all the necessary information [here](02_01_IfcScheme).
+You can read all the necessary information [here](IFCTerrain/IFC-Schema).
 
-![IfcVersion](Resources/IFCTerrain_version.png)
+![IfcVersion](Resources/IFCTerrain_version.PNG)
 
 - **Select** a version
 - *Check* select the desired export settings, such as
@@ -201,9 +201,9 @@ You can read all the necessary information [here](02_01_IfcScheme).
 
 ### **Shape representation**
 
-You can read all the necessary information [here](02_02_IFCTerrainModels).
+You can read all the necessary information [here](IFCTerrain/Terrain-Models).
 
-![IfcShape](Resources/IFCTerrain_shape.png)
+![IfcShape](Resources/IFCTerrain_shape.PNG)
 
 - **Select** a shape (select a version first)
 
@@ -219,9 +219,9 @@ You can read all the necessary information [here](02_02_IFCTerrainModels).
 
 ### **Level of Georeferencing**
 
-You can read all the the necessary information [here](02_04_LoGeoRef).
+You can read all the the necessary information [here](IFCTerrain/Level-of-Georeferencing).
 
-![LoGeoRef](Resources/IFCTerrain_LoGeoRef.png)
+![LoGeoRef](Resources/IFCTerrain_LoGeoRef.PNG)
 
 - **Select** LoGeoRef (30, 40 or 50)
 - *Do* your settings - as need!
@@ -231,7 +231,7 @@ You can read all the the necessary information [here](02_04_LoGeoRef).
 
 ### **Metadata**
 
-There is also a support of metadata stored directly in the IFC file or in a separate file (JSON). This can be read [here](02_05_Metadata).
+There is also a support of metadata stored directly in the IFC file or in a separate file (JSON). This can be read [here](IFCTerrain/Metadata).
 
 You can do the following inputs:
 
@@ -251,7 +251,7 @@ You can do the following inputs:
 
 ### **JSON settings**
 
-Each conversion writes a config file (as JSON file) that can be reused by [IFCTerrainCommand](02_06_IFCTerrainCommand).
+Each conversion writes a config file (as JSON file) that can be reused by [IFCTerrainCommand](IFCTerrain/IFCTerrain-Command).
 
 The config file will be written in the same location as the ifc file. The naming scheme is as follows:
 
