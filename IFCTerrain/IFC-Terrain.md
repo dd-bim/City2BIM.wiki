@@ -3,11 +3,11 @@ Welcome to the pages of the standalone software **IFCTerrain** of the HTW Dresde
 ## User documentation
 The user documentation provides: 
 
-- explanations of the *possible [use cases](Use-Cases)*
+- explanations of the *possible [use cases](IFCTerrain/Use-Cases)*
 
-- essential basics to the supported **[IFC scheme](IFC-Schema)**, **[IFC entities](Terrain-Models)**, **[Georeferencing](Level-of-Georeferencing), [Metadata](Metadata)**
+- essential basics to the supported **[IFC scheme](IFCTerrain/IFC-Schema)**, **[IFC entities](IFCTerrain/Terrain-Models)**, **[Georeferencing](IFCTerrain/Level-of-Georeferencing), [Metadata](IFCTerrain/Metadata)**
 
-- descriptions for handling the **[Graphical User Interface (GUI)](IFCTerrain-GUI)** or use of **[Batch](IFCTerrain-Command)**
+- descriptions for handling the **[Graphical User Interface (GUI)](IFCTerrain/IFCTerrain-GUI)** or use of **[Batch](IFCTerrain/IFCTerrain-Command)**
 
   
 
