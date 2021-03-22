@@ -1,5 +1,3 @@
-# IFC Schema
-
 The following IFC schemas are supported by IFCTerrain. Here you get essential information related to the used schemas.
 
 The main documentation of the IFC schema documentation can be found here: [buildingSMART](https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/)
