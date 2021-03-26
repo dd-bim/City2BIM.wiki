@@ -1,7 +1,7 @@
 The IFCTerrainGUI application is for inexperienced users who have not worked with the converter before. In the following the **essential functions** are **listed** and **explained**.
 
+[TOC]
 [[_TOC_]]
-
 ![IfcTerrain Main Window](Resources/IFCTerrainGUI_overview.PNG)
 
 
