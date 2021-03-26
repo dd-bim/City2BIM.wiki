@@ -1,8 +1,10 @@
 {
   "ExpandedNodes": [
     "",
-    "\\IFCTerrain"
+    "\\BIMGISInteropLibs",
+    "\\IFCTerrain",
+    "\\Revit-Plugin"
   ],
-  "SelectedNode": "\\IFCTerrain\\IFCTerrain-GUI.md",
+  "SelectedNode": "\\_sidebar.md",
   "PreviewInSolutionExplorer": false
 }
