@@ -18,7 +18,7 @@ The software supports the concept of different levels of georeferencing. This ca
 
 **Graphical User Interface**
 
-![LoGeoRef30](Resources/IFCTerrain_LoGeoRef.png)
+![LoGeoRef30](Resources/IFCTerrain_LoGeoRef.PNG)
 
 * Selection of *default*: place the coordinate origin in the middle of the total project area
 * Selection of *user specific*: input X-, Y- and Z- values 
