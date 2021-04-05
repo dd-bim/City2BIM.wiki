@@ -1,10 +1,10 @@
 The IFC data format provides multiple ways to store terrain information. The following subsections contain explanations for these terrain model concepts in IFC, that are supported by IFCTerrain.
 
 - [Overview](#overview)
-- [IfcGeometricCurveSet](#IfcGeometricCurveSet)
-- [IfcShellBasedSurfaceModel](##IfcShellBasedSurfaceModel)
-- [IfcTriangulatedFaceSet](##IfcTriangulatedFaceSet)
-- [~~IfcTriangulatedIrregularNetwork~~](##IfcTriangulatedIrregularNetwork)
+- [IfcGeometricCurveSet](#ifcgcs)
+- [IfcShellBasedSurfaceModel](#ifcsbsm)
+- [IfcTriangulatedFaceSet](#ifctfs)
+- [~~IfcTriangulatedIrregularNetwork~~](#ifctin)
 
 
 
@@ -22,7 +22,7 @@ The following table gives you a overview about the shape settings (adapted form 
 
 
 
-## IfcGeometricCurveSet
+## <a name="ifcgcs"/> IfcGeometricCurveSet
 
 According to the entity definition, 
 
@@ -34,7 +34,7 @@ It contains a list of elements that form the shape representation of the IfcGeom
 
 
 
-## IfcShellBasedSurfaceModel
+## <a name="ifcsbsm"/> IfcShellBasedSurfaceModel
 
 IfcShellBasedSurfaceModel represents a shape by a set of open or closed shells. The singular shells themselves have a dimensionality of 2 and shall not overlap each other. The complete IfcShellBasedSurfaceModel has a dimensionality of 3.
 
@@ -42,7 +42,7 @@ IfcShellBasedSurfaceModel represents a shape by a set of open or closed shells. 
 
 
 
-## IfcTriangulatedFaceSet
+## <a name="ifctfs"/> IfcTriangulatedFaceSet
 
 _NOTE:_ The type IfcTriangulatedFaceSet is **only available in schema IFC4** and NOT in IFC2x3!
 
@@ -57,7 +57,7 @@ The IfcTriangulatedFaceSet is a tessellated face set with all faces being bound 
 
 
 
-## IfcTriangulatedIrregularNetwork
+## <a name="ifctin"/> IfcTriangulatedIrregularNetwork
 
 Is planned, but not implemented yet.
 
