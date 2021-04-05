@@ -1,16 +1,16 @@
 ### [Home](Home)
 
-- [Revit-Plugin **City2BIM**](/Revit-Plugin/Revit-Plugin)
-  - [Anwender Dokumentation](/Revit-Plugin/Anwender-Dokumentation)
-  - [Entwickler Dokumentation](/Revit-Plugin/Entwickler-Dokumentation)
-- [**BIMGISInteropLibs**](/BIMGISInteropLibs/BIMGIS-InteropLibs)
-- [Standalone Software **IFCTerrain**](IFCTerrain/IFC-Terrain)
-  - [User documentation](/IFCTerrain/User-documentation)
+- [[Revit-Plugin **City2BIM**|Revit-Plugin]]
+  - [[Anwender Dokumentation|Anwender-Dokumentation]]
+  - [[Entwickler Dokumentation|Entwickler-Dokumentation]]
+- [[**BIMGISInteropLibs**|BIMGIS-InteropLibs]
+- [[Standalone Software **IFCTerrain**|IFC-Terrain]]
+  - [[User documentation|User-documentation]]
     - [[Use cases|Use-Cases]]
-    - [[IFC schema](IFCTerrain/IFC-Schema)
-    - [IFC shape representation](IFCTerrain/Terrain-Models)
-    - [IFCTerrain GUI](IFCTerrain/IFCTerrain-GUI)
-    - [Level of Georeferencing](IFCTerrain/Level-of-Georeferencing)
-    - [Metadata](IFCTerrain/Metadata)
-    - [IFCTerrain Command](IFCTerrain/IFCTerrain-Command)
-  - [Developer documentation](IFCTerrain/Developer-documentation)
+    - [[IFC schema|IFC-Schema]]
+    - [[IFC shape representation|Terrain-Models]]
+    - [[IFCTerrain GUI|IFCTerrain-GUI]]
+    - [[Level of Georeferencing|Level-of-Georeferencing]]
+    - [[Metadata|Metadata]]
+    - [[IFCTerrain Command|IFCTerrain-Command]]
+  - [[Developer documentation|Developer-documentation]]
