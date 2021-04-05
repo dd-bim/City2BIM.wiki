@@ -2,8 +2,6 @@ The following IFC schemas are supported by IFCTerrain. Here you get essential in
 
 The main documentation of the IFC schema documentation can be found here: [buildingSMART](https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/)
 
-[[_TOC_]]
-
 ## IFC 2x3 (ISO/PAS 16379:2005)
 
 We support the official version of IFC2x3, which can be read here: [IFC 2x3 - buildingSMART](https://standards.buildingsmart.org/IFC/RELEASE/IFC2x3/TC1/HTML/)
