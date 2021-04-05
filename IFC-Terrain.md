@@ -12,4 +12,4 @@ The user documentation provides:
 
 ## Developer documentation
 
-The [[developer documentation|IFCTerrain-Developer-Dokumentation]] provides important information from the developer's point of view.
+The [[developer documentation|IFCTerrain-Developer-Documentation]] provides important information from the developer's point of view.

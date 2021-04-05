@@ -1,0 +1,1 @@
+The *developer documentation* provides important information from the developer's point of view.
