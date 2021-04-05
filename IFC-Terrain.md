@@ -3,7 +3,7 @@ Welcome to the pages of the standalone software **IFCTerrain** of the HTW Dresde
 ## User documentation
 The user documentation provides: 
 
-- explanations of the *possible [[use cases|Use-Cases.md]]*
+- explanations of the *possible [[use cases|Use-Cases]]*
 
 - essential basics to the supported **[[IFC scheme|IFC-Schema]]**, **[[IFC entities|Terrain-Models]]**, **[[Georeferencing|Level-of-Georeferencing]], [[Metadata|Metadata]]**
 
