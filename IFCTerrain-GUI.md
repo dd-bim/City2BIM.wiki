@@ -218,6 +218,9 @@ You can select them by the drop-down menu when choosing the location!
 ### <a name="schema"/>  **IFC Schema Version**
 
 You can read all the necessary information:
+
+
+
 [[here|IFC-Schema]]
 
 ![IfcVersion](Resources/IFCTerrain/IFCTerrain_version.PNG)
@@ -229,7 +232,9 @@ You can read all the necessary information:
 
 ### <a name="shape"/> **Shape representation**
 
-You can read all the necessary information [[here|Terrain-Models]].
+You can read all the necessary information:
+
+[[here|Terrain-Models]]
 
 ![IfcShape](Resources/IFCTerrain/IFCTerrain_shape.PNG)
 
@@ -247,7 +252,9 @@ You can read all the necessary information [[here|Terrain-Models]].
 
 ### <a name="logeoref"/> **Level of Georeferencing**
 
-You can read all the the necessary information [[here|Level-of-Georeferencing]].
+You can read all the the necessary information:
+
+[[here|Level-of-Georeferencing]]
 
 ![LoGeoRef](Resources/IFCTerrain/IFCTerrain_LoGeoRef.PNG)
 
@@ -259,7 +266,9 @@ You can read all the the necessary information [[here|Level-of-Georeferencing]].
 
 ### <a name="metadata"/> **Metadata**
 
-There is also a support of metadata stored directly in the IFC file or in a separate file (JSON). This can be read [[here|Metadata]].
+There is also a support of metadata stored directly in the IFC file or in a separate file (JSON). This can be read:
+
+[[here|Metadata]]
 
 You can do the following inputs:
 
