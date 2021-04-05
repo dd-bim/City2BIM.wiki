@@ -12,4 +12,4 @@
 	- [[Level of Georeferencing|Level-of-Georeferencing]]
 	- [[Metadata|Metadata]]
 	- [[IFCTerrain Command|IFCTerrain-Command]]
-	- [[Developer documentation|Developer-documentation]]
+	- [[Developer documentation|IFCTerrain-Developer-Documentation]]
