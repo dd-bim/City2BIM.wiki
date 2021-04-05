@@ -1,9 +1,9 @@
 ### [Home](Home)
 
-- [[Revit-Plugin **City2BIM**|Revit-Plugin]]
+- [[Revit-Plugin City2BIM|Revit-Plugin]]
   - [[Anwender Dokumentation|Anwender-Dokumentation]]
   - [[Entwickler Dokumentation|Entwickler-Dokumentation]]
-- [[**BIMGISInteropLibs**|BIMGIS-InteropLibs]
+- [[BIMGISInteropLibs|BIMGIS-InteropLibs]
 - [[Standalone Software IFCTerrain|IFC-Terrain]]
   - [[Use cases|Use-Cases]]
   - [[IFC schema|IFC-Schema]]
