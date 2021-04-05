@@ -1,14 +1,14 @@
 The IFC data format provides multiple ways to store terrain information. The following subsections contain explanations for these terrain model concepts in IFC, that are supported by IFCTerrain.
 
-- [Overview](##Overview)
-- [IfcGeometricCurveSet](IfcGeometricCurveSet)
+- [Overview](#overview)
+- [IfcGeometricCurveSet](#IfcGeometricCurveSet)
 - [IfcShellBasedSurfaceModel](##IfcShellBasedSurfaceModel)
 - [IfcTriangulatedFaceSet](##IfcTriangulatedFaceSet)
 - [~~IfcTriangulatedIrregularNetwork~~](##IfcTriangulatedIrregularNetwork)
 
 
 
-## Overview
+## <a name="overview"/> Overview
 
 The following table gives you a overview about the shape settings (adapted form Romanschek et al., 2019):
 
