@@ -25,7 +25,31 @@ To use the **Command**, the user must provide input data (JSON file). This can b
 
 [[here|IFCTerrain-Command]]
 
-### Step (2)
+### Step (2) - JSON settings
+
+The file:
+
+```c#
+BIMGISInteropLibs/IFCTerrain/JsonSettings.cs
+```
+
+is essential for the **control of the entire program flow**. Three classes are implemented:
+
+- JsonSettings - All essential settings for configuration are made here. 
+
+  ---
+
+  To store for the export of the metadata:
+
+- JsonSettings_DIN_SPEC_91391_2
+
+- JsonSettings_DIN_18740_6
+
+  ---
+
+T
+
+
 
 
 
