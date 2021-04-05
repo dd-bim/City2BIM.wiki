@@ -6,8 +6,8 @@
 - [**BIMGISInteropLibs**](/BIMGISInteropLibs/BIMGIS-InteropLibs)
 - [Standalone Software **IFCTerrain**](IFCTerrain/IFC-Terrain)
   - [User documentation](/IFCTerrain/User-documentation)
-    - [Use cases](IFCTerrain/Use-Cases)
-    - [IFC schema](IFCTerrain/IFC-Schema)
+    - [[Use cases|Use-Cases]]
+    - [[IFC schema](IFCTerrain/IFC-Schema)
     - [IFC shape representation](IFCTerrain/Terrain-Models)
     - [IFCTerrain GUI](IFCTerrain/IFCTerrain-GUI)
     - [Level of Georeferencing](IFCTerrain/Level-of-Georeferencing)
