@@ -217,7 +217,8 @@ You can select them by the drop-down menu when choosing the location!
 
 ### <a name="schema"/>  **IFC Schema Version**
 
-You can read all the necessary information [[here|IFC-Schema]].
+You can read all the necessary information:
+[[here|IFC-Schema]]
 
 ![IfcVersion](Resources/IFCTerrain/IFCTerrain_version.PNG)
 
