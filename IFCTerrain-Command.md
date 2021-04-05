@@ -1,14 +1,27 @@
 As an **alternative** to the graphical user interface, it is possible to use the IFCTerrainCommand.exe for generating terrain models in IFC format.  For that, **a *.json file is required**, that contains the information that  is required to run the application. You can use this for *batch processing*!
 
-[[_TOC_]]
+-----
 
-## JSON-Settings
+**<u>Table of contents</u>**
+
+- [**JSON**-settings](#json)
+  - [Attributes (file unspecific)](#attributes)
+  - [Attributes (file specific)](#attributes-generic)
+    - [DXF - Drawing Interchange File Format](#dxf)
+    - [REB (DA45, DA49, DA58)](#reb)
+    - [GRAFBAT (GEOgraf A³)](#grafbat)
+    - [PostGIS](#postgis)
+  
+- [Testing software for developer [NOT up to date]](#testing)
+
+------------
+## <a name="json"/>JSON-Settings
 
 The json attributes to convert a dtm are listed below. These are divided into: **file unspecific** and **file specific attributes**.
 
 Keep in mind!: Upper and lower case must be observed!
 
-### Attributes (file unspecific)
+### <a name="attributes"/> Attributes (file unspecific)
 
 | attribute           | value range                                    | description                                                  |
 | ------------------- | ---------------------------------------------- | ------------------------------------------------------------ |
@@ -33,11 +46,11 @@ Keep in mind!: Upper and lower case must be observed!
 
 
 
-### Attributes (file specific)
+### <a name="attributes-generic"/> Attributes (file specific)
 
 The attributes of the respective file format are to be added. (All other attributes can be omitted)
 
-#### Drawing Interchange File Format (DXF)
+#### <a name="dxf"/> Drawing Interchange File Format (DXF)
 
 | attribute | vale range  | description                                                  |
 | --------- | ----------- | ------------------------------------------------------------ |
@@ -46,7 +59,7 @@ The attributes of the respective file format are to be added. (All other attribu
 
 
 
-#### REB (DA45, DA49, DA58)
+#### <a name="reb"/> REB (DA45, DA49, DA58)
 
 | attribute | vale range | description                                             |
 | --------- | ---------- | ------------------------------------------------------- |
@@ -54,7 +67,7 @@ The attributes of the respective file format are to be added. (All other attribu
 
 
 
-#### GRAFBAT (GEOgraf A³)
+#### <a name="grafbat"/> GRAFBAT (GEOgraf A³)
 
 | attribute       | vale range  | description                                                  |
 | --------------- | ----------- | ------------------------------------------------------------ |
@@ -70,7 +83,7 @@ The attributes of the respective file format are to be added. (All other attribu
 
 
 
-#### OGC - PostGIS
+#### <a name="postgis"/> OGC - PostGIS
 
 | attribute        | value range | description                                                  |
 | ---------------- | ----------- | ------------------------------------------------------------ |
@@ -91,7 +104,7 @@ The attributes of the respective file format are to be added. (All other attribu
 
 
 
-## ~~Testing software for developer~~ [not up to date]
+## <a name="testing"/> ~~Testing software for developer~~ [not up to date]
 
 The windows-batch program is a executive testing software. It reads from the ``IFCTerrainTestData``the config data (``IFCTerrainTestData/ 99_JSON``) and is exporting the results of the test data to the export folder (``IFCTerrainTestData/ 00_Export``). This folder will be opened automatically. It creates test IFC-data for:
 
