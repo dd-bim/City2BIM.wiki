@@ -14,3 +14,4 @@
 		- [[Metadata|Metadata]]
 		- [[IFCTerrain Command|IFCTerrain-Command]]
 	- [[Developer documentation|IFCTerrain-Developer-Documentation]]
+		- [[GUI|IFCTerrain-GUI-Dev-Docu]]
