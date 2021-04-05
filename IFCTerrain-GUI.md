@@ -95,7 +95,7 @@ XML-files, mainly used in GIS context.
 
 
 
-### <a name="dwg"/> **D**rawing **I**nterchange **F**ile format (**DXF**) 
+### <a name="dxf"/> **D**rawing **I**nterchange **F**ile format (**DXF**) 
 
 Vector format, mainly used in CAD context. 
 
