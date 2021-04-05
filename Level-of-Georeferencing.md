@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## General
 
 The software supports the concept of different levels of georeferencing. This can be read in the following paper: 

@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## IFC project settings
 
 Here you can store information directly in the IFC file. This means:
@@ -24,14 +22,14 @@ The following standards are currently supported. The storage is done in a separa
 
 #### DIN SPEC 91391-2 (Common Data Environments (CDE) for BIM projects)
 
-![Metadata 91319-2](Resources/IFCTerrain_91391_2.PNG)
+![Metadata 91319-2](Resources/IFCTerrain/IFCTerrain_91391_2.PNG)
 
 - Input of all supported metadata. 
 - UUID will be generated (input is not available)
 
 #### DIN 18740-6 - "Photogrammetric products – Part 6: Requirements for digital elevation models"
 
-<img src="Resources/IFCTerrain_18740_6.PNG" alt="Metadata 18740-6" style="zoom:80%;" />
+<img src="Resources/IFCTerrain/IFCTerrain_18740_6.PNG" alt="Metadata 18740-6" style="zoom:80%;" />
 
 - Input of all supported metadata. Currently unavailable:
   - export of Bounding Box
