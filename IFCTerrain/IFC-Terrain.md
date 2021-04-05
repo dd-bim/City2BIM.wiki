@@ -3,7 +3,7 @@ Welcome to the pages of the standalone software **IFCTerrain** of the HTW Dresde
 ## User documentation
 The user documentation provides: 
 
-- explanations of the *possible [use cases](dd-bim/City2BIM/wiki/Use-Cases)*
+- explanations of the *possible [use cases](IFCTerrain/Use-Cases.md)*
 
 - essential basics to the supported **[IFC scheme](IFCTerrain/IFC-Schema)**, **[IFC entities](IFCTerrain/Terrain-Models)**, **[Georeferencing](IFCTerrain/Level-of-Georeferencing), [Metadata](IFCTerrain/Metadata)**
 
