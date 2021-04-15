@@ -11,6 +11,7 @@ As an **alternative** to the graphical user interface, it is possible to use the
     - [REB (DA45, DA49, DA58)](#reb)
     - [GRAFBAT (GEOgraf A³)](#grafbat)
     - [PostGIS](#postgis)
+    - [Elevation Grid](#grid)
   
 - [Testing software for developer [NOT up to date]](#testing)
 
@@ -23,26 +24,31 @@ Keep in mind!: Upper and lower case must be observed!
 
 ### <a name="attributes"/> Attributes (file unspecific)
 
-| attribute           | value range                                    | description                                                  |
-| ------------------- | ---------------------------------------------- | ------------------------------------------------------------ |
-| fileName            | valid file path string                         | Path and filename of the input file                          |
-| fileType            | LandXML; CityGML; DXF; REB; Grid; OUT [string] | File format of the input file                                |
-| is3D                | true; false                                    | Describes whether the generated terrain model should be 3-dimensional or not |
-| minDist             | double                                         | Sets the minimum distance between nodes in the terrain model |
-| destFileName        | valid file path string                         | Path and filename of the output file                         |
-| projectName         | string                                         | The project name in the output IFC file                      |
-| editorsFamilyName   | string                                         | The editors family name in the output IFC file               |
-| editorsGivenName    | string                                         | The editors given name in the output IFC file                |
-| editorsOrganisation | string                                         | The editors organization name in the output IFC file         |
-| outIFCType          | IFC2x3; IFC4                                   | Sets the IFC version of the output file                      |
-| outFileType         | Step; XML                                      | Sets the file format of the output file                      |
-| surfaceType         | GCS; SBSM; TFS                                 | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
-| geoElement          | true; false                                    | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
-| customOrigin        | true; false                                    | Describes whether the project coordinate origin should  be set to the user defined position or not. If this is not the case, the following three lines are not necessary! |
-| xOrigin             | double                                         | The x component of the custom origin                         |
-| yOrigin             | double                                         | The y component of the custom origin                         |
-| zOrigin             | double                                         | The z component of the custom origin                         |
-| gridSize            | integer                                        | The distance between points in the *grid input file*         |
+| attribute                   | value range                                    | description                                                  |
+| --------------------------- | ---------------------------------------------- | ------------------------------------------------------------ |
+| fileName                    | valid file path string                         | Path and filename of the input file                          |
+| fileType                    | LandXML; CityGML; DXF; REB; Grid; OUT [string] | File format of the input file                                |
+| is3D                        | true; false                                    | Describes whether the generated terrain model should be 3-dimensional or not |
+| ~~minDist~~                 | double                                         | Sets the minimum distance between nodes in the terrain model [Currently not supported!] |
+| destFileName                | valid file path string                         | Path and filename of the output file                         |
+| projectName                 | string                                         | The project name in the output IFC file                      |
+| editorsFamilyName           | string                                         | The editors family name in the output IFC file               |
+| editorsGivenName            | string                                         | The editors given name in the output IFC file                |
+| editorsOrganisation         | string                                         | The editors organization name in the output IFC file         |
+| outIFCType                  | IFC2x3; IFC4                                   | Sets the IFC version of the output file                      |
+| outFileType                 | Step; ifcXML, ifcZip;                          | Sets the file format of the output file. Step --> *.ifc; ifcXML --> *.ifcxml, ifcZip ---> *.zip (contains the *.ifc file) |
+| surfaceType                 | GCS; SBSM; TFS                                 | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
+| geoElement                  | true; false                                    | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
+| gridSize [Level 30]         | integer                                        | The distance between points in the *grid input file*         |
+| **Level of Georeferencing** | -                                              | Below the required parameters to control the georeferencing! |
+| logeoref                    | 30/ ~~40/50~~[integer]                         | Decides which level to use. Depending on this, different parameters are to be assigned! [in Development!] The number stands for a level. For more background information: *[[Georeferencing\|Level-of-Georeferencing]]* |
+| customOrigin [Level 30]     | true; false                                    | Describes whether the project coordinate origin should  be set to the user defined position or not. If this is not the case, the following three lines are not necessary! |
+| xOrigin [Level 30]          | double                                         | The x component of the custom origin                         |
+| yOrigin [Level 30]          | double                                         | The y component of the custom origin                         |
+| zOrigin [Level 30]          | double                                         | The z component of the custom origin                         |
+| **Logging**                 | -                                              | Below the required parameters to write a log file!           |
+| logFilePath                 | string                                         | Storage destination for the log file. Hint: The means only the path.<br />Hint: The file name is assigned by IfcTerrain! |
+| verbosityLevel              | error, warning, info, debug, verbose [string]  | Setting of user defined verbosityLevel. Recommend use: info. |
 
 
 
@@ -61,9 +67,10 @@ The attributes of the respective file format are to be added. (All other attribu
 
 #### <a name="reb"/> REB (DA45, DA49, DA58)
 
-| attribute | vale range | description                                             |
-| --------- | ---------- | ------------------------------------------------------- |
-| horizon   | integer    | Number of the horizon that contains terrain information |
+| attribute | vale range      | description                                             |
+| --------- | --------------- | ------------------------------------------------------- |
+| horizon   | integer         | Number of the horizon that contains terrain information |
+| isTin     | true; ~~false~~ | Always use ("true"                                      |
 
 
 
@@ -85,24 +92,31 @@ The attributes of the respective file format are to be added. (All other attribu
 
 #### <a name="postgis"/> OGC - PostGIS
 
-| attribute        | value range | description                                                  |
-| ---------------- | ----------- | ------------------------------------------------------------ |
-| host             | string      | Link to the host database                                    |
-| port             | integer     | Specifying the port for the database connection              |
-| user             | string      | Specification of the user name for authentication with the database |
-| password         | string      | Specification of the password for authentication with the database |
-| database         | string      | Target database                                              |
-| schema           | string      | Target schema                                                |
-| tin_table        | string      | Specify the table that contains the TIN                      |
-| tin_column       | string      | Specify the column that contains the *geometry* of the TIN   |
-| tinid_column     | sting       | Specify the column that contains the *ID* of the TIN         |
-| tin_id           | integer     | Specification of a TIN ID to be read out                     |
-| breakline        | true; false | Decides whether break edges are to be processed (true).  If this is not the case, the following lines are not necessary! |
-| breakline_table  | string      | Specify the table that contains the geometry of the break lines |
-| breakline_column | string      | Specify the column that contains the geometry of the break lines |
-| breakline_tin_id | string      | Specify the column that contains the TIN ID  !Not to be confused with "tin_id". |
+| attribute        | value range     | description                                                  |
+| ---------------- | --------------- | ------------------------------------------------------------ |
+| isTin            | true; ~~false~~ | Always use "true"                                            |
+| host             | string          | Link to the host database                                    |
+| port             | integer         | Specifying the port for the database connection              |
+| user             | string          | Specification of the user name for authentication with the database |
+| password         | string          | Specification of the password for authentication with the database |
+| database         | string          | Target database                                              |
+| schema           | string          | Target schema                                                |
+| tin_table        | string          | Specify the table that contains the TIN                      |
+| tin_column       | string          | Specify the column that contains the *geometry* of the TIN   |
+| tinid_column     | sting           | Specify the column that contains the *ID* of the TIN         |
+| tin_id           | integer         | Specification of a TIN ID to be read out                     |
+| breakline        | true; false     | Decides whether break edges are to be processed (true).  If this is not the case, the following lines are not necessary! |
+| breakline_table  | string          | Specify the table that contains the geometry of the break lines |
+| breakline_column | string          | Specify the column that contains the geometry of the break lines |
+| breakline_tin_id | string          | Specify the column that contains the TIN ID  !Not to be confused with "tin_id". |
 
+#### <a name="grid"/> Elevation Grid
 
+| attribute                        | value range     | description                                                  |
+| -------------------------------- | --------------- | ------------------------------------------------------------ |
+| isTin                            | ~~true~~; false | Always use "false"                                           |
+| bBox                             | true / false    | Decides on the use of the BoundingBox. If the BoundingBox is to be used (true), the following fields must be provided with values. |
+| bbNorth, bbEast, bbSouth, bbWest | double          | Values of BoundingBox.                                       |
 
 ## <a name="testing"/> ~~Testing software for developer~~ [not up to date]
 
