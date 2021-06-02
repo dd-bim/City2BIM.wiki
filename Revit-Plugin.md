@@ -5,11 +5,11 @@ Welcome to the pages of the Revit plugin **City2BIM** of the HTW Dresden!
 ## User documentation
 The user documentation provides:
 
-- [Installation instructions](Install)
+- [Installation instructions](City2BIM-Installation)
 - 
 - 
 
-https://github.com/dd-bim/City2BIM/wiki/Revit-Plugin
+
 
 
 
