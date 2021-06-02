@@ -1,10 +1,11 @@
-# GeospatialEngineeringBIM Home
+## GeospatialEngineeringBIM Home
 
-Dieses Projekt bündelt die verschiedenen Arbeiten der HTW Dresden zum Thema GIS-BIM-Integration
+This project bundles the different works of HTW Dresden on the topic of GIS-BIM integration. 
 
-Folgende Projekte sind enthalten:
+For detailed information you can use the following pages about the projects:
 
-- [[Revit-Plugin City2BIM|Revit-Plugin]]
-- [[BIMGISInteropLibs|BIMGIS-InteropLibs]]
-- [[City2IFC|City-2-IFC-Placeholder]]
-- [[IFCTerrain|IFC-Terrain]]
+- [[City2BIM (Revit - AddIn)|Revit-Plugin]]
+- [[City2IFC (work in progress)|City-2-IFC-Placeholder]]
+- [[IFCTerrain (standalone tool)|IFC-Terrain]]
+- [[BIMGISInteropLibs (code overview)|BIMGIS-InteropLibs]]
+
