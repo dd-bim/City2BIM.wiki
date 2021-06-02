@@ -2,8 +2,18 @@
 
 Welcome to the pages of the Revit plugin **City2BIM** of the HTW Dresden!
 
-## Anwender Dokumentation
-Die [[Anwender Dokumentation|/RevitPlugin/Revit-Anwender-Dokumentation]] dient in erster Linie zur Erklärung der Funktionen des Revit-Plugins.
+## User documentation
+The user documentation provides:
 
-## Developer Dokumentation
-In der Developer Dokumentation werden wichtige Konzepte und Hintergrundinformationen aus Sicht der Plugin-Entwicklung dokumentiert.  
+- [Installation instructions] (../../blob/master/RevitPlugin/install)
+- 
+- 
+
+
+
+
+
+Die [[Anwender Dokumentation|Revit-user-documentation]] dient in erster Linie zur Erklärung der Funktionen des Revit-Plugins.
+
+## Developer documentation
+The Developer documentation provides important concepts and background information from a plugin development perspective.  
