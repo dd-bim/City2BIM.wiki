@@ -4,7 +4,7 @@ Welcome to the pages of the Revit plugin **City2BIM** of the HTW Dresden!
 
 ## Overview
 
-<img src="/Resources/City2BIM/3d_overview.PNG" alt="overview" style="zoom:80%;" />
+<img src="3d_overview.PNG" alt="overview" style="zoom:80%;" />
 
 
 
