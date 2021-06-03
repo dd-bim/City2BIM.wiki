@@ -35,7 +35,7 @@ If desired, the *CityGML* file returned internally by the server can also be sav
 
 An example of a server response (Center: 51.659987, 6.964985 / Extent: 300 m):
 
-![ServerResponse](Resources/City2BIM/City2BIM/city2bim_server.PNG)
+![ServerResponse](Resources/City2BIM/City2BIM/city2bim_server.png)
 
 ##### Restrictions
 
@@ -94,5 +94,5 @@ This requires a selection of the geometry type:
 | LOD2 Buildings | as surface models (Surfaces) | as volume body (Solid)
 |--------|--------|
 
-|![LOD2Bldg](Resources/City2BIM/City2BIM/city2bim_unselek.PNG)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_surf_selek.PNG)|![LOD2Surfaces](city2bim_sel_solid.PNG)
+|![LOD2Bldg](Resources/City2BIM/City2BIM/city2bim_unselek.png)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_surf_selek.png)|![LOD2Surfaces](city2bim_sel_solid.png)
 
