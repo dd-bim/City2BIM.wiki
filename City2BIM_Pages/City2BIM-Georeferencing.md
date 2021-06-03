@@ -46,7 +46,7 @@ The coordinate is the equivalent of the Revit project base point in WGS84. It al
 
 ---
 
-### <a name ="procoords"/>Projected coordinates
+### <a name ="pjc"/>Projected coordinates
 
 Possibility to **transfer geodetic** (or also local) **coordinates** for the import of geodata. Also the *storage* of a georeferencing in a geodetic coordinate reference system. 
 
@@ -77,7 +77,7 @@ The *input/calculation* of the values has the following influence within the Rev
 
 Save as project parameter, *Manage --> Settings --> Project Information*:
 
-![ProjectInformation](../Resources/City2BIM/GeoRef/Project_Information_ENG.PNG)
+![ProjectInformation](Resources/City2BIM/GeoRef/Project_Information_ENG.PNG)
 
 The parameters are created by the plugin and are based on how a georeferencing is to be transferred to IFC. If the *currently* implemented IFC export option is used later, the *georeferencing* can be transferred in a standard-compliant manner as an IFC property set with revit's own IFC exporter.
 
@@ -85,9 +85,9 @@ The data should not be changed manually at this point. The stored values for the
 
 ---
 
-### Transformation between: WGS84 <---> UTM
+### <a name="wgs2utm"/>Transformation between: WGS84 <---> UTM
 
-![WGS2UTM](../Resources/City2BIM/GeoRef/georef_calc.PNG)
+![WGS2UTM](Resources/City2BIM/GeoRef/georef_calc.PNG)
 
 In addition to the input options, the plugin offers the possibility to calculate country coordinates from WGS84. This is helpful, for example, if no coordinates are (yet) known in the current system. The calculation is also possible in reverse order (see picture above).
 
