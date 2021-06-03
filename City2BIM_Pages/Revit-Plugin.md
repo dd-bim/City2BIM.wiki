@@ -1,12 +1,8 @@
-# Revit-Plugin City2BIM
-
 Welcome to the pages of the Revit plugin **City2BIM** of the HTW Dresden!
 
 ## Overview
 
-<img src="3d_overview.PNG" alt="overview" style="zoom:80%;" />
-
-
+![Overview](Resources/City2BIM/3d_overview.PNG)
 
 **Plugin** for **Autodesk Revit** for *georeferencing* and *linking geodata* in Revit. 
 
