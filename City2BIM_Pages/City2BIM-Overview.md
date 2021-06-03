@@ -1,6 +1,6 @@
 The functionalities of the plugin can be accessed in the ribbon below the "City2BIM" tab entry.
 
-![Registercard](Resources/City2BIM/standard_symbolleiste.PNG)
+![Registercard](Resources/City2BIM/ribbon_entry.PNG)
 
 If this entry is **not present**, it must be checked whether the *.addin file* is in the correct location <u>or</u> whether the link in the editable .addin file is set correctly (check our [Installation guide](City2BIM-Installation)).
 
