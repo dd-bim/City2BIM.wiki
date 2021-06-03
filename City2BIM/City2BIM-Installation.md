@@ -20,7 +20,7 @@ CommonAppDataFolder is in the most cases *C:\ProgramData*.
 
 If so please navigate manually to the Addins folder of your installation and copy the addin-file *City2BIM.addin* and the folder *City2RVT* into the subfolder of version *20XY*.
 
-# <a name ="developer"/>Developer
+## Developer
 
 *Note:* Up-to-dateness: 02.06.2021; City2BIM-Version: 1.5
 
@@ -51,11 +51,34 @@ If so please navigate manually to the Addins folder of your installation and cop
 
 - Now the project is created. ~~Repeat this process for the City2IFC project.~~
 
-**Please note(!):** If yellow triangles still appear in the projects in the References section, this is probably due to the update. Click once on one of these references, the yellow triangles should now disappear.
+**Please note(!):** If **yellow triangles** still appear in the projects in the References section, this is probably due to the update. Click once on one of these references, the yellow triangles should now disappear.
 
 - Navigate to the References section in the *City2RVT* project. 
-- The Revit API is included with the references: *RevitAPI* and *RevitAPIUI*. 
+- The *Revit API* is included with the two references: *RevitAPI* and *RevitAPIUI*. 
 - These must correspond to the Revit version you are using. (Recommendation: Revit 2020)
 - If you want to use them, you can skip the next paragraph.
 
 ### Include another Revit API
+
+- To include the Revit API of prefered version (e.g.: 2020), the references *RevitAPI and RevitAPIUI* must be removed first. To do this, RMB to these references and select *Remove from Solution*.
+
+- Then RMB to *References* and select *Add reference...*.
+
+- In the *Referral Manager - City2RVT* click the *Browse...* button. 
+
+- Now navigate to the files *RevitAPI.dll* and *RevitAPIUI.dll* and add them. 
+
+- By default, the files are located under the path: "C:\Program Files\Autodesk\Revit 20XY\*.dll". The result should look like this:
+
+  ![Verweis-Manager](Resources/City2BIM/verweis_manager.PNG)
+
+- Close the *Reference Manager* by pressing the *OK* button.
+
+- The project *City2RVT* must now be created. To do this, RMB on the project and select *Create new*. 
+
+  Now all arrangements are made in Visual Studio. After saving, Visual Studio can be <u>closed</u>.
+
+### Windows Explorer
+
+
+
