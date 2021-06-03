@@ -6,11 +6,11 @@ A tool for *checking* or *changing* the *georeferencing* in *IFC files* is also 
 
 ## Revit - Tool Overview
 
-In Revit via the following ICON ![Icon_GeoRef](Resources/City2BIM/Icons/georef.PNG) you can access our georeferencing tool.
+In Revit via the following ICON ![Icon_GeoRef](Resources/City2BIM/Icons/georef.png) you can access our georeferencing tool.
 
 The actual tool looks like this:
 
-![GeoRefTool-Overview](Resources/City2BIM/GeoRef/georef_settings.PNG)
+![GeoRefTool-Overview](Resources/City2BIM/GeoRef/georef_settings.png)
 
 We support the following use cases:
 
@@ -36,7 +36,7 @@ Simple transfer of a point reference in *WGS84* in *latitude/longitude* format f
 
 The entered values are taken over there, see picture:
 
-![GeoRefSite](Resources/City2BIM/GeoRef/georef_site.PNG)
+![GeoRefSite](Resources/City2BIM/GeoRef/georef_site.png)
 
 In addition, the rotation ("*Angle to True North*") in the project base point is adapted for the Revit XY coordinate system.
 
@@ -63,7 +63,7 @@ Project base point coordinates, take over from:
 - Orthometric Height
 - True North (adapted to Revit-XY)
 
-![ProjectBasePoint](Resources/City2BIM/GeoRef/pbp_ENG.PNG)
+![ProjectBasePoint](Resources/City2BIM/GeoRef/pbp_ENG.png)
 
 ---
 
@@ -77,7 +77,7 @@ The *input/calculation* of the values has the following influence within the Rev
 
 Save as project parameter, *Manage --> Settings --> Project Information*:
 
-![ProjectInformation](Resources/City2BIM/GeoRef/Project_Information_ENG.PNG)
+![ProjectInformation](Resources/City2BIM/GeoRef/Project_Information_ENG.png)
 
 The parameters are created by the plugin and are based on how a georeferencing is to be transferred to IFC. If the *currently* implemented IFC export option is used later, the *georeferencing* can be transferred in a standard-compliant manner as an IFC property set with revit's own IFC exporter.
 
@@ -87,7 +87,7 @@ The data should not be changed manually at this point. The stored values for the
 
 ### <a name="wgs2utm"/>Transformation between: WGS84 <---> UTM
 
-![WGS2UTM](Resources/City2BIM/GeoRef/georef_calc.PNG)
+![WGS2UTM](Resources/City2BIM/GeoRef/georef_calc.png)
 
 In addition to the input options, the plugin offers the possibility to calculate country coordinates from WGS84. This is helpful, for example, if no coordinates are (yet) known in the current system. The calculation is also possible in reverse order (see picture above).
 

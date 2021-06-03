@@ -1,4 +1,4 @@
-![City2BIM-Icon](Resources/City2BIM/Icons/city2bim.PNG)
+![City2BIM-Icon](Resources/City2BIM/Icons/city2bim.png)
 
 The **City2BIM** function offers the possibility to *import* buildings from *CityGml files*. In Germany (and other countries) 3D-models are governmental held in CityGml format (OGC standard - read [here](https://www.ogc.org/standards/citygml)). The plugin offers the possibility to import buildings from these files to Revit.
 
@@ -11,7 +11,7 @@ Before data can be imported, it is recommended to adjust the settings:
 
 ### Settings
 
-![City2BIM-Settings](Resources/City2BIM/City2BIM/city2bim_settings.PNG)
+![City2BIM-Settings](Resources/City2BIM/City2BIM/city2bim_settings.png)
 
 The parameters for the import are stored in the **settings**:
 
@@ -94,5 +94,5 @@ This requires a selection of the geometry type:
 | LOD2 Buildings | as surface models (Surfaces) | as volume body (Solid)
 |--------|--------|
 
-|![LOD2Bldg](Resources/City2BIM/City2BIM/city2bim_unselek.png)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_surf_selek.png)|![LOD2Surfaces](city2bim_sel_solid.png)
+|![LOD2Bldg](Resources/City2BIM/City2BIM/city2bim_unselek.png)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_surf_selek.png)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_sel_solid.png)
 
