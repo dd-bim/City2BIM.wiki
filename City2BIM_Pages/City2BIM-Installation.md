@@ -36,11 +36,11 @@ If so please navigate manually to the Addins folder of your installation and cop
 
 - Your Solution Explorer (on the right side of the screen by default) should look like this:
 
-  ![Solution Explorer](Resources/City2BIM/city2bim_projektmappe.PNG)
+  ![Solution Explorer](Resources/City2BIM/VisualStudio/city2bim_projektmappe.PNG)
 
 - First you need to change the Solution Configurations and Solution Platforms. You can find them in the standard toolbar:
 
-  ![Symbolleiste](Resources/City2BIM/standard_symbolleiste.PNG)
+  ![Symbolleiste](Resources/City2BIM/VisualStudio/standard_symbolleiste.PNG)
 
 - Open the dropdown menu by clicking the downward pointing arrow behind Debug. 
 
@@ -71,7 +71,7 @@ If so please navigate manually to the Addins folder of your installation and cop
 
 - By default, the files are located under the path: "C:\Program Files\Autodesk\Revit 20XY\*.dll". The result should look like this:
 
-  ![Verweis-Manager](Resources/City2BIM/verweis_manager.png)
+  ![Verweis-Manager](Resources/City2BIM/VisualStudio/verweis_manager.png)
 
 - Close the *Reference Manager* by pressing the *OK* button.
 
