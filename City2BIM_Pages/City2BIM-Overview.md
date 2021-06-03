@@ -1,5 +1,3 @@
-## Plugin Overview
-
 The functionalities of the plugin can be accessed in the ribbon below the "City2BIM" tab entry.
 
 ![Registercard](Resources/City2BIM/ribbon_entry.PNG)
