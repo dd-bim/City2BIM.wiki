@@ -94,5 +94,71 @@ This requires a selection of the geometry type:
 | LOD2 Buildings | as surface models (Surfaces) | as volume body (Solid)
 |--------|--------|
 
-|![LOD2Bldg](Resources/City2BIM/City2BIM/city2bim_unselek.png)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_surf_selek.png)|![LOD2Surfaces](Resources/City2BIM/City2BIM/city2bim_sel_solid.png)
+|<img src="Resources/City2BIM/City2BIM/city2bim_unselek.png" alt="LOD2Bldg" style="zoom:50%;" />|<img src="Resources/City2BIM/City2BIM/city2bim_surf_selek.png" alt="LOD2Surfaces" style="zoom:50%;" />|<img src="Resources/City2BIM/City2BIM/city2bim_sel_solid.png" alt="LOD2Surfaces" style="zoom:50%;" />
 
+Regardless of the selection, the following operations are *always* performed:
+
+- Checking the input geometry
+  - Elimination of double points
+  - Elimination of line segments that do not form a surface ("dead end")
+  - no consideration of polygons which have less than 3 points and which do not have the same start and end point (polygon condition)
+- Consideration of the stored attributes and their values (semantics)
+  - all building attributes, which are defined in the standard
+  - all generic attributes that have been added by the originator of the data (prefix: *gen:*)
+  - address data
+
+The import can be done either via "[*...Surfaces*](#surfaces)" or "[*...Solid*](#solid)".
+
+#### <a name="#surfaces"/>Import as Surfaces
+
+All surfaces are imported directly from the CityGML data with their geometry. The surface models have the following exclusive **features**:
+
+- Geometry: minimum extrusion body (depth = 1 cm)
+- Categorization: according to type of CityGML surface: Roof, Wall, Foundation, General Model (if not specified or CityGML-ClosureSurface).
+- additional area attributes, if available in the data set (e.g. roof pitch or area size)
+
+**Advantages:**
+
+- possibly additional attributes
+- specific categorization
+- Areas can be selected and manipulated individually
+- for LOD2: import usually more reliable (success rate > 98%)
+
+**Disadvantages:**
+
+- Surfaces are not geometrically connected (only apparently)
+- not "waterproof" (no volume body)
+- Import takes much longer, because more geometry has to be transferred (each surface individually)
+- Performance of the Revit project is more stressed
+
+#### <a name="#solid"/>Import as Solid
+
+All surfaces are imported directly from the CityGML data with their geometry. The solids have the following exclusive **features**:
+
+- Geometry: topologically connected solid body
+- Categorization: Environment
+- Transfer all CityGML-Buildings and CityGML-BuindingParts as single body
+
+**Advantages:**
+
+- reduced import time
+- better performance in the project
+- Surfaces are connected to each other (no redundant geometry)
+- "waterproof"
+
+**Disadvantages:**
+
+- possibly: missing surface attributes
+- for LOD2: success rate usually worse (> 90 %).
+  However, this depends largely on the quality of the data.
+
+**Calculation of the solids:**
+
+- Transfer of the individual point coordinates of the surfaces into topoogical vertices.
+  This means that points no longer have to be stored redundantly and a closed body can be generated later.
+- (Re)calculation of vertices via plane intersection method (intersection of 3 planes)
+- If there are more than 3 planes at a corner point, an attempt is made to perform a section calculation that is as true to the original as possible.
+  In rare cases, the calculation and transfer to Revit can lead to rough outliers.
+- if the calculation fails, so-called "fallbacks" have been implemented (see parameter ***comments***)
+  - original LOD2 buildings are displayed as LOD1 (extrusion of the floor plan by building height)
+  - if this also fails due to a faulty floor plan, a convex envelope is calculated from the floor plan coordinates, which is then again extruded by the building height
