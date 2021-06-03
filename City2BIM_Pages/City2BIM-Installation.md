@@ -4,8 +4,8 @@ Here you can finde the installation guide for the Revit Plugin **City2BIM**.
 
 The installation can be done via the following two ways:
 
-- *Standard case - setup.msi*(Condition: administrator rights)
-- [developer](administrative rights not needed)
+- *Standard case - setup.msi* (Condition: administrator rights)
+- [Developer](#developer) (administrative rights not needed)
 
 ## Standard case - Setup.msi
 
