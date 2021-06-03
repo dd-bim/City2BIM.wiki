@@ -33,7 +33,7 @@ These are 2D surfaces, which are positioned in a separate layer below the projec
 
 **Example (out dated):**
 
-![ALKIS Settings](../Resources/City2BIM/ALKIS2BIM/alkis2bim_data.png)
+![ALKIS Settings](Resources/City2BIM/ALKIS2BIM/alkis2bim_data.png)
 
 ---
 
