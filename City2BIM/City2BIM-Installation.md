@@ -22,7 +22,7 @@ If so please navigate manually to the Addins folder of your installation and cop
 
 ## Developer
 
-*Note:* Up-to-dateness: 02.06.2021; City2BIM-Version: 1.5
+*Note:* Up-to-dateness: 03.06.2021; City2BIM-Version: 1.5 (If something does not work, please feel free to ask us!)
 
 **Requirements:** Visual Studio & Text editor (e.g.: Notepad++)
 
@@ -81,5 +81,28 @@ If so please navigate manually to the Addins folder of your installation and cop
 
 ### Windows Explorer
 
+- Navigate in the explorer to the plugin folder and in it to the *City2RVT.dll* file (path: "*...\City2RVT\bin\x64\Release\City2RVT.dll*").
+- This path of the file should now be clipped. To do this, open the context menu by pressing Shift + RMB. Then click *Copy as path*.
+- Now open the file *City2BIM.addin* (in the top subdirectory of the plugin folder) in a text editor. 
+- In line 10 the *Assembly* tag currently says "City2RVT\City2RVT.dll".  You delete this expression now. Then paste the copied <u>path</u> of the *City2RVT.dll* file at this point. 
+- Delete the quotation marks (") at the beginning and end of the path. Save the file and close the editor.
 
+Now it is necessary to include the file *City2BIM.addin* in Revit. In order for Revit to process this file automatically, it must be stored in <u>one</u> of two possible locations. The two possibilities are a *user-specific* and a *non-user-specific* location.
+
+**User-specific location**
+
+- Copy the file *City2BIM.addin*. 
+- Open the file folder "*AppData*". The easiest way is by using the search bar and type "*%AppData%*".
+- Now navigate to the file folder "*C:\Users\AppData\Roaming\Autodesk\Revit\Addins\20XY*". Paste the copied file *City2BIM.addin* here. 
+- If you use this way you can skip the next paragraph.
+
+**Non-user-specific location**
+
+- Copy the file *City2BIM.addin*.
+- Navigate to the file folder "C:\ProgramData\Autodesk\Revit\Addins\20XY". If you do not see the "*ProgramData*" folder (windows default setting), do the following:
+  - In order to make it visible under Windows, open the *Folder Options* window (*View* -> *Options*).
+  - Select the *View* tab and under "*Hidden files and folders*" and now check "*Show hidden files, folders and drives*" .
+- Now paste the copied *City2BIM.addin* file here.
+
+**Now the plugin is integrated in Revit. When Autodesk Revit is started, the plugin should be present in the ribbon bar. If you are asked whether the plugin should be loaded when opening the program, please confirm this with *Always load*.**
 
