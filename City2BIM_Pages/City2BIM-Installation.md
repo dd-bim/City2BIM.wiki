@@ -1,5 +1,3 @@
-# Installation guide
-
 Here you can finde the installation guide for the Revit Plugin **City2BIM**. 
 
 The installation can be done via the following two ways:
