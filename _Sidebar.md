@@ -12,7 +12,7 @@
 
 - [**IFCTerrain**](IFC-Terrain)
 
-  *Theory*:
+  *Theory background*:
 
   - [Use cases](Use-Cases)
   - [IFC scheme](IFC-Schema)
