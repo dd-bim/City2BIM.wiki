@@ -2,7 +2,7 @@
 
 - ##### [**City2BIM**](Revit-Plugin)
 
-  - [Overview](Overview)
+  - [Overview](City2BIM-Tool-Overview)
   - [Installation guide](City2BIM-Installation)
   - [Georeferencing tool](City2BIM-Georeferencing)
   - [Terrain data (DTM2BIM)](DTM2BIM-Overview)
