@@ -1,12 +1,12 @@
 The functionalities of the plugin can be accessed in the ribbon below the "City2BIM" tab entry.
 
-![Registercard](Resources/City2BIM/ribbon_entry.png)
+![Registercard](Resources/City2BIM/Icons/ribbon_entry.png)
 
 If this entry is **not present**, it must be checked whether the *.addin file* is in the correct location <u>or</u> whether the link in the editable .addin file is set correctly (check our [Installation guide](City2BIM-Installation)).
 
 The *ribbon bar* of the plugin contains the following icons:
 
-![Ribbon-Bar](Resources/City2BIM/ribbon.png)
+![Ribbon-Bar](Resources/City2BIM/Icons/ribbon.png)
 
 The *functionalities* are explained on the separate pages, which you can access [here](Revit-Plugin) or via the sidebar (right side of the browser tab).
 
