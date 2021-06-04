@@ -1,7 +1,5 @@
-#### [**Home**](Home)
-
-- ##### [**City2BIM**](Revit-Plugin)
-
+- [**Home**](Home)
+- [**City2BIM**](Revit-Plugin)
   - [Installation guide](City2BIM-Installation)
   - [Georeferencing tool](City2BIM-Georeferencing)
   - [Terrain data (DTM2BIM)](DTM2BIM-Overview)
