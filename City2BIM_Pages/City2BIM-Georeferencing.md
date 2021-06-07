@@ -62,9 +62,9 @@ Project base point coordinates, take over from:
 - Northings
 - Orthometric Height
 - True North (adapted to Revit-XY)
-
-![ProjectBasePoint](Resources/City2BIM/GeoRef/pbp_ENG.png)
-
+<p align="center">
+<img src="Resources/City2BIM/GeoRef/pbp_ENG.png" alt="ProjectBasePoint">
+</p>
 ---
 
 ### <a name ="ele"/>Elevation
