@@ -33,13 +33,4 @@ In this version we <u>add</u> the support of:
 In the future we would like to support IFC4.3 as well. This is still in draft and can be read here: [IFC 4.3 - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/RC2/HTML/)
 
 We want to add the support of the shape representation: IFCTriangulatedIrregularNetwork (more information 
-[here - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_2/FINAL/HTML/schema/ifcgeometricmodelresource/lexical/ifctriangulatedirregularnetwork.htm) )
-
-
-
-## Outlook
-
-The following is planned in the future:
-
-- export IFC-JSON-files 
-- export ifcOWL (turtle and rdf based)
+[here - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_2/FINAL/HTML/schema/ifcgeometricmodelresource/lexical/ifctriangulatedirregularnetwork.htm))
