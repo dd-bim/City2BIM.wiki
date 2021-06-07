@@ -65,6 +65,7 @@ Project base point coordinates, take over from:
 <p align="center">
 <img src="Resources/City2BIM/GeoRef/pbp_ENG.png" alt="ProjectBasePoint">
 </p>
+
 ---
 
 ### <a name ="ele"/>Elevation
