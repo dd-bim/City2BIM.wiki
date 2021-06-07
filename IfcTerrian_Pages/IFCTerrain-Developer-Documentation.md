@@ -7,7 +7,7 @@ The *developer documentation* provides important information from the developer'
 For the basic structure, the following figure is intended:
 
 <p align="center">
-<img src="Resources/IFCTerrain/IFCTerrain_Process_ENG.png" alt="Overview - IFCTerrain"
+<img src="Resources/IFCTerrain/IFCTerrain_Process_ENG.png" alt="Overview - IFCTerrain" width="500"/>
 </p>
 
 
