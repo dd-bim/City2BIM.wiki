@@ -1,4 +1,6 @@
-![ALKIS-Icons](Resources/City2BIM/Icons/alkis2bim.png)
+<p align="center">
+<img src="Resources/City2BIM/Icons/alkis2bim.png" alt="ALKIS-Icons"
+</p>
 
 The **ALKIS2BIM** function offers the possibility to import official data according to the German ALKIS scheme. Considered:
 
