@@ -14,6 +14,7 @@ These are 2D surfaces, which are positioned in a separate layer below the projec
 ---
 
 ### Settings
+The import can be configured via various settings. In the following you can see an example import:
 
 <p align="center">
 <img src="Resources/City2BIM/ALKIS2BIM/alkis2bim_settings_eng.png" alt="ALKIS Settings" height="400"/>
