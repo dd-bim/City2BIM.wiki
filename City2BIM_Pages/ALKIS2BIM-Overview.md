@@ -33,7 +33,7 @@ These are 2D surfaces, which are positioned in a separate layer below the projec
 - Creation of 2D plans for each ALKIS layer in the floor plans
 - **Categorization** as subregions within a topography surface (this serves as a reference surface).
 
-**Example (out dated):**
+**Example:**
 
 ![ALKIS Settings](Resources/City2BIM/ALKIS2BIM/alkis2bim_data.png)
 
@@ -47,3 +47,19 @@ This function offers the user the possibility to place one or more ALKIS themes 
 
 - the function is (currently) only activated if a terrain was previously created via *[DTM2BIM](DTM2BIM)*
 - it is not recommended to use parcels (*drape Parcels*) and usage types (*drape Usage*) together, because the areas usually overlap each other
+
+---
+
+### Manage Properties
+
+All imported areas have property data at their disposal.<br>Via the Icon:![Icon_Manage_Properties](/Resources/City2BIM/Icons/manage_props.png) you can request the (ALKIS) properties of the **selected** object.
+
+*Example request:*
+
+![Example_Request_Properties](../Resources/City2BIM/ALKIS/example_properties.png)
+
+<u>Please note:</u>
+
+- you can see only the properties of the selected object
+- *manipulate* already existing properties
+- *add & remove* properties

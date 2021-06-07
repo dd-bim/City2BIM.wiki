@@ -58,7 +58,7 @@ All imported areas / lines have property data at their disposal.<br>Via the Icon
 
 <u>Please note:</u>
 
-- you can see the properties of the selected object
+- you can see only the properties of the selected object
 - *manipulate* already existing properties
 - *add & remove* properties
 
