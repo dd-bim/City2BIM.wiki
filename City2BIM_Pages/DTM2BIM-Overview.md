@@ -1,5 +1,6 @@
-<img src="Resources/City2BIM/Icons/dtm2bim.png" alt="DTM2BIM-Icon" horizontal-align="center"/>
-
+<p align="center">
+<img src="Resources/City2BIM/Icons/dtm2bim.png" alt="DTM2BIM-Icon"/>
+</p>
 The plugin enables the import of digital terrain models, which are available as raster.<br>
 Such grid DTMs are usually available from the respective state offices in different grid sizes.
 
