@@ -1,16 +1,15 @@
 The *developer documentation* provides important information from the developer's point of view.
 
-----
-
-Table of Contents
-
-------
+---
 
 ## General structure
 
 For the basic structure, the following figure is intended:
 
-![Overview - IFCTerrain](Resources/IFCTerrain/IFCTerrain_Process_ENG.png)
+<p align="center">
+<img src="Resources/IFCTerrain/IFCTerrain_Process_ENG.png" alt="Overview - IFCTerrain"
+</p>
+
 
 The program flow can be described by nine essential steps.
 
