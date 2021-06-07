@@ -16,7 +16,7 @@ Currenty placeholder. Will be added soon.
 
 
 
-## JSON export [DRAFT]
+## JSON export
 
 The following standards are currently supported. The storage is done in a separate JSON file, which can be used for further processing (for example: semantic web).
 
