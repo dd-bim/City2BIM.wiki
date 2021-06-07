@@ -1,5 +1,3 @@
-<img src="Resources/City2BIM/XPlanung/overview.png" alt="Xplanung_Overview" align="center" width="800"/>
-
 ### General
 
 **Continuation and extension of the City2RVT plugin** as part of the research project "LandBIM" (01.08.2019 to 31.07.2021, HTW Dresden, Faculty of Geoinformation). The following functions have been added:
