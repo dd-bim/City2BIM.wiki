@@ -1,4 +1,6 @@
-![City2BIM-Icon](Resources/City2BIM/Icons/city2bim.png)
+<p align="center">
+<img src="Resources/City2BIM/Icons/city2bim.png" alt="City2BIM-Icon">
+</p>
 
 The **City2BIM** function offers the possibility to *import* buildings from *CityGml files*. In Germany (and other countries) 3D-models are governmental held in CityGml format (OGC standard - read [here](https://www.ogc.org/standards/citygml)). The plugin offers the possibility to import buildings from these files to Revit.
 
