@@ -13,4 +13,4 @@ Such grid DTMs are usually available from the respective state offices in differ
 
 Example (with city model buildings):
 
-<img src="Resources/City2BIM/Icons/dtm_data.png" alt="DTM_Example"/>
+<img src="Resources/City2BIM/DTM2BIM/dtm2bim_data.png" alt="DTM_Example" width="400"/>
