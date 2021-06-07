@@ -16,7 +16,7 @@ These are 2D surfaces, which are positioned in a separate layer below the projec
 ### Settings
 
 <p align="center">
-<img src="Resources/City2BIM/ALKIS2BIM/alkis2bim_settings_eng.png" alt="ALKIS Settings"/>
+<img src="Resources/City2BIM/ALKIS2BIM/alkis2bim_settings_eng.png" alt="ALKIS Settings" height="700"/>
 </p>
 
 ---
