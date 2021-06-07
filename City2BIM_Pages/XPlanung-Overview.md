@@ -2,11 +2,10 @@
 
 **Continuation and extension of the City2RVT plugin** as part of the research project "LandBIM" (01.08.2019 to 31.07.2021, HTW Dresden, Faculty of Geoinformation). The following functions have been added:
 
-- **Import XPlanung-file:** Import of XPlanung data (data of urban land use planning)
-
-- **Exports XPlanung to IFC:** Own IFC exporter with the possibility to filter data to be exported
-- **Modify/Hide Layer in view: **Tool for showing and hiding imported layers by theme complexes
-- **Properties/Properties to edit: ** Display, editing and storage of factual data as a clearer alternative to "shared parameters"
+- **Import XPlanung-file**: Import of XPlanung data (data of urban land use planning)
+- **Exports XPlanung to IFC**: Own IFC exporter with the possibility to filter data to be exported
+- **Modify/Hide Layer in view**: Tool for showing and hiding imported layers by theme complexes
+- **Properties/Properties to edit**: Display, editing and storage of factual data as a clearer alternative to "shared parameters"
 - Management of property data in Revit "data storages"
 
 ---
