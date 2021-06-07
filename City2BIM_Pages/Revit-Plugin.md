@@ -13,9 +13,10 @@ We Support:
 - Import of **city models** via *server request* or *file-based* 
 - Import of **ALKIS** data (german standard for parcels, usage, building contours) 
 - Import of **Urban development planning** (Notice: german standard; "XPlanung")
-- ~~Import of **Survey data**~~ (DXF files; work in progress)
-- ~~Import via **DataCat**~~ (work in progress)
 - IFC Export (work in progress)
+- ~~Import of **Surveyorsplan data**~~ (DXF files; work in progress)
+- ~~Import via **DataCat**~~ (work in progress)
+
 
 ## User documentation
 
@@ -29,15 +30,13 @@ For a better overview we have small information pages (GitHub Wiki) on the follo
   - [Import of AKLIS data (ALKIS2BIM)](ALKIS2BIM-Overview)
   - [Import of Urban development plan (XPlanung)](XPlanung-Overview)
   - [IFC Export](City2BIM-IFC-Export)
-  - DataCat (work in progress)
-  - Surveyorsplan2Revit
+  - ~~DataCat (work in progress)~~
+  - ~~Surveyorsplan2Revit~~
 
 ## Developer documentation
 The Developer documentation provides important concepts and background information from a plugin development perspective. 
 
 - Pages will follow soon...
-
-  <br>
 
 ## Built With
 
