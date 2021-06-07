@@ -56,7 +56,7 @@ All imported areas / lines have property data at their disposal.<br>Via the Icon
 
 *Example request:*
 
-![Example_Request](Resources/City2BIM/XPlanung/import_example_properties.png)
+![Example_Request_Properties](Resources/City2BIM/XPlanung/import_example_properties.PNG)
 
 <u>Please note:</u>
 
