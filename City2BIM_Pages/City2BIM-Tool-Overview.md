@@ -95,7 +95,7 @@ This requires a selection of the geometry type:
 
 | LOD2 Buildings | as surface models (Surfaces) | as volume body (Solid)
 |--------|--------|
-|<img src="Resources/City2BIM/City2BIM/city2bim_unselek.png" alt="LOD2Bldg" width="300"/>|<img src="Resources/City2BIM/City2BIM/city2bim_surf_selek.png" alt="LOD2Surfaces" width="300"/>|<img src="Resources/City2BIM/City2BIM/city2bim_sel_solid.png" alt="LOD2Surfaces" width="300"/>
+|<img src="Resources/City2BIM/City2BIM/city2bim_unselek.png" alt="LOD2Bldg" width="200"/>|<img src="Resources/City2BIM/City2BIM/city2bim_surf_selek.png" alt="LOD2Surfaces" width="200"/>|<img src="Resources/City2BIM/City2BIM/city2bim_sel_solid.png" alt="LOD2Surfaces" width="200"/>
 
 Regardless of the selection, the following operations are *always* performed:
 
