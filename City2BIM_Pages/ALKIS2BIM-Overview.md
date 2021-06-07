@@ -56,7 +56,7 @@ All imported areas have property data at their disposal.<br>Via the Icon:![Icon_
 
 *Example request:*
 
-![Example_Request_Properties](../Resources/City2BIM/ALKIS/example_properties.png)
+![Example_Request_Properties](Resources/City2BIM/ALKIS/example_properties.png)
 
 <u>Please note:</u>
 
