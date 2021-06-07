@@ -39,7 +39,7 @@ These are 2D surfaces, which are positioned in a separate layer below the projec
 
 ---
 
-### Texturing on terrain surface (Drape on Terrain)
+### Drape on Terrain
 
 This function offers the user the possibility to place one or more ALKIS themes directly on the terrain. This is especially suitable for visual presentation purposes. (Image example, see image in overview).
 
