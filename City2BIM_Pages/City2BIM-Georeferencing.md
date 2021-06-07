@@ -6,7 +6,7 @@ A tool for *checking* or *changing* the *georeferencing* in *IFC files* is also 
 
 ## Revit - Tool Overview
 
-In Revit via the following ICON ![Icon_GeoRef](Resources/City2BIM/Icons/georef.png) you can access our georeferencing tool.
+In Revit via the following icon ![Icon_GeoRef](Resources/City2BIM/Icons/georef.png) you can access our georeferencing tool.
 
 The actual tool looks like this:
 
