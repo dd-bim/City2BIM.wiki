@@ -27,7 +27,7 @@ For a better overview we have small information pages (GitHub Wiki) on the follo
   - [Import of terrain data (DTM2BIM)](DTM2BIM-Overview)
   - [Import of city models (City2BIM)](City2BIM-Tool-Overview)
   - [Import of AKLIS data (ALKIS2BIM)](ALKIS2BIM-Overview)
-  - [Import of Urban development plan (XPlanung)](XPlanung)
+  - [Import of Urban development plan (XPlanung)](XPlanung-Overview)
   - [IFC Export](City2BIM-IFC-Export)
   - [DataCat (work in progress)](DataCat-Tool-Overview)
   - [Surveyorsplan2Revit](Surveyorsplan2Revit-Overview)
