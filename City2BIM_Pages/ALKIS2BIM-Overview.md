@@ -1,5 +1,5 @@
 <p align="center">
-<img src="Resources/City2BIM/Icons/alkis2bim.png" alt="ALKIS-Icons"
+<img src="Resources/City2BIM/Icons/alkis2bim.png" alt="ALKIS-Icons"/>
 </p>
 
 The **ALKIS2BIM** function offers the possibility to import official data according to the German ALKIS scheme. Considered:
@@ -15,7 +15,9 @@ These are 2D surfaces, which are positioned in a separate layer below the projec
 
 ### Settings
 
-![ALKIS Settings](Resources/City2BIM/ALKIS2BIM/alkis2bim_settings_eng.png)
+<p align="center">
+<img src="Resources/City2BIM/ALKIS2BIM/alkis2bim_settings_eng.png" alt="ALKIS Settings"/>
+</p>
 
 ---
 
