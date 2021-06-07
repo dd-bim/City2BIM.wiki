@@ -11,7 +11,7 @@ We already support in this version:
 - the export of: 
   - STEP Physical File (SPF) (*.ifc)
   - Extensible Markup Language (XML) (*.ifcXML) ([Documentation - buildingSMART](https://technical.buildingsmart.org/standards/ifc/ifc-formats/)) (ISO 10303-28:2007)
-- support shape representation (more information [here](IFCTerrain/Terrain-Models)): 
+- support shape representation (more information [here](Terrain-Models)): 
   - IFC**G**eometric**C**urve**S**et (GCS) 
   - IFC**S**hell**B**ased**S**urface**M**odel (SBSM) 
 
@@ -32,7 +32,8 @@ In this version we <u>add</u> the support of:
 
 In the future we would like to support IFC4.3 as well. This is still in draft and can be read here: [IFC 4.3 - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/RC2/HTML/)
 
-We want to add the support of the shape representation: IFCTriangulatedIrregularNetwork (more information [here - buildingSMART](IfcTriangulatedIrregularNetwork - buildingSMART))
+We want to add the support of the shape representation: IFCTriangulatedIrregularNetwork (more information 
+[here - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_2/FINAL/HTML/schema/ifcgeometricmodelresource/lexical/ifctriangulatedirregularnetwork.htm) )
 
 
 
