@@ -1,22 +1,20 @@
-## General
+## Concept
 
-The software supports the concept of different levels of georeferencing. This can be read in the following paper: 
+The software supports the concept of different levels of georeferencing. This can be read in the following paper: [Paper](https://jgcc.geoprevi.ro/docs/2019/10/jgcc_2019_no10_3.pdf); [Presentation](https://dd-bim.org/wp-content/uploads/2020/02/DD-BIM-Arbeitstreffen-2018-06-07-Georef.pdf)
 
-- [Paper](https://jgcc.geoprevi.ro/docs/2019/10/jgcc_2019_no10_3.pdf)
-- [Presentation](https://dd-bim.org/wp-content/uploads/2020/02/DD-BIM-Arbeitstreffen-2018-06-07-Georef.pdf)
+**IFCTerrain** supports [Level 30](#Level-30), [Level 40](#Level-40) and [Level 50](#Level-50).
 
-
+![LoGeoRef_IFCTerrain](Resources/IFCTerrain/LoGeoRef_Overview.PNG) 
 
 ## Level 30
 
-- Referencing in entity IfcSite by:
-  - IFCLocalPlacement
-  - IFCAxis2Placement3D
-    - use of IfcCartesionPoint (3D-Position) & 2x IfcDirection (Rotation)
+- Referencing in entity *IfcSite* by:
+  - *IfcLocalPlacement*
+  - *IfcAxis2Placement3D* (Location (XYZ), Axis, RefDirection)
 
 **Graphical User Interface**
 
-![LoGeoRef30](Resources/IFCTerrain_LoGeoRef.PNG)
+![LoGeoRef30_GUI](Resources/IFCTerrain/LoGeoRef40_GUI.PNG)
 
 * Selection of *default*: place the coordinate origin in the middle of the total project area
 * Selection of *user specific*: input X-, Y- and Z- values 
@@ -25,10 +23,20 @@ The software supports the concept of different levels of georeferencing. This ca
 
 ## Level 40
 
-Placeholder
+- Referencing in entity *IfcProject* by:
+  - *IfcGeometricRepresentationContext* (include Rotation for True North)
+  - *IfcAxis2Placement3D* (Location (XYZ), Axis, RefDirection)
+
+**Graphical User Interface**
+
+![LoGeoRef40_GUI](Resources/IFCTerrain/LoGeoRef40_GUI.PNG)
 
 
 
-## Level 50 (only above IFC2x3)
+## Level 50
 
-Placeholder
+**Note**: Only available above IFC2x3!
+
+**Graphical User Interface**
+
+![LoGeoRef40_GUI](Resources/IFCTerrain/LoGeoRef50_GUI.PNG)

@@ -122,9 +122,9 @@ The attributes of the respective file format are to be added. (All other attribu
 
 The windows-batch program is a executive testing software. It reads from the ``IFCTerrainTestData``the config data (``IFCTerrainTestData/ 99_JSON``) and is exporting the results of the test data to the export folder (``IFCTerrainTestData/ 00_Export``). This folder will be opened automatically. It creates test IFC-data for:
 
-- [x] TIN (LandXML, CityGML)
-- [x] CAD (DXF)
-- [x] GRID (XYZ)
-- [x] REB (DA45, DA49, DA58)
-- [x] GEOgraf (OUT)
+- [ ] TIN (LandXML, CityGML)
+- [ ] CAD (DXF)
+- [ ] GRID (XYZ)
+- [ ] REB (DA45, DA49, DA58)
+- [ ] GEOgraf (OUT)
 - [ ] ~~Database (PostGIS)~~ (currently not available) 

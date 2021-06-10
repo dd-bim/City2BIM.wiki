@@ -1,12 +1,10 @@
-The IFC data format provides multiple ways to store terrain information. The following subsections contain explanations for these terrain model concepts in IFC, that are supported by IFCTerrain.
+The shape of a terrain can be described in three different ways. To link an Object with its geometric representation, the entity IfcShapeRepresentation is used. In the IFC 2x3 scheme, this can be done very easy be using IfcGeometricCurveSet or more complex with IfcShellBasedSurfaceModel. With IFC4 the representation via IfcTriangulatedFaceSet is possible.
 
 - [Overview](#overview)
 - [IfcGeometricCurveSet](#ifcgcs)
 - [IfcShellBasedSurfaceModel](#ifcsbsm)
 - [IfcTriangulatedFaceSet](#ifctfs)
 - [~~IfcTriangulatedIrregularNetwork~~](#ifctin)
-
-
 
 ## <a name="overview"/> Overview
 
@@ -19,6 +17,18 @@ The following table gives you a overview about the shape settings (adapted form 
 | **Points & breaklines**                                | best                  | no                         | no                      | no                               |
 | **TIN**                                                | possible              | good                       | best                    | best                             |
 | **TIN** with **explicit break edges**, holes and voids | no                    | no                         | no                      | best                             |
+
+The following graphic shows **Concepts** for Geometric Representation that IFCTerrain is able to export:
+
+<p align="center">
+    <img src="Resources/IFCTerrain/Shape_Repres_Overview.PNG" alt="Shape Representation Overview" width="700"
+</p>
+
+**Simplified:** Geometric Curve Set (left) - Shell Based Surface Model (middle) - Triangulated Face Set (right)
+
+<p align="center">
+    <img src="Resources/IFCTerrain/shape_schema.PNG" alt="Shape Representation schematic"
+</p>
 
 
 
@@ -44,7 +54,7 @@ IfcShellBasedSurfaceModel represents a shape by a set of open or closed shells. 
 
 ## <a name="ifctfs"/> IfcTriangulatedFaceSet
 
-_NOTE:_ The type IfcTriangulatedFaceSet is **only available in schema IFC4** and NOT in IFC2x3!
+_NOTE:_ The type IfcTriangulatedFaceSet is **only available in schema IFC4** and NOT in *IFC2x3*!
 
 The IfcTriangulatedFaceSet is a tessellated face set with all faces being bound by triangles. 
 
