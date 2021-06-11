@@ -37,6 +37,14 @@ The software supports the concept of different levels of georeferencing. This ca
 
 **Note**: Only available above IFC2x3!
 
+- Referencing in entity *IfcProject* by:
+  - *IfcGeometricRepresentationContext*
+  - *IfcMapConversion* (Location (xyz), Axis, RefDirection and *Scale*)
+  - *IfcProjectedCRS* (include metadata)
+    - MapProjection (EPSG)
+    - MapZone
+    - MapUnit (IfcSIUnit)
+
 **Graphical User Interface**
 
 ![LoGeoRef40_GUI](Resources/IFCTerrain/LoGeoRef50_GUI.PNG)
