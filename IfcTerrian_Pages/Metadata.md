@@ -10,15 +10,9 @@ Here you can store information directly in the IFC file. This means:
 
 
 
-## IFC property set [PLACEHOLDER]
+## Metadata
 
-Currenty placeholder. Will be added soon.
-
-
-
-## JSON export
-
-The following standards are currently supported. The storage is done in a separate JSON file, which can be used for further processing (for example: semantic web).
+The following standards are currently supported. 
 
 #### DIN SPEC 91391-2 (Common Data Environments (CDE) for BIM projects)
 
@@ -34,3 +28,9 @@ The following standards are currently supported. The storage is done in a separa
 - Input of all supported metadata. Currently unavailable:
   - export of Bounding Box
   - Accuracy - horizontal / vertical 
+
+## Export
+
+**IFC property set**: The first way is to store the metadata via IfcPropertySets. 
+
+**JSON export**: It is also possible to store the metadata in a separate JSON file, which can be used for further processing (for example: semantic web).
