@@ -4,26 +4,6 @@ This document provides description and explains the functionality of the IFCTerr
 
 Keep in mind that IFCTerrain generates IFC files according to the specified standards of buildingSMART. Unfortunately not every software that works with IFC files is able to interpret these files completely. The following table contains information on how some available software can interpret IFCTerrain-generated IFC files.
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-9wq8{border-color:inherit;text-align:center;vertical-align:middle}
-.tg .tg-5lue{background-color:#FBE4D5;text-align:center;vertical-align:middle}
-.tg .tg-wa1i{font-weight:bold;text-align:center;vertical-align:middle}
-.tg .tg-637n{background-color:#E2EFD9;text-align:center;vertical-align:top}
-.tg .tg-4v7k{background-color:#FCB2B2;border-color:inherit;text-align:center;vertical-align:top}
-.tg .tg-uzvj{border-color:inherit;font-weight:bold;text-align:center;vertical-align:middle}
-.tg .tg-ir8m{background-color:#E2EFD9;border-color:inherit;text-align:center;vertical-align:middle}
-.tg .tg-321r{background-color:#FBE4D5;border-color:inherit;text-align:center;vertical-align:middle}
-.tg .tg-6n5m{background-color:#E2EFD9;border-color:inherit;text-align:center;vertical-align:top}
-.tg .tg-nrix{text-align:center;vertical-align:middle}
-.tg .tg-tdtj{background-color:#FCB2B2;text-align:center;vertical-align:top}
-.tg .tg-fmx5{background-color:#FCB2B2;text-align:center;vertical-align:middle}
-.tg .tg-q6ie{background-color:#FBE4D5;text-align:center;vertical-align:top}
-</style>
 <table class="tg">
 <thead>
   <tr>
