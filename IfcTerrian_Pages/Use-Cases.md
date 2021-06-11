@@ -1,6 +1,4 @@
-This document provides description and explains the functionality of the IFCTerrain software tool. The main purpose of IFCTerrain is transforming terrain models of different data formats into IFC (Industry Foundation Classes), which is the common open data exchange format in BIM (Building Information Modeling).
-
-## Usability of generated IFC files in other software
+**Usability of generated IFC files in other software**
 
 Keep in mind that IFCTerrain generates IFC files according to the specified standards of buildingSMART. Unfortunately not every software that works with IFC files is able to interpret these files completely. The following table contains information on how some available software can interpret IFCTerrain-generated IFC files.
 
