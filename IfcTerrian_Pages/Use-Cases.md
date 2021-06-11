@@ -30,7 +30,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-ir8m">✓</td>
   </tr>
   <tr>
-    <td class="tg-9wq8">Verarbeitung</td>
+    <td class="tg-9wq8">Processing</td>
     <td class="tg-ir8m">✓</td>
     <td class="tg-ir8m">✓</td>
     <td class="tg-321r">🗶*</td>
@@ -49,7 +49,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-4v7k">🗶</td>
   </tr>
   <tr>
-    <td class="tg-9wq8">Verarbeitung</td>
+    <td class="tg-9wq8">Processing</td>
     <td class="tg-6n5m">✓</td>
     <td class="tg-6n5m">✓</td>
     <td class="tg-6n5m">✓</td>
@@ -68,7 +68,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-4v7k">🗶</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-5lue">🗶*</td>
     <td class="tg-637n">✓</td>
     <td class="tg-637n">✓</td>
@@ -87,7 +87,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-637n">✓</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-637n">✓*</td>
     <td class="tg-637n">✓</td>
     <td class="tg-5lue">🗶**</td>
@@ -106,7 +106,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-637n">✓</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-tdtj">🗶</td>
     <td class="tg-637n">✓</td>
     <td class="tg-637n">✓</td>
@@ -125,10 +125,10 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-tdtj">🗶</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-tdtj">🗶</td>
-    <td class="tg-637n">✓</td>
-    <td class="tg-637n">✓</td>
+    <td class="tg-637n">(✓)</td>
+    <td class="tg-637n">(✓)</td>
     <td class="tg-tdtj">🗶</td>
     <td class="tg-tdtj">🗶</td>
     <td class="tg-tdtj">🗶</td>
@@ -144,7 +144,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-637n">✓</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-637n">✓</td>
     <td class="tg-637n">✓</td>
     <td class="tg-637n">✓</td>
@@ -163,7 +163,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-637n">✓</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-tdtj">🗶</td>
     <td class="tg-637n">✓</td>
     <td class="tg-637n">✓</td>
@@ -182,7 +182,7 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
     <td class="tg-637n">✓</td>
   </tr>
   <tr>
-    <td class="tg-nrix">Verarbeitung</td>
+    <td class="tg-nrix">Processing</td>
     <td class="tg-tdtj">🗶</td>
     <td class="tg-q6ie">(✓)</td>
     <td class="tg-q6ie">(✓)</td>
@@ -192,4 +192,20 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
   </tr>
 </tbody>
 </table>
+
+**Legend**
+
+✓|BIM workflows possible
+
+(✓)|more like CAD workflows
+
+🗶*|Conditional processing (Entities and property data recognized, but no graphical representation possible)
+
+🗶| <u>no</u> Processing / Import possible
+
+*Autodesk Revit*:
+
+✓*|Model is transferred directly into a topography element
+
+🗶**|only as referenced model otherwise no processing possible
 
