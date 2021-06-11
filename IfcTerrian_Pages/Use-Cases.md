@@ -184,11 +184,11 @@ Keep in mind that IFCTerrain generates IFC files according to the specified stan
   <tr>
     <td class="tg-nrix">Verarbeitung</td>
     <td class="tg-tdtj">🗶</td>
-    <td class="tg-q6ie">✓</td>
-    <td class="tg-q6ie">✓</td>
+    <td class="tg-q6ie">(✓)</td>
+    <td class="tg-q6ie">(✓)</td>
     <td class="tg-tdtj">🗶</td>
-    <td class="tg-q6ie">✓</td>
-    <td class="tg-q6ie">✓</td>
+    <td class="tg-q6ie">(✓)</td>
+    <td class="tg-q6ie">(✓)</td>
   </tr>
 </tbody>
 </table>
