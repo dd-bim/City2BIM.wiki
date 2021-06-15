@@ -5,7 +5,7 @@ The user documentation provides:
 
 - explanations of the *possible [use cases](Use-Cases)*
 
-- essential basics to the supported **[IFC scheme](IFC-Schema)**, *[[IFC entities](Terrain-Models)**, **[Georeferencing](Level-of-Georeferencing), [Metadata](Metadata)**
+- essential basics to the supported **[IFC scheme](IFC-Schema)**, **[IFC entities](Terrain-Models)**, **[Georeferencing](Level-of-Georeferencing), [Metadata](Metadata)**
 
 - descriptions for handling the **[Graphical User Interface (GUI)](IFCTerrain-GUI)** or use of **[Batch](IFCTerrain-Command)**
 
