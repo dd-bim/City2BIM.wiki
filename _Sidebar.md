@@ -1,6 +1,6 @@
 - [**Home**](Home)
 - [**City2BIM**](Revit-Plugin)
-  - [Overview & Workflow](City2BIM-Tool-Overview)
+  - [Overview & Workflow](City2BIM-Overview)
   - [Installation guide](City2BIM-Installation)
   - [Georeferencing tool](City2BIM-Georeferencing)
   - [Terrain data (DTM2BIM)](DTM2BIM-Overview)
