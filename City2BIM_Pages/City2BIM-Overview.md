@@ -30,9 +30,3 @@ In the following, we will briefly describe how to use the plugin in the best pos
 - then relevant geodata can be imported
   - Attention: it must be ensured that <u>all</u> geodata are in the **same** reference system
 - If one or more ALKIS themes are to be draped on the terrain, the terrain must be imported <u>before</u> the ALKIS import is performed
-
-**Linking to the relevant tools:**
-
-- [Georeferencing]()
-- 
-
