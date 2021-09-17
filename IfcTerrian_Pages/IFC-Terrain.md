@@ -26,6 +26,7 @@ The [developer documentation](IFCTerrain-Developer-Documentation) provides impor
 - [ixmilia](https://github.com/ixmilia) (DXF processing)
 - [Npgsql](https://www.npgsql.org/) (PostgreSQL querys)
 - [Newtonsoft](https://www.newtonsoft.com/json) (JSON processing)
+- [NetTopologySuite](https://github.com/NetTopologySuite/NetTopologySuite) (geometric calculations)
 - [Serilog](https://serilog.net/) (Logging)
 - [RestSharp](https://restsharp.dev/) (REST API querys)
 
