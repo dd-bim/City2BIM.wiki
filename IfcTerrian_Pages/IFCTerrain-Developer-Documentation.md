@@ -32,7 +32,7 @@ To use the **Command**, the user must provide input data (JSON file). This can b
 The file:
 
 ```c#
-BIMGISInteropLibs/IFCTerrain/JsonSettings.cs
+BIMGISInteropLibs/IfcTerrain/Config.cs
 ```
 
 is essential for the **control of the entire program flow**. Three classes are implemented:
@@ -56,7 +56,7 @@ is essential for the **control of the entire program flow**. Three classes are i
 Another essential file for successful execution of a conversion is: 
 
 ```
-BIMGISInteropLibs/IFCTerrain/ConnectionInterface.cs
+BIMGISInteropLibs/IfcTerrain/ConnectionInterface.cs
 ```
 
 This is used by both program parts (GUI and Command) to read the input data set and write it as an IFC file.
