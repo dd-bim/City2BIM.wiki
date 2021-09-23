@@ -32,6 +32,7 @@
     - [City2IFC](City2IFC-Mindmap)
   - [IFCTerrain](IFCTerrain-Developer-Documentation)
   - [BIMGISInteropLibs](BIMGIS-InteropLibs)
+    - [Common Issues - Overview](Common-Issues)
     - [Setup and Debug](Setup-and-Debug)
   - [RoadMap](RoadMap) (Project staff)
 
