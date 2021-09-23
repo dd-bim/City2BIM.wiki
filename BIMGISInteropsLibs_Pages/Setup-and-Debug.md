@@ -42,7 +42,7 @@ What do we need?
 
 3. Start "Visual Studio" on the right side there is a possibility "**Clone a repository**" through the context menu (header: "Get started"). 
 
-   ![image-20210923103431721](C:\Users\bmace129\AppData\Roaming\Typora\typora-user-images\image-20210923103431721.png)
+   ![Clone-Repository](Resources/Dev/VS_CloneRepro.PNG)
 
    Now go to the "[main page](https://github.com/dd-bim/City2BIM)" of the repository. The button "Code" hides the possibility to get the "git path". For "City2BIM-Repository" it should be: https://github.com/dd-bim/City2BIM.git. This one is need (as you can see in the picture above) to set the "*Repository location*".
 
