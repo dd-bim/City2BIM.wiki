@@ -62,5 +62,5 @@ What do we need?
 
 ![SlnStart](D:\00_Repositorys\City2BIM_Wiki\Resources\Dev\SlnStart.PNG)
 
-Häufige Fehlermeldungen & Lösungen:
+Normally there should be no more error messages. Via the following page common issues & solutions can be read: [Link](Common-Issues)
 
