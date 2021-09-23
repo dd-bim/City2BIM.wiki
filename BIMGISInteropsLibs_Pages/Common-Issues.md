@@ -2,7 +2,7 @@
 
 If the Autodesk Revit API cannot be found (as in the picture below).
 
-![RevitAPI_Error](D:\00_Repositorys\City2BIM_Wiki\Resources\Dev\RevitAPI_Error.PNG)
+![RevitAPI_Error](Resources/Dev/RevitAPI_Error.PNG)
 
 If the Autodesk Revit API is missing, this can be fixed via the *following workflow*:
 
