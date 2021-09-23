@@ -1,7 +1,7 @@
 ## Roadmap
 
 - [Clone repository](#repro)
-- Check & Update repository
+- [Check & Update repository](#check)
 - Testing, Updating & Debugging
 - Git-Commit, Git-Push- & Git-Merge
 
@@ -13,7 +13,7 @@ What do we need?
 
 - Text editor ([Notepad++](https://notepad-plus-plus.org/downloads/))
 - [Visual Studio (Community)](https://visualstudio.microsoft.com/de/vs/community/)
-- [Git (for Windows)](https://gitforwindows.org/) (not needed, but also useful: [Tortoise Git](https://tortoisegit.org/))#
+- [Git (for Windows)](https://gitforwindows.org/) (not needed, but also useful: [Tortoise Git](https://tortoisegit.org/))
 - ([Autodesk Revit](https://www.autodesk.de/education/edu-software/overview?sorting=featured&filters=individual))
 
 ###### How to start? 
@@ -52,7 +52,7 @@ What do we need?
 
 4. Open the "*GeospatialEngineeringBIM.sln*".
 
-   ![ErrorMessageGEMSolution](D:\00_Repositorys\City2BIM_Wiki\Resources\Dev\ErrorMessageGEMSolution.PNG)
+   ![ErrorMessageGEMSolution](Resources/Dev/ErrorMessageGEMSolution.PNG)
 
    If this error message appears. This can be confirmed with "OK". 
 
@@ -60,7 +60,19 @@ What do we need?
 
    In the *solution explorer* via "*Solution 'GeospatialEngineeringBIM'*" it is possible to build the whole solution (right mouse button ->  build solution). You can also build specific projects via the solution explorer.
 
-![SlnStart](D:\00_Repositorys\City2BIM_Wiki\Resources\Dev\SlnStart.PNG)
+![SlnStart](Resources/Dev/SlnStart.PNG)
 
 Normally there should be no more error messages. Via the following page common issues & solutions can be read: [Link](Common-Issues)
 
+### <a name="check"/> **Check & Update repository**
+
+In this section we want to give you some information about NuGet package manager. Via the "*Solution Explorer*" it is possible to start the NuGet package manager. *Note*: a package can be installed in different projects. It is not necessary to add the reference to the package to each project. 
+
+![NuGetManager](Resources/Dev/NuGetManager.PNG)
+
+In general the four context menus can be used for:
+
+- *Browse* -> Search & Add libraries
+- *Installed* -> Overview of the installed libraries (here you can uninstall libs, if not needed anymore). As you can see in the picture above. The chosen library is only added to one project. 
+- *Updates* -> manage the different versions of the packages (Note: sometimes it may be necessary to make an update because there are security holes or similar -> this is represented by a yellow triangle with an exclamation mark, as shown in the picture above)
+- *Consolidate* -> if you update a package in a specific project but it is also installed in the solution in another project (with another version) you can manage here the differences and update packages
