@@ -76,3 +76,10 @@ In general the four context menus can be used for:
 - *Installed* -> Overview of the installed libraries (here you can uninstall libs, if not needed anymore). As you can see in the picture above. The chosen library is only added to one project. 
 - *Updates* -> manage the different versions of the packages (Note: sometimes it may be necessary to make an update because there are security holes or similar -> this is represented by a yellow triangle with an exclamation mark, as shown in the picture above)
 - *Consolidate* -> if you update a package in a specific project but it is also installed in the solution in another project (with another version) you can manage here the differences and update packages
+
+### <a name="testing"/>**Testing, Updating & Debugging**
+
+In this section we want to give you a small introduction in how to: test software, update code and how to debug. This is just a very small overview to getting started. 
+
+**Debugger** this is the most important tool. By means of this tool you can see the "accompany the software" and values of variables or also check whether the program behaves as desired.
+
