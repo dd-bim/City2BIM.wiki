@@ -32,5 +32,6 @@
     - [City2IFC](City2IFC-Mindmap)
   - [IFCTerrain](IFCTerrain-Developer-Documentation)
   - [BIMGISInteropLibs](BIMGIS-InteropLibs)
+    - [Setup and Debug](Setup-and-Debug)
   - [RoadMap](RoadMap) (Project staff)
 
