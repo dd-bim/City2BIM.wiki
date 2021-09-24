@@ -2,7 +2,7 @@
 
 - [Clone repository](#repro)
 - [Check & Update repository](#check)
-- Testing, Updating & Debugging
+- [Testing, Updating & Debugging](#testing)
 - Git-Commit, Git-Push- & Git-Merge
 
 ### <a name="repro"/> **Clone repository**
@@ -81,5 +81,5 @@ In general the four context menus can be used for:
 
 In this section we want to give you a small introduction in how to: test software, update code and how to debug. This is just a very small overview to getting started. 
 
-**Debugger** this is the most important tool. By means of this tool you can see the "accompany the software" and values of variables or also check whether the program behaves as desired.
+**Debugger** this is the most important tool. By means of this tool you can see the "accompany the software" and value of variables or also check whether the program behaves as desired. 
 

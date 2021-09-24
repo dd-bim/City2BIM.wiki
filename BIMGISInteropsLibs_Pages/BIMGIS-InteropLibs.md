@@ -6,7 +6,7 @@ The structure is as follows:
 
 - BimGisCad (Author: Enrico Romanschek): 
   - Library for geometric calculations; will be discontinued!
-  - Note: currently still used in program code; need to be replaced by "[topology-relations ](https://github.com/dd-bim/topology-relations)" or custom classes & functions in the future
+  - Note: currently still used in program code; need to be replaced by "[topology-relations](https://github.com/dd-bim/topology-relations)" or custom classes & functions in the future
 - BIMGISInteropLibs:
   - "Heart" of the Solution, here lies the logic for all software components
   - different folders are available for different functionalities
