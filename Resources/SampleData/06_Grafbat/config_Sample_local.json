@@ -1,0 +1,16 @@
+{
+  "filePath": "D:\\Sample_local.out",
+  "fileName": "Sample_local.out",
+  "fileType": 3,
+  "destFileName": "D:\\sample_local.ifc",
+  "logFilePath": "D:\\",
+  "verbosityLevel": 2,
+  "outIFCType": 1,
+  "outSurfaceType": 1,
+  "siteName": "Terrain",
+  "projectName": "Project title",
+  "editorsOrganisationName": "HTW Dresden - DD BIM",
+  "editorsFamilyName": "...",
+  "editorsGivenName": "...",
+  "horizonFilter": ""
+}
