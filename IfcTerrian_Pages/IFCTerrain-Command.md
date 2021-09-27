@@ -82,13 +82,13 @@ The attributes of the respective file format are to be added. (All other attribu
 
 Sample dataset: 
 - "Jena" <a href="Resources/SampleData/03_DXF/DGM_Jena.dxf" download>dxf file</a>
-| <a href="Resources/SampleData/03_DXF/config_DGM_Jena.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+| <a href="Resources/SampleData/03_DXF/config_DGM_Jena.json" mimetype="application/json"  download>config</a>
 
  - "Heimbach" <a href="Resources/SampleData/03_DXF/Heimbach.dxf" download>dxf file</a>
-| <a href="Resources/SampleData/03_DXF/config_Heimbach.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+| <a href="Resources/SampleData/03_DXF/config_Heimbach.json" mimetype="application/json"  download>config</a>
 
 - "Breaklines" <a href="Resources/SampleData/03_DXF/MiniDGM.dxf" download>dxf file</a>
-| <a href="Resources/SampleData/03_DXF/config_miniDGM.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+| <a href="Resources/SampleData/03_DXF/config_miniDGM.json" mimetype="application/json" download>config</a>
 
 
 | attribute | vale range  | description                                                  |
@@ -102,10 +102,10 @@ Sample dataset:
 
 Sample dataset: 
 - "nunosurf" <a href="Resources/SampleData/01_LandXML/nunosurf.xml" download>LandXML file</a>
-| <a href="Resources/SampleData/01_LandXML/config_nunosurf.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+| <a href="Resources/SampleData/01_LandXML/config_nunosurf.json" mimetype="application/json"  download>config</a>
 
 - "DGM Jena" <a href="Resources/SampleData/01_LandXML/DGM_Jena.xml" download>LandXML file</a>
-| <a href="Resources/SampleData/01_LandXML/config_DGM_Jena.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+| <a href="Resources/SampleData/01_LandXML/config_DGM_Jena.json" mimetype="application/json"  download>config</a>
 
 
 | attribute | vale range  | description                                                  |
