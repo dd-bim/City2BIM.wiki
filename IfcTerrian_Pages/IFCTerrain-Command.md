@@ -12,6 +12,7 @@ generating terrain models in IFC format.  For that, a ***.json file*** is **requ
   - [Attributes (file specific)](#attributes-generic)
     - [DXF - Drawing Interchange File Format](#dxf)
     - [TIN - LandXML](#landXML)
+    - [TIN - CityGML](#cityGML)
     - [REB (DA45, DA49, DA58)](#reb)
     - [GRAFBAT (GEOgraf A³)](#grafbat)
     - [PostGIS](#postgis)
