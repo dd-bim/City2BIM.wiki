@@ -126,6 +126,10 @@ Sample dataset:
 
 #### <a name="reb"/> REB (DA45, DA49, DA58)
 
+Sample dataset: <a href="Resources/SampleData/05_REB/sample.reb" download tyoe="application/json">REB file</a>
+| <a href="Resources/SampleData/05_REB/config_sample.json" mimetype="application/json"  download>config</a>
+
+
 | attribute | vale range      | description                                             |
 | --------- | --------------- | ------------------------------------------------------- |
 | horizon [obligatory]  | integer         | Number of the horizon that contains terrain information |

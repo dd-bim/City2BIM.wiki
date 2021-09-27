@@ -1,0 +1,18 @@
+{
+  "filePath": "D:\\sample.reb",
+  "fileName": "sample.reb",
+  "fileType": 6,
+  "destFileName": "D:\\sample.ifc",
+  "logFilePath": "D:\\",
+  "verbosityLevel": 2,
+  "outIFCType": 1,
+  "outSurfaceType": 1,
+  "geoElement": true,
+  "siteName": "Terrain",
+  "projectName": "Project title",
+  "editorsOrganisationName": "HTW Dresden - DD BIM",
+  "editorsFamilyName": "...",
+  "editorsGivenName": "...",
+  "readPoints": true,
+  "horizon": 1
+}
