@@ -83,6 +83,7 @@ The attributes of the respective file format are to be added. (All other attribu
 Download: 
  - Sample dataset "Jena" <a href="Resources/SampleData/03_DXF/DGM_Jena.dxf" download>dxf file (54 mb)</a>
 - <a href="Resources/SampleData/03_DXF/config_DXF_IFC4_SBSM.json" mimetype="application/json"  download>test</a>
+- [test2](Resources/SampleData/03_DXF/config_DXF_IFC4_SBSM.json)
 
 | attribute | vale range  | description                                                  |
 | --------- | ----------- | ------------------------------------------------------------ |
