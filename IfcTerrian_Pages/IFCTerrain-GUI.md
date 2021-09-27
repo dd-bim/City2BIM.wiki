@@ -8,13 +8,13 @@ The IFCTerrainGUI application is for inexperienced users who have not worked wit
   - [**DXF** - Drawing Interchange File format](#dxf)
   - [**REB** data (formats DA45, DA49 _or_ DA58)](#reb)
   - [Elevation Grid (**xyz**|**txt**)](#grid)
-  - [Grafbat (GEOgraf)](#grafbat)
-  - [PostGIS](#postgis)
+  - [**Grafbat** (GEOgraf)](#grafbat)
+  - [**PostGIS** database](#postgis)
 - [**Export settings**](#export)
-  - [IFC Schema Version](#schema)
-  - [Shape representation](#shape)
-  - [Level of Georeferencing](#logeoref)
-  - [Metadata](#metadata)
+  - [**IFC Version**](#version)
+  - [**Shape representation**](#shape)
+  - [Level of **Georeferencing**](#logeoref)
+  - [**Metadata**](#metadata)
   - [JSON settings](#json)
 - [**Logging**](#logging)
 
@@ -74,8 +74,6 @@ The following workflow is recommended for conversion via GUI:
 - **Start**
 
   (10) **Start** conversion process. The "current" settings are used!
-
-
 
 ## <a name="import"/> **Import settings**
 
@@ -215,45 +213,27 @@ You can select them by the drop-down menu when choosing the location!
 
 
 
-### <a name="schema"/>  **IFC Schema Version**
+### <a name="version"/>  IFC Version & Shape representation
 
-You can read all the necessary information:
+You can read all the necessary information: [[here|IFC-Schema]]
 
-
-
-[[here|IFC-Schema]]
-
-![IfcVersion](Resources/IFCTerrain/IFCTerrain_version.PNG)
+![IfcVersionShape](Resources/IFCTerrain/IFCTerrain_version_shape.PNG)
 
 - **Select** a version
-- *Check* if you want to export via entity *IfcGeographicalElement* (only above IFC2x3)
+- **Select** a shape representation (You can read all the necessary information:
+[[here|Terrain-Models]])
 
-
-
-### <a name="shape"/> **Shape representation**
-
-You can read all the necessary information:
-
-[[here|Terrain-Models]]
-
-![IfcShape](Resources/IFCTerrain/IFCTerrain_shape.PNG)
-
-- **Select** a shape (select a version first)
-
-  *Keep in mind*: not every BIM authoring software is able to represent these different models in the same way. Which model type should be exported depends on the software that the generated Ifc file shall be imported in.
+  *Keep in mind*: not every BIM authoring software is able to represent these different 
+  models in the same way. Which model type should be exported depends on the software 
+  that the generated Ifc file shall be imported in.
   (For more information use the blink above!)
 
-- ~~Input minimum distance (unit: metre)~~. (currently unavailable, work in progress!)
-
-  Description: define a minimum distance between points that is allowed in the final mesh of the terrain model. For beginner users this input should be left at its standard value of 1 meter.
-
-
+- *Check* if you want to export via entity *IfcGeographicalElement* (only above IFC2x3)
 
 
 ### <a name="logeoref"/> **Level of Georeferencing**
 
 You can read all the the necessary information:
-
 [[here|Level-of-Georeferencing]]
 
 ![LoGeoRef](Resources/IFCTerrain/IFCTerrain_LoGeoRef.PNG)
@@ -297,8 +277,6 @@ config_[file format]_[ifc version]_[ifc shape representation].json
 ```
 
 Keep in mind: each convert (with the same settings of file, version and shape representation) will override the setting file.
-
-
 
 ## <a name="logging"/> **Logging**
 

@@ -5,5 +5,3 @@ For detailed information you can use the following pages about the projects:
 - [IFCTerrain (standalone tool)](IFC-Terrain)
 - [BIMGISInteropLibs (code overview)](BIMGIS-InteropLibs)
 - ~~City2IFC~~ (work in progress)
-
-
