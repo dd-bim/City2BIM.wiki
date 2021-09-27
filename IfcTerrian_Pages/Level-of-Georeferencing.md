@@ -8,7 +8,7 @@ The software supports the concept of different levels of georeferencing. This ca
 
 ## Settings (GUI)
 
-![LoGeoRef UI](Resources/IFCTerrain/IFCTerrain_LoGeoRef_GUI.PNG)
+![LoGeoRef UI](Resources/IFCTerrain/IFCTerrain_LoGeoRef_UI.PNG)
 
 - in general it is possible to choose different level (30/40/50)
 - *switch* the input for **Orgin** between:
