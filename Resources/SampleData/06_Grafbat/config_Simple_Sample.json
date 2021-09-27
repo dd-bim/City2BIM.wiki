@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\06_Grafbat\\Simple_Sample.out",
+  "filePath": "D:\\Simple_Sample.out",
   "fileName": "Simple_Sample.out",
   "fileType": 3,
-  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\06_Grafbat\\simple_sample.ifc",
-  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\06_Grafbat",
+  "destFileName": "D:\\simple_sample.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 2,

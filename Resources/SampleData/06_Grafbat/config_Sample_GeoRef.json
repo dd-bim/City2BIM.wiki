@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\06_Grafbat\\Sample_with_GeoRef.out",
+  "filePath": "D:\\Sample_with_GeoRef.out",
   "fileName": "Sample_with_GeoRef.out",
   "fileType": 3,
-  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\06_Grafbat\\sample_georef.ifc",
-  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\06_Grafbat",
+  "destFileName": "D:\\sample_georef.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 1,
