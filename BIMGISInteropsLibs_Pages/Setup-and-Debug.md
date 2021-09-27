@@ -79,7 +79,30 @@ In general the four context menus can be used for:
 
 ### <a name="testing"/>**Testing, Updating & Debugging**
 
-In this section we want to give you a small introduction in how to: test software, update code and how to debug. This is just a very small overview to getting started. 
+In this section we want to give you a small introduction in how to: test software, 
+update code and how to debug. This is just a very small overview to getting started. 
 
-**Debugger** this is the most important tool. By means of this tool you can see the "accompany the software" and value of variables or also check whether the program behaves as desired. 
+**Debugger** this is the most important tool. By means of this tool you can 
+see the "accompany the software" and value of variables or also check whether the 
+program behaves as desired.
 
+The debugger is to be used differently depending on the software product. Below some hints:
+
+- <u>**City2BIM**</u>
+  
+    For the use of a debugger Visual Studio is recommended first. 
+For this purpose the project *City2RVT* (via RMB) should be selected in the *Solution Explorer*. 
+In the *Properties* under "*Build Events*" at the *Post-build event command line* the following should be noted 
+the following should be noted: 
+
+    ```
+    robocopy /XO $(TargetDir) $(ProgramData)\Autodesk\Revit\Addins\2021 /S exit 0
+    ```
+    This command copies or exchanges the required *.dlls into the directory. (*Note*: Revit reads by default from this path! 
+& If you use another version change the ending of the year to the correct date!)
+
+    In the next step you should change under the menu item: "*Debug*" the programm which 
+should be started. For this select *Start external programm* and choose the "*Revit.exe*". 
+
+- <u>**IfcTerrain Command**</u>
+- <u>**IfcTerrain GUI**</u>
