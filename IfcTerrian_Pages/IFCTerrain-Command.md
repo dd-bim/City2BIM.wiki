@@ -3,7 +3,6 @@ it is possible to use the IFCTerrainCommand.exe for
 generating terrain models in IFC format.  For that, a ***.json file*** is **required**, that contains the information that  is required to run the application. You can use this for *batch processing*!
 
 -----
-
 **<u>Table of contents</u>**
 
 - [**JSON**-settings](#json)
@@ -75,11 +74,11 @@ Keep in mind!: Upper and lower case must be observed!
 
 
 
-### <a name="attributes-generic"/> Attributes (file specific)
+## <a name="attributes-generic"/> Attributes (file specific)
 
 The attributes of the respective file format are to be added. (All other attributes can be omitted)
 
-#### <a name="dxf"/> Drawing Interchange File Format (DXF)
+### <a name="dxf"/> Drawing Interchange File Format (DXF)
 
 Sample dataset: 
 - "Jena" <a href="Resources/SampleData/03_DXF/DGM_Jena.dxf" download>dxf file</a>
@@ -136,7 +135,7 @@ Sample dataset: <a href="Resources/SampleData/05_REB/sample.reb" download tyoe="
 | invertedCRS [optional] | true; false| Decide if CRS is: right handed (XYZ)[FALSE]; left handed (YXZ) [TRUE]
 
 
-#### <a name="grafbat"/> GRAFBAT (GEOgraf A³)
+### <a name="grafbat"/> GRAFBAT (GEOgraf A³)
 
 Sample dataset: 
 - "Simple sample" <a href="Resources/SampleData/06_Grafbat/Simple_Sample.out" download>out file</a>
@@ -160,7 +159,7 @@ Sample dataset:
 
 
 
-#### <a name="postgis"/> OGC - PostGIS
+### <a name="postgis"/> OGC - PostGIS
 
 | attribute        | value range     | description                                                  |
 | ---------------- | --------------- | ------------------------------------------------------------ |
