@@ -1,0 +1,17 @@
+{
+  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\GeometryCollection.json",
+  "fileName": "GeometryCollection.json",
+  "fileType": 7,
+  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\geometryCollection.ifc",
+  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON",
+  "verbosityLevel": 2,
+  "outIFCType": 1,
+  "outSurfaceType": 2,
+  "geoElement": true,
+  "siteName": "Terrain",
+  "projectName": "Project title",
+  "editorsOrganisationName": "HTW Dresden - DD BIM",
+  "editorsFamilyName": "...",
+  "editorsGivenName": "...",
+  "geometryType": 2
+}

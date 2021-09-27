@@ -189,12 +189,16 @@ Sample dataset:
 ### <a name="geojson"/> GeoJSON
 
 Sample dataset: 
-- "See (MultiPolygon)" 
-<a href="Resources/SampleData/07_GeoJSON/MultiPoint.json" download type="application/json">test</a>
-| <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
+- "Jena (simplified; MultiPoint)" 
+<a href="Resources/SampleData/07_GeoJSON/MultiPoint.json" download type="application/json">GeoJson file</a>
+| <a href="Resources/SampleData/07_GeoJSON/config_MultiPoint.json" mimetype="application/json"  download>config</a>
 
-- "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
-| <a href="Resources/SampleData/04_Raster_XYZ/config_ElevationGrid.json" mimetype="application/json"  download>config</a>
+- "See (MultiPolygon)" <a href="Resources/SampleData/07_GeoJSON/See.GeoJSON" download tyoe="application/json">GeoJson file</a>
+| <a href="Resources/SampleData/07_GeoJSON/config_See.json" mimetype="application/json"  download>config</a>
+
+- "Jena (GeometryCollection)" 
+<a href="Resources/SampleData/07_GeoJSON/GeometryCollection.json" download type="application/json">GeoJson file</a>
+| <a href="Resources/SampleData/07_GeoJSON/config_GeometryCollection.json" mimetype="application/json"  download>config</a>
 
 
 | attribute                        | value range     | description                                                  |

@@ -1,0 +1,15 @@
+{
+  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\MultiPoint.json",
+  "fileName": "MultiPoint.json",
+  "fileType": 7,
+  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\multiPoint.ifc",
+  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON",
+  "verbosityLevel": 2,
+  "outIFCType": 1,
+  "outSurfaceType": 1,
+  "siteName": "Terrain",
+  "projectName": "Project title",
+  "editorsOrganisationName": "HTW Dresden - DD BIM",
+  "editorsFamilyName": "...",
+  "editorsGivenName": "..."
+}
