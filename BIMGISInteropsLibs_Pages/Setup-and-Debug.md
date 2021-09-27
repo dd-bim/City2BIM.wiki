@@ -90,7 +90,7 @@ The debugger is to be used differently depending on the software product. Below 
 
 - <u>**City2BIM**</u>
   
-    For the use of a debugger Visual Studio is recommended first. 
+    For the use of a debugger Visual Studio is recommended **at first**. 
 For this purpose the project *City2RVT* (via RMB) should be selected in the *Solution Explorer*. 
 In the *Properties* under "*Build Events*" at the *Post-build event command line* the following should be noted 
 the following should be noted: 
@@ -101,8 +101,15 @@ the following should be noted:
     This command copies or exchanges the required *.dlls into the directory. (*Note*: Revit reads by default from this path! 
 & If you use another version change the ending of the year to the correct date!)
 
-    In the next step you should change under the menu item: "*Debug*" the programm which 
-should be started. For this select *Start external programm* and choose the "*Revit.exe*". 
+    In the **next step** you should change under the menu item: "*Debug*" the programm which 
+should be started. For this select *Start external programm* and choose the "*Revit.exe*" 
+via the "*Browse...*" button. (Default path: ``"C:\Program Files\Autodesk\Revit 2021\Revit.exe"``)
+
+    If you start debugging Autodesk Revit will also start. If you stop debugging or close Revit the debugging will end.
+
+    **Another way** to use the debugger is to run Revit. As soon as you want to debug you can go to
+*Visual Studio* via the menu item *Debug* and the menu point *Attatch to Process* you can choose the *Revit.exe-process*. 
+If you stop debugging Revit will not be stopped.
 
 - <u>**IfcTerrain Command**</u>
 - <u>**IfcTerrain GUI**</u>
