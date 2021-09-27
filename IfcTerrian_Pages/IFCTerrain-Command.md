@@ -138,6 +138,17 @@ Sample dataset: <a href="Resources/SampleData/05_REB/sample.reb" download tyoe="
 
 #### <a name="grafbat"/> GRAFBAT (GEOgraf A³)
 
+Sample dataset: 
+- "Simple sample" <a href="Resources/SampleData/06_Grafbat/Simple_Sample.out" download>out file</a>
+| <a href="Resources/SampleData/06_Grafbat/config_Simple_Sample.json" mimetype="application/json"  download>config</a>
+
+- "Sample (with GeoRef)" <a href="Resources/SampleData/06_Grafbat/Sample_with_GeoRef.out" download>out file</a>
+| <a href="Resources/SampleData/06_Grafbat/config_Sample_GeoRef.json" mimetype="application/json"  download>config</a>
+
+- "Sample (local)" <a href="Resources/SampleData/06_Grafbat/Sample_local.out" download>out file</a>
+| <a href="Resources/SampleData/06_Grafbat/config_Sample_local.json" mimetype="application/json"  download>config</a>
+
+
 | attribute       | vale range  | description                                                  |
 | --------------- | ----------- | ------------------------------------------------------------ |
 | onlyHorizon [optional]     | true; false | Decides whether all horizons (=false) or only selected ones (=true)  are to be used. If filtering is to be used, the entry must be made via  "horizonFilter". |
@@ -171,7 +182,7 @@ Sample dataset: <a href="Resources/SampleData/05_REB/sample.reb" download tyoe="
 |queryString [optional] | string | Custom string to query TIN data from a database
 |breaklineQueryString [optional] | string | Custom string to query breakline data from a database
 
-#### <a name="grid"/> Elevation Grid
+### <a name="grid"/> Elevation Grid
 
 Sample dataset: 
 - "Sample - Bounding Box" <a href="Resources/SampleData/04_Raster_XYZ/bounding_box.xyz" download tyoe="application/json">xyz file</a>
