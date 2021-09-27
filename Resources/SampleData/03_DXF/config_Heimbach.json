@@ -1,8 +1,8 @@
 {
-  "filePath": "D:\\04_Testdaten\\IFCTerrain\\03_DXF\\Heimbach.dxf",
+  "filePath": "D:\\Heimbach.dxf",
   "fileName": "Heimbach.dxf",
-  "destFileName": "D:\\04_Testdaten\\IFCTerrain\\03_DXF\\heimbach_dgm.ifc",
-  "logFilePath": "D:\\04_Testdaten\\IFCTerrain\\03_DXF",
+  "destFileName": "D:\\heimbach_dgm.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 2,

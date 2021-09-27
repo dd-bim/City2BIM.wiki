@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\02_CityGML\\model_railway_plate.gml",
+  "filePath": "D:\\model_railway_plate.gml",
   "fileName": "model_railway_plate.gml",
   "fileType": 2,
-  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\02_CityGML\\model_railway_plate.ifc",
-  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\02_CityGML",
+  "destFileName": "D:\\model_railway_plate.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outSurfaceType": 1,
   "siteName": "Terrain",

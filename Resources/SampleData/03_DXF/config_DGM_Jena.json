@@ -1,8 +1,8 @@
 {
-  "filePath": "D:\\04_Testdaten\\IFCTerrain\\03_DXF\\DGM_Jena.dxf",
+  "filePath": "D:\\DGM_Jena.dxf",
   "fileName": "DGM_Jena.dxf",
-  "destFileName": "D:\\04_Testdaten\\IFCTerrain\\03_DXF\\dgm_jena.ifc",
-  "logFilePath": "D:\\04_Testdaten\\IFCTerrain\\03_DXF",
+  "destFileName": "D:\\dgm_jena.ifc",
+  "logFilePath": "D:\\03_DXF",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 1,

@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\04_Testdaten\\IFCTerrain\\01_LandXML\\DGM_LandXML.xml",
+  "filePath": "D:\\DGM_LandXML.xml",
   "fileName": "DGM_LandXML.xml",
   "fileType": 1,
-  "destFileName": "D:\\04_Testdaten\\IFCTerrain\\01_LandXML\\DGM_Jena.ifc",
-  "logFilePath": "D:\\04_Testdaten\\IFCTerrain\\01_LandXML",
+  "destFileName": "D:\\DGM_Jena.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 1,

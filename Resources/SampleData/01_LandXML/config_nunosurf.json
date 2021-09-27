@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\04_Testdaten\\IFCTerrain\\01_LandXML\\nunosurf.xml",
+  "filePath": "D:\\nunosurf.xml",
   "fileName": "nunosurf.xml",
   "fileType": 1,
-  "destFileName": "D:\\04_Testdaten\\IFCTerrain\\01_LandXML\\nonosurf.ifc",
-  "logFilePath": "D:\\04_Testdaten\\IFCTerrain\\01_LandXML",
+  "destFileName": "D:\\nonosurf.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "siteName": "Terrain",
