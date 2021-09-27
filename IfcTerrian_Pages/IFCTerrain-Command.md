@@ -40,14 +40,15 @@ Keep in mind!: Upper and lower case must be observed!
 | outSurfaceType [obligatory]       | GCS (0); SBSM (1); TFS (2) <br />[string OR (integer)]        | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
 | geoElement [optional]             | true; false                                                   | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
 |**Metaddata**                      |-                                                              | Below settings for 'general' metadata
+|siteName [optional]                | string                                                        | The title of the dtm in the ouput IFC file |
 | projectName  [optional]           | string                                                        | The project name in the output IFC file                      |
 | editorsFamilyName [optional]      | string                                                        | The editors family name in the output IFC file               |
 | editorsGivenName [optional]       | string                                                        | The editors given name in the output IFC file                |
-| editorsOrganisation [optional]    |   string                                                      | The editors organization name in the output IFC file         |
-| ~~exportMetadataFile [optional]~~     |true; false                                                    | Decide whether metadata should be exported as a separate JSON file
-| outIfcPropertySet [optional]     |true; false                                                    | Decide whether metadata should be stored in the exported IFC file as IfcPropertySet
-| exportMetadataDin91391 [optional]|true; false|Decide whether metadata (according to DIN SPEC 91391-2) should be exported (Condition: need to be given as seperate file or input via GUI)
-| exportMetadataDin18740 [optional]|true; false|Decide whether metadata (according to DIN 18740-6) should be exported (Condition: need to be given as seperate file or input via GUI)
+| editorsOrganisationName [optional]|   string                                                      | The editors organization name in the output IFC file         |
+| ~~exportMetadataFile [optional]~~ |true; false                                                    | Decide whether metadata should be exported as a separate JSON file
+| outIfcPropertySet [optional]      |true; false                                                    | Decide whether metadata should be stored in the exported IFC file as IfcPropertySet
+| exportMetadataDin91391 [optional] |true; false                                                    |Decide whether metadata (according to DIN SPEC 91391-2) should be exported (Condition: need to be given as seperate file or input via GUI)
+| exportMetadataDin18740 [optional] |true; false                                                    |Decide whether metadata (according to DIN 18740-6) should be exported (Condition: need to be given as seperate file or input via GUI)
 | **Logging**                       | -                                                             | Below the required parameters to write a log file!           |
 | logFilePath [obligatory]          | string                                                        | Storage destination for the log file. Hint: The means only the path.<br />Hint: The file name is assigned by IfcTerrain! |
 | verbosityLevel [optional]         | verbose (0), debug (1), info (2), warning (3), error (4) [string OR integer] | Setting of user defined verbosity Level.                     |
@@ -78,6 +79,8 @@ Keep in mind!: Upper and lower case must be observed!
 The attributes of the respective file format are to be added. (All other attributes can be omitted)
 
 #### <a name="dxf"/> Drawing Interchange File Format (DXF)
+
+Sample data: [dataset 1]("Resources/SampleData/01_LandXML/DGM_Jena.xml") []()
 
 | attribute | vale range  | description                                                  |
 | --------- | ----------- | ------------------------------------------------------------ |
