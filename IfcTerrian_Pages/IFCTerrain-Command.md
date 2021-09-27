@@ -186,11 +186,11 @@ Sample dataset:
 | bbP1X, bbP1Y, bbP2X, bbP2Y [optional] | double          | Values of BoundingBox. *P1* - Point in North East & *P2* in South West                                       |
 | invertedCRS [optional] | true; false| Decide if CRS is: right handed (XYZ)[FALSE]; left handed (YXZ) [TRUE]
 
-### <a name="grafbat"/> GeoJSON
+### <a name="geojson"/> GeoJSON
 
 Sample dataset: 
 - "See (MultiPolygon)" 
-<a href="Resources/SampleData/04_Raster_XYZ/MulitPoint.json" download type="application/json">test</a>
+<a href="Resources/SampleData/07_GeoJson/MultiPoint.json" download type="application/json">test</a>
 | <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
 
 - "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
