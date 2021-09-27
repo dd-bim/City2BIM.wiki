@@ -1,0 +1,16 @@
+{
+  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\04_Raster_XYZ\\ElevationGrid.txt",
+  "fileName": "ElevationGrid.txt",
+  "fileType": 5,
+  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\04_Raster_XYZ\\ElevationGrid.ifc",
+  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\04_Raster_XYZ",
+  "verbosityLevel": 2,
+  "outIFCType": 1,
+  "outSurfaceType": 1,
+  "siteName": "Terrain",
+  "projectName": "Project title",
+  "editorsOrganisationName": "HTW Dresden - DD BIM",
+  "editorsFamilyName": "...",
+  "editorsGivenName": "...",
+  "readPoints": true
+}

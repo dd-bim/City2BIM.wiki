@@ -173,6 +173,13 @@ Sample dataset: <a href="Resources/SampleData/05_REB/sample.reb" download tyoe="
 
 #### <a name="grid"/> Elevation Grid
 
+Sample dataset: 
+- "Dresden" <a href="Resources/SampleData/04_Raster_XYZ/bounding_box.xyz" download tyoe="application/json">xyz file</a>
+| <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
+
+- "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
+| <a href="Resources/SampleData/04_Raster_XYZ/config_ElevationGrid.json" mimetype="application/json"  download>config</a>
+
 | attribute                        | value range     | description                                                  |
 | -------------------------------- | --------------- | ------------------------------------------------------------ |
 | bBox [optional]                             | true; false    | Decides on the use of the BoundingBox. If the BoundingBox is to be used (true), the following fields must be provided with values. |

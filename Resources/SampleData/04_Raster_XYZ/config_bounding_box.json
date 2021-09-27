@@ -1,0 +1,21 @@
+{
+  "filePath": "D:\\dresden.xyz",
+  "fileName": "dresden.xyz",
+  "fileType": 5,
+  "destFileName": "D:\\bounding_box.ifc",
+  "logFilePath": "D:\\",
+  "verbosityLevel": 2,
+  "outIFCType": 1,
+  "outSurfaceType": 1,
+  "siteName": "Terrain",
+  "projectName": "Project title",
+  "editorsOrganisationName": "HTW Dresden - DD BIM",
+  "editorsFamilyName": "...",
+  "editorsGivenName": "...",
+  "readPoints": true,
+  "bBox": true,
+  "bbP1X": 280600.0,
+  "bbP1Y": 5657345.0,
+  "bbP2X": 280970.0,
+  "bbP2Y": 5657101.0
+}
