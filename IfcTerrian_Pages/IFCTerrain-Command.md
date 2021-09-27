@@ -80,15 +80,15 @@ The attributes of the respective file format are to be added. (All other attribu
 
 #### <a name="dxf"/> Drawing Interchange File Format (DXF)
 
-Download: 
-- Sample dataset "Jena" <a href="Resources/SampleData/03_DXF/DGM_Jena.dxf" download>dxf file (54 mb)</a>
-| <a href="Resources/SampleData/03_DXF/config_DXF_IFC4_SBSM.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+Sample dataset: 
+- "Jena" <a href="Resources/SampleData/03_DXF/DGM_Jena.dxf" download>dxf file (54 mb)</a>
+| <a href="Resources/SampleData/03_DXF/config_DGM_Jena.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
 
- - Sample dataset "Heimbach" <a href="Resources/SampleData/03_DXF/Heimbach.dxf" download>dxf file (31 mb)</a>
-| <a href="Resources/SampleData/03_DXF/config_DXF_IFC4_TFS.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+ - "Heimbach" <a href="Resources/SampleData/03_DXF/Heimbach.dxf" download>dxf file (27 mb)</a>
+| <a href="Resources/SampleData/03_DXF/config_Heimbach.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
 
-- Sample dataset "Breaklines" <a href="Resources/SampleData/03_DXF/MiniDGM.dxf" download>dxf file (0.2 mb)</a>
-| <a href="Resources/SampleData/03_DXF/config_DXF_IFC4_GCS.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
+- "Breaklines" <a href="Resources/SampleData/03_DXF/MiniDGM.dxf" download>dxf file (0.2 mb)</a>
+| <a href="Resources/SampleData/03_DXF/config_miniDGM.json" mimetype="application/json"  download="config_DXF_IFC4_SBSM.json">config</a>
 
 
 | attribute | vale range  | description                                                  |
