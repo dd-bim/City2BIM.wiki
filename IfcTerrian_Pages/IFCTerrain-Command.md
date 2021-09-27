@@ -190,7 +190,7 @@ Sample dataset:
 
 Sample dataset: 
 - "See (MultiPolygon)" 
-<a href="Resources/SampleData/07_GeoJson/MultiPoint.json" download type="application/json">test</a>
+<a href="Resources/SampleData/07_GeoJSON/MultiPoint.json" download type="application/json">test</a>
 | <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
 
 - "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
