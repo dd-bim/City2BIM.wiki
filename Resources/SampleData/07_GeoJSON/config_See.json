@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\See.GeoJSON",
+  "filePath": "D:\\See.GeoJSON",
   "fileName": "See.GeoJSON",
   "fileType": 7,
-  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\see.ifc",
-  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON",
+  "destFileName": "D:\\see.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 1,

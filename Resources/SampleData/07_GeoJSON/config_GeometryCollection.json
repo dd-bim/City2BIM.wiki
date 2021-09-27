@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\GeometryCollection.json",
+  "filePath": "D:\\GeometryCollection.json",
   "fileName": "GeometryCollection.json",
   "fileType": 7,
-  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\geometryCollection.ifc",
-  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON",
+  "destFileName": "D:\\geometryCollection.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 2,

@@ -1,9 +1,9 @@
 {
-  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\MultiPoint.json",
+  "filePath": "D:\\MultiPoint.json",
   "fileName": "MultiPoint.json",
   "fileType": 7,
-  "destFileName": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON\\multiPoint.ifc",
-  "logFilePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\07_GeoJSON",
+  "destFileName": "D:\\multiPoint.ifc",
+  "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
   "outSurfaceType": 1,
