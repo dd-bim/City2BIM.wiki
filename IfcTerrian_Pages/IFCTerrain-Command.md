@@ -80,7 +80,7 @@ The attributes of the respective file format are to be added. (All other attribu
 
 #### <a name="dxf"/> Drawing Interchange File Format (DXF)
 
-Sample data: [dataset 1]("Resources/SampleData/01_LandXML/DGM_Jena.xml") []()
+Sample data: [dataset 1](Resources/SampleData/01_LandXML/DGM_Jena.xml) []()
 
 | attribute | vale range  | description                                                  |
 | --------- | ----------- | ------------------------------------------------------------ |
