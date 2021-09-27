@@ -104,13 +104,23 @@ Sample dataset:
 - "nunosurf" <a href="Resources/SampleData/01_LandXML/nunosurf.xml" download tyoe="application/json">LandXML file</a>
 | <a href="Resources/SampleData/01_LandXML/config_nunosurf.json" mimetype="application/json"  download>config</a>
 
-- "DGM Jena" <a href="Resources/SampleData/01_LandXML/DGM_Jena.xml" download>LandXML file</a>
+- "Jena" <a href="Resources/SampleData/01_LandXML/DGM_Jena.xml" download>LandXML file</a>
 | <a href="Resources/SampleData/01_LandXML/config_DGM_Jena.json" mimetype="application/json"  download>config</a>
 
 
 | attribute | vale range  | description                                                  |
 | --------- | ----------- | ------------------------------------------------------------ |
 | invertedCRS [optional] | true; false| Decide if CRS is: right handed (XYZ)[FALSE]; left handed (YXZ) [TRUE]
+
+### <a name="cityGML"/> CityGML (gml)
+
+Sample dataset: 
+- "Railway plate" <a href="Resources/SampleData/02_CityGML/model_railway_plate.gml" download tyoe="application/json">city gml file</a>
+| <a href="Resources/SampleData/02_CityGML/config_railway_plate.json" mimetype="application/json"  download>config</a>
+
+- "Simple sample" <a href="Resources/SampleData/02_CityGML/simple_sample.gml" download>city gml file</a>
+| <a href="Resources/SampleData/02_CityGML/config_simple_sample.json" mimetype="application/json"  download>config</a>
+
 
 
 #### <a name="reb"/> REB (DA45, DA49, DA58)
