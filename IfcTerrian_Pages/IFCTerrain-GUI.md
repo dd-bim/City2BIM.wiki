@@ -4,7 +4,8 @@ The IFCTerrainGUI application is for inexperienced users who have not worked wit
 
 - [**Workflow**](#workflow)
 - [**Import settings**](#import)
-  - [**LandXML** and **CityGML**](#xml)
+  - [**LandXML**](#landXML)
+  - [**CityGML**](#cityGML)
   - [**DXF** - Drawing Interchange File format](#dxf)
   - [**REB** data (formats DA45, DA49 _or_ DA58)](#reb)
   - [Elevation Grid (**xyz**|**txt**)](#grid)
@@ -34,30 +35,26 @@ The following workflow is recommended for conversion via GUI:
 
   (2) **Open** the file and make all settings (within the tab - window)
 
-  (3) **'Process'** the settings! *Check* the made settings in the *information panel*
-
 - Export Settings:
 
-  (4) <u>IFC Schema / IFC Version</u> 
+  (3) <u>IFC Schema / IFC Version</u> 
 
   - **Choose** your target scheme! (may the supporting functions are different)
-  - If desired, select the export fields for exporting *IfcXML* or *IfcGeographicalElelment*. 
+  - If desired, switch the storage of the terrain to *IfcGeographicalElelment*. 
 
-  (5) <u>IFC Shape Representation</u>
+  (4) <u>IFC Shape Representation</u>
 
   - **Select** the *available* shape representation! 
-  - ~~Input a minimum distance if needed.~~ ( --> currently unavailable)
 
-  (6) <u>Level of Georeferencing</u> (currently in draft)
+  (5) <u>Level of Georeferencing</u>
 
   - **Choose** the Level of Georeferencing. 
   - Select the required settings (eg. default). 
-  - **'Apply'** your Selection! 
 
-  (7) <u>METADATA</u> 
+  (6) <u>METADATA</u> 
 
   - Make the settings that you would like to use. 
-  - Finally, you should confirm the settings made by clicking **'Apply'**!
+  - Finally, you should set the wanted export
   
 - **Logging**
 
@@ -66,31 +63,33 @@ The following workflow is recommended for conversion via GUI:
 
 - **Target file location**
 
-  (8) **Select** the storage location! 
+  (7) **Select** the storage location! 
 
-  (9) **Select** via the drop - down menu the target - file format (*.ifc; *.ifcxml; *.ifczip)
+  (8) **Select** via the drop - down menu the target - file format 
+(*.ifc; *.ifcxml; *.ifczip) can be changed
 
 - **Start**
 
-  (10) **Start** conversion process. The "current" settings are used!
+  (9) **Start** conversion process. The "current" settings are used!
 
 ## <a name="import"/> **Import settings**
 
 In the tool you can **navigate via the different tabs** which data format you want to read. The following data types can be read, as long as they **contain terrain information**:
 
-### <a name="xml"/> **LandXML** and **CityGML**
+### <a name="landXML"/> **LandXML**
+LandXML-files, mainly used in surveying (infrastructure) context.
 
-XML-files, mainly used in GIS context.
+![LandXML import](Resources/IFCTerrain/IFCTerrain_LandXML.PNG)
 
-![TIN import](Resources/IFCTerrain/IFCTerrain_XML.PNG)
+- Import your LandXML file (note: xml-schema validation will not be checked!)
+- *choose* if break lines shall be processed. These must be contained in the `<Breaklines>` tag. 
+- **note**: by schema definition a landXML file has a left handed CRS! (you can change with the switch) 
 
-- **Choose** between *LandXML* and *CityGML* after "Read 'LandXML/ CityGML file'".
+### <a name="cityGML"/> **CityGML**
 
-- if "LandXML" was selected, it is then possible to select whether break lines are to be processed. These must be contained in the <Breaklines> tag. 
+![CityGML import](Resources/IFCTerrain/IFCTerrain_CityGML.PNG)
 
-- for CityGML the processing of break lines is *currently not possible*.
-
-
+- Import your CityGML file!
 
 ### <a name="dxf"/> **D**rawing **I**nterchange **F**ile format (**DXF**) 
 
@@ -98,14 +97,12 @@ Vector format, mainly used in CAD context.
 
 ![DXF import](Resources/IFCTerrain/IFCTerrain_DXF.PNG)
 
-- **Condition**: the layers must contain *points and lines* or *faces (mesh)*. **Otherwise**: no conversion can be performed!
+- **Condition**: the layers must contain *points* or *faces (mesh)*. **Otherwise**: no conversion can be performed!
 - **Open** the file and wait until all layers are listed up
 - **Select** the layer in which the terrain information is stored 
-- **Choose** between: *points/ lines* OR *faces* 
-- if **broken lines** are to be processed, this must be selected with "Yes". Then **select** the *layer* in which the *break lines* are stored.
-- The settings are to be accepted via the "Process" button.
-
-
+- **Choose** between: *points* OR *faces* 
+- if **break lines** are to be processed, this must be selected. 
+Then **select** the *layer* in which the *break lines* are stored.
 
 ### <a name="reb"/> **REB data** (formats DA45, DA49 or DA58)
 
@@ -114,10 +111,7 @@ Vector format, mainly used in CAD context.
 ![REB import](Resources/IFCTerrain/IFCTerrain_REB.PNG)
 
 - **Open** the file
-- **Select** the horizon in which the terrain data is stored 
-- **Process** to save the selected horizon
-
-
+- **Select** the horizon in which the terrain data is stored
 
 ### <a name="grid"/> **Elevation Grid**
 
@@ -126,9 +120,8 @@ Vector format, mainly used in CAD context.
 ![Grid import](Resources/IFCTerrain/IFCTerrain_GRID.PNG)
 
 - **Open** the grid file (you may have to distinguish between: *.xyz and *.txt when opening)
-- *Input* (default = 1 m) grid size
-- Furthermore, a **bounding box** can be set by ticking the field, entering the corresponding values (unit: metre)
-
+- Furthermore, a **bounding box** can be set by ticking the field, 
+entering the corresponding values (unit: metre)
 
 
 ### <a name="grafbat"/> **Grafbat (GEOgraf)**
@@ -142,19 +135,14 @@ The official documentation can be found [here](https://vps2.hhk.de/geograf/Hilfe
 
 - **Choose** how the file will be processed:
 
-  - *triangles* - The meshing is read! 
-  - ~~*points/lines*~~ - Only use of points and lines (mesh will be ignored) (currently unavailable)
-  - ~~*points*~~ - "artificial" calculation about the contained points (currently unavailable)
+  - *faces* - The meshing is read! 
+  - *points* - "artificial" calculation about the contained points 
 
-- **Decide** which point species are to be processed. If these are left blank, all types will be read.
-
-- **Decide** whether a status (position and height) should be ignored! (Otherwise may the TIN is incomplete!)
+- [Faces]: *decide* if just a specifc horizon should be processed and input via field
+  
+- [Points]: *Decide* which point species are to be processed
 
 - Processing of **break edges** are available! Here a line type containing the break lines is still to be specified
-
-- *Outlook:* automate processing of break edges. (Required: IFC 4.3 support)
-
-  
 
 ### <a name="postgis"/> **PostGIS**
 
@@ -162,39 +150,32 @@ Database - connection to an object-relational database and the PostGIS essay. (O
 
 ![PostGIS Import](Resources/IFCTerrain/IFCTerrain_PostGIS.PNG)
 
-- **Input** user information & database information to connect and query a DTM
-- An account is required that can send a SELECT command for an existing PostGIS database. 
-  <u>Note</u>: no data such as passwords are stored! These are only required for establishing a database connection.
+- **Input** information to connect to a database (you can test the connection
+ via the button). An account is (mostly) required that can send a SELECT command 
+for an existing PostGIS database. 
+  <u>Note</u>: no data such as passwords are stored by IfcTerrain! 
+These are only required for establishing a database connection.
 
-- It requires (without break edges): 
+- **Choose** if you want to use *our template for a query* OR a *custom query*
+- **Switch** the processing type *points* or *faces* 
 
-  - a database, a scheme, 
-
-  - the table & column containing the TIN,
-
-  - the column with the TIN ID (which is in the same table as the TIN) 
-
-  - The following SELECT command is sent to the database:
-
+- <u>Prepared query (template)</u>
+Input the follwoing information:
+  - DTM geometry: *table & column*
+  - DTM identifier: *column & TIN ID (value)
+  - The following command will be send:
     ```sql
     SELECT [Attribut name] FROM [Schema].[Table] WHERE [Attribute name (PK)] = [Attribute name (PK)]
     ```
-
-    
-
-- If break lines are to be processed, it is still necessary:
-
-  - a table & column containing the break lines
-
-  - For the connection between break line and TIN, a column is to be kept that contains the corresponding TIN ID
-
-  - The following SELECT command is sent to the database: 
-
+  - *Enable* breaklines if you want to process: Table, Column (for geometry)
+  and Column (for identity). The following command will be send:
     ```sql
     SELECT ST_AsEWKT([Table_BK].[Attribute name BK]) FROM [schema].[Table_BK] JOIN [schema].[Table_TIN] ON ([Table_BK].[Attribute name BK (PK)] = [Table_TIN].[Attribut name TIN]) WHERE [Table_TIN].[Attribute name TIN] = [Attribute value TIN (PK)]
     ```
 
-    
+- <u>Custom query</u>: you can input your custom query string here! 
+And enable another string to query the breakline data! 
+
 
 ## <a name="export"/> **Export settings**
 
@@ -206,65 +187,52 @@ Currently supported **export file formats**:
 - IFCXML (ISO 10303-28) 
 - IFCZIP (embedded IFC file in zip - especially recommended for very large file conversion!)
 
-You can select them by the drop-down menu when choosing the location!
+You can select them by the drop-down menu when choosing the storage location!
 
-![PICTURE export file formats](Resources/IFCTerrain/export_file_formats.PNG)
-
-
+![Export file formats](Resources/IFCTerrain/export_file_formats.PNG)
 
 ### <a name="version&shape"/>  IFC Version & Shape representation
 
-You can read all the necessary information: [[here|IFC-Schema]]
-
 ![IfcVersionShape](Resources/IFCTerrain/IFCTerrain_version_shape.PNG)
 
-- **Select** a version
-- **Select** a shape representation (You can read all the necessary information:
-[[here|Terrain-Models]])
+- *Select* a **Ifc version** ([[more information|IFC-Schema]])
+- *Select* a **shape representation** ([[more information|Terrain-Models]])
 
   *Keep in mind*: not every BIM authoring software is able to represent these different 
   models in the same way. Which model type should be exported depends on the software 
   that the generated Ifc file shall be imported in.
   (For more information use the blink above!)
 
-- *Check* if you want to export via entity *IfcGeographicalElement* (only above IFC2x3)
+- *Check* if you want to export via entity *IfcGeographicalElement* (only above IFC2x3) 
 
 
 ### <a name="logeoref"/> **Level of Georeferencing**
+![LoGeoRef](Resources/IFCTerrain/LoGeoRef_GUI.PNG)
 
-You can read all the the necessary information:
-[[here|Level-of-Georeferencing]]
+You can read all the the necessary information: [[here|Level-of-Georeferencing]]
 
-![LoGeoRef](Resources/IFCTerrain/IFCTerrain_LoGeoRef.PNG)
-
-- **Select** LoGeoRef (30, 40 or 50)
+- *Select* LoGeoRef level: 30/ 40/ 50
 - *Do* your settings - as need!
-- **Apply** the settings.
+  
 
 
 
 ### <a name="metadata"/> **Metadata**
 
-There is also a support of metadata stored directly in the IFC file or in a separate file (JSON). This can be read:
-
-[[here|Metadata]]
+There is also a support of metadata stored directly 
+in the IFC file or in a separate file (JSON). 
+This can be read: [[here|Metadata]]
 
 You can do the following inputs:
 
-* Tab: "IFC project settings"
+* <u>Tab: "IFC project settings"</u>
   * stores directly in IFC file
   * metadata about project (name & organization)
-  * if you leave blank: default values (placeholder) will be set
-* Tab: "IFC property set" - stores directly in IFC file (DRAFT currently unavailable)
-* Tab: "JSON export" 
-  * stores in separate JSON - file
-  
-  * *check* the wanted norms and *open* input box
-  
-  * *apply* the settings (otherwise they will not be done)
+* <u>Tab: "Metadata export"</u>
+  * *check* the wanted norms and *open* input box to set metadata
+  * *check* the storage options (at least one of them, if wanted)
   
     
-
 ### <a name="json"/> **JSON settings**
 
 Each conversion writes a config file (as JSON file) that can be reused by [[IFCTerrainCommand|IFCTerrain-Command]].
@@ -275,7 +243,7 @@ The config file will be written in the same location as the ifc file. The naming
 config_[file format]_[ifc version]_[ifc shape representation].json
 ```
 
-Keep in mind: each convert (with the same settings of file, version and shape representation) will override the setting file.
+*Keep in mind*: each convert (with the same settings of file, version and shape representation) will override the setting file.
 
 ## <a name="logging"/> **Logging**
 
@@ -296,4 +264,4 @@ You can **select** between different *verbosity level* those are:
 
 **GUI logging**
 
-The most important information will be shown in the gui. (Verbosity level are **not** supported here!)
+The most important information will be shown in the gui. (Verbosity level are *not* supported here!)
