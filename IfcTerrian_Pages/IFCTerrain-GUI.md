@@ -203,7 +203,8 @@ You can select them by the drop-down menu when choosing the storage location!
   that the generated Ifc file shall be imported in.
   (For more information use the blink above!)
 
-- *Check* if you want to export via entity *IfcGeographicalElement* (only above IFC2x3) 
+- *Swtich* if you want to store the dtm via entity 
+*IfcGeographicalElement* (only above IFC2x3 supported) 
 
 
 ### <a name="logeoref"/> **Level of Georeferencing**
@@ -213,9 +214,9 @@ You can read all the the necessary information: [[here|Level-of-Georeferencing]]
 
 - *Select* LoGeoRef level: 30/ 40/ 50
 - *Do* your settings - as need!
-  
-
-
+  - *switch* to use a custom orgin and input via the fields
+  - input your rotation (unit: degrees)
+  - ...
 
 ### <a name="metadata"/> **Metadata**
 
@@ -250,7 +251,7 @@ config_[file format]_[ifc version]_[ifc shape representation].json
 A log file is written for each export. This is always located at the  storage location of the IFC file. If a conversion does not work as  intended, the necessary information is saved here. The naming scheme is as follows:
 
 ```
-[filename]_[date (month + day)]_[export time (min + sec)].log
+[filename]_[date (month + day)]_[export time (min)].log
 ```
 
 You can **select** between different *verbosity level* those are:

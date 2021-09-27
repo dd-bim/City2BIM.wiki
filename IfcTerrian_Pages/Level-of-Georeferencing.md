@@ -6,32 +6,28 @@ The software supports the concept of different levels of georeferencing. This ca
 
 ![LoGeoRef_IFCTerrain](Resources/IFCTerrain/LoGeoRef_Overview.PNG) 
 
+## Settings (GUI)
+
+![LoGeoRef UI](Resources/IFCTerrain/IFCTerrain_LoGeoRef_GUI.PNG)
+
+- in general it is possible to choose different level (30/40/50)
+- *switch* the input for **Orgin** between:
+  - *Calculate from dataset* (default): place the coordinate origin 
+  in the middle of the total project area (XY) (z will be set to: 0)
+  - *Custom origin): input the wanted X-, Y- and Z- values 
+- *enable* **rotation** to set a specific rotation (unit: deegres) (default: 0°)
+
 ## Level 30
 
 - Referencing in entity *IfcSite* by:
   - *IfcLocalPlacement*
   - *IfcAxis2Placement3D* (Location (XYZ), Axis, RefDirection)
 
-**Graphical User Interface**
-
-![LoGeoRef30_GUI](Resources/IFCTerrain/LoGeoRef40_GUI.PNG)
-
-* Selection of *default*: place the coordinate origin in the middle of the total project area
-* Selection of *user specific*: input X-, Y- and Z- values 
-
-
-
 ## Level 40
 
 - Referencing in entity *IfcProject* by:
   - *IfcGeometricRepresentationContext* (include Rotation for True North)
   - *IfcAxis2Placement3D* (Location (XYZ), Axis, RefDirection)
-
-**Graphical User Interface**
-
-![LoGeoRef40_GUI](Resources/IFCTerrain/LoGeoRef40_GUI.PNG)
-
-
 
 ## Level 50
 
@@ -45,6 +41,11 @@ The software supports the concept of different levels of georeferencing. This ca
     - MapZone
     - MapUnit (IfcSIUnit)
 
-**Graphical User Interface**
 
-![LoGeoRef40_GUI](Resources/IFCTerrain/LoGeoRef50_GUI.PNG)
+
+- in addition to Level 30/ 40: you can add:
+  - scale (this means the geodetic scale!)
+  - epsg code (to query the metadata):
+  edit metadata via the button "edit metadata" the following metadata can be stored:
+
+![LoGeoRef50 metadata](Resources/IFCTerrain/IFCTerrain_LoGeoRef_Metadata.PNG)
