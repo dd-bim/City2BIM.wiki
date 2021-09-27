@@ -25,6 +25,7 @@
 
   - [GUI](IFCTerrain-GUI)
   - [Batch](IFCTerrain-Command)
+  - <a href="Resources/SampleData/IfcTerrain_SampleData.zip" download> Sample data - download (13 MB)</a>
 
 - for Developer:
 
