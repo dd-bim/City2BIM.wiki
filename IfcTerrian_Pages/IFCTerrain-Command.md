@@ -174,7 +174,7 @@ Sample dataset: <a href="Resources/SampleData/05_REB/sample.reb" download tyoe="
 #### <a name="grid"/> Elevation Grid
 
 Sample dataset: 
-- "Dresden" <a href="Resources/SampleData/04_Raster_XYZ/bounding_box.xyz" download tyoe="application/json">xyz file</a>
+- "Sample - Bounding Box" <a href="Resources/SampleData/04_Raster_XYZ/bounding_box.xyz" download tyoe="application/json">xyz file</a>
 | <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
 
 - "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
@@ -187,6 +187,15 @@ Sample dataset:
 | invertedCRS [optional] | true; false| Decide if CRS is: right handed (XYZ)[FALSE]; left handed (YXZ) [TRUE]
 
 ### <a name="grafbat"/> GeoJSON
+
+Sample dataset: 
+- "See (MultiPolygon)" 
+<a href="Resources/SampleData/04_Raster_XYZ/MulitPoint.json" download type="application/json">test</a>
+| <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
+
+- "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
+| <a href="Resources/SampleData/04_Raster_XYZ/config_ElevationGrid.json" mimetype="application/json"  download>config</a>
+
 
 | attribute                        | value range     | description                                                  |
 | -------------------------------- | --------------- | ------------------------------------------------------------ |
