@@ -87,6 +87,8 @@ see the "accompany the software" and value of variables or also check whether th
 program behaves as desired.
 
 The debugger is to be used differently depending on the software product. Below some hints:
+In gernal start Visual Studio and open the *GeospatialEngineeringBIM Solution*. 
+After that set the mode to **Debug**. Otherwise it is not possible to start with debugging!
 
 - <u>**City2BIM**</u>
   
@@ -112,4 +114,15 @@ via the "*Browse...*" button. (Default path: ``"C:\Program Files\Autodesk\Revit 
 If you stop debugging Revit will not be stopped.
 
 - <u>**IfcTerrain Command**</u>
+
+    There are two possible ways to debug IfcTerrain Command:
+    
+   - [general] this means you can start debugging in visual studio. Set your break points in the code.
+        Use the command line to set the file path (to the config).
+     
+   - [file specific] here you need a config and the corresponding file path to the config.
+In the next step go to the project properties. Here go on under the menu item: *Debug* in the 
+"Command line arguments" text field and set the config file path. After that: you can start with debugging.
+IfcTerrain will read this config. 
+ 
 - <u>**IfcTerrain GUI**</u>
