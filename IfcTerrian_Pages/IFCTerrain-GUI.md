@@ -11,8 +11,7 @@ The IFCTerrainGUI application is for inexperienced users who have not worked wit
   - [**Grafbat** (GEOgraf)](#grafbat)
   - [**PostGIS** database](#postgis)
 - [**Export settings**](#export)
-  - [**IFC Version**](#version)
-  - [**Shape representation**](#shape)
+  - [**Ifc Version** & **Shape Representation**](#version&shape)
   - [Level of **Georeferencing**](#logeoref)
   - [**Metadata**](#metadata)
   - [JSON settings](#json)
@@ -213,7 +212,7 @@ You can select them by the drop-down menu when choosing the location!
 
 
 
-### <a name="version"/>  IFC Version & Shape representation
+### <a name="version&shape"/>  IFC Version & Shape representation
 
 You can read all the necessary information: [[here|IFC-Schema]]
 
