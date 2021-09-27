@@ -101,7 +101,7 @@ Sample dataset:
 ### <a name="landXML"/> LandXML (xml)
 
 Sample dataset: 
-- "nunosurf" <a href="Resources/SampleData/01_LandXML/nunosurf.xml" download>LandXML file</a>
+- "nunosurf" <a href="Resources/SampleData/01_LandXML/nunosurf.xml" download tyoe="application/json">LandXML file</a>
 | <a href="Resources/SampleData/01_LandXML/config_nunosurf.json" mimetype="application/json"  download>config</a>
 
 - "DGM Jena" <a href="Resources/SampleData/01_LandXML/DGM_Jena.xml" download>LandXML file</a>
