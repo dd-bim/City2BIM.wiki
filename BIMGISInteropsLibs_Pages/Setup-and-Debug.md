@@ -19,7 +19,7 @@ What do we need?
 - [Git (for Windows)](https://gitforwindows.org/) (not needed, but also useful: [Tortoise Git](https://tortoisegit.org/))
 - ([Autodesk Revit](https://www.autodesk.de/education/edu-software/overview?sorting=featured&filters=individual))
 
-###### How to start? 
+#### How to start? 
 
 (If you allready worked with Visual Studio - skip to step XY):
 
