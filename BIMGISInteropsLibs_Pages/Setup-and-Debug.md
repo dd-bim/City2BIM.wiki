@@ -3,7 +3,10 @@
 - [Clone repository](#repro)
 - [Check & Update repository](#check)
 - [Testing, Updating & Debugging](#testing)
-- Git-Commit, Git-Push- & Git-Merge
+  - [City2BIM](#city2bim)
+  - [IfcTerrain CMD](#cmd)
+  - [IfcTerrain GUI](#gui)
+- Git-Commit, Git-Push- & Git-Merge (see GitLab)
 
 ### <a name="repro"/> **Clone repository**
 
@@ -90,32 +93,30 @@ The debugger is to be used differently depending on the software product. Below 
 In gernal start Visual Studio and open the *GeospatialEngineeringBIM Solution*. 
 After that set the mode to **Debug**. Otherwise it is not possible to start with debugging!
 
-- <u>**City2BIM**</u>
-  
-    For the use of a debugger Visual Studio is recommended **at first**. 
+#### <a name="city2bim"/>**City2BIM**
+For the first use of a debugger the usage of Visual Studio is recommended. 
 For this purpose the project *City2RVT* (via RMB) should be selected in the *Solution Explorer*. 
 In the *Properties* under "*Build Events*" at the *Post-build event command line* the following should be noted 
 the following should be noted: 
+```
+robocopy /XO $(TargetDir) $(ProgramData)\Autodesk\Revit\Addins\2021 /S exit 0
+```
 
-    ```
-    robocopy /XO $(TargetDir) $(ProgramData)\Autodesk\Revit\Addins\2021 /S exit 0
-    ```
-    This command copies or exchanges the required *.dlls into the directory. (*Note*: Revit reads by default from this path! 
+This command copies or exchanges the required *.dlls into the directory. (*Note*: Revit reads by default from this path! 
 & If you use another version change the ending of the year to the correct date!)
 
-    In the **next step** you should change under the menu item: "*Debug*" the programm which 
+In the **next step** you should change under the menu item: "*Debug*" the programm which 
 should be started. For this select *Start external programm* and choose the "*Revit.exe*" 
 via the "*Browse...*" button. (Default path: ``"C:\Program Files\Autodesk\Revit 2021\Revit.exe"``)
 
-    If you start debugging Autodesk Revit will also start. If you stop debugging or close Revit the debugging will end.
-
-    **Another way** to use the debugger is to run Revit. As soon as you want to debug you can go to
+If you start debugging Autodesk Revit will also start. If you stop debugging or close Revit the debugging will end.
+**Another way** to use the debugger is to run Revit. As soon as you want to debug you can go to
 *Visual Studio* via the menu item *Debug* and the menu point *Attatch to Process* you can choose the *Revit.exe-process*. 
 If you stop debugging Revit will not be stopped.
 
-- <u>**IfcTerrain Command**</u>
+#### <a name="cmd"/>**IfcTerrain Command**
 
-    There are two possible ways to debug IfcTerrain Command:
+There are <u>two</u> possible ways to debug IfcTerrain Command:
     
    - [general] this means you can start debugging in visual studio. Set your break points in the code.
         Use the command line to set the file path (to the config).
@@ -125,4 +126,10 @@ In the next step go to the project properties. Here go on under the menu item: *
 "Command line arguments" text field and set the config file path. After that: you can start with debugging.
 IfcTerrain will read this config. 
  
-- <u>**IfcTerrain GUI**</u>
+#### <a name="gui"/>**IfcTerrain GUI**
+
+To debug the graphical user interface you should use Visual Studio. Go to the *Solution Explorer* 
+and select via RMB the project IfcTerrainGUI and *Set as Startup Project*. Now you can use the GUI 
+and as soon as a break point has been hitted. The programm will stop and jump to the breakpoint. 
+
+
