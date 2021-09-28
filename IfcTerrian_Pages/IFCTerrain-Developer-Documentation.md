@@ -40,7 +40,7 @@ Different classes are stored here:
 To store for the export of the *metadata*:
 
 - ``configDin18740.cs`` - according to *DIN 18740-6*
-- ``configDin18740.cs`` - according to *DIN SPEC 91391-2*
+- ``configDin91391.cs`` - according to *DIN SPEC 91391-2*
 ---
 
 
@@ -99,7 +99,7 @@ The program also writes the following files:
 
 - metadata json file (if seleceted as as export)
 
-The *log file* writes (depending on settings) the corresponding events. This can be read:[[here|IFCTerrain-GUI#logging]]
+The *log file* writes (depending on settings) the corresponding events. This can be read: [[here|IFCTerrain-GUI#logging]]
 
 The *setting file* will be exported under the use of IFCTerrain GUI.
 In the code-behind of the "MainWindow.xaml.cs". A json parser is used here. 
