@@ -24,7 +24,7 @@ The structure is as follows:
     - UI_PlugIn.cs -> in this file the whole application is initialized (important if another function should be added)
 - Setup_Revit_20XY -> small projects to create the setup.exe to install the City2BIM addin
 
-### IfcTerrain
+### [IfcTerrain](IFCTerrain-Developer-Documentation)
 
 - GuiHandler -> here the different "user controllers" are managed (these can be used by Revit as well as IfcTerrain)
 
