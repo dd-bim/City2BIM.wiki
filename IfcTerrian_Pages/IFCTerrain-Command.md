@@ -45,7 +45,7 @@ Keep in mind!: Upper and lower case must be observed!
 | editorsFamilyName [optional]      | string                                                        | The editors family name in the output IFC file               |
 | editorsGivenName [optional]       | string                                                        | The editors given name in the output IFC file                |
 | editorsOrganisationName [optional]|   string                                                      | The editors organization name in the output IFC file         |
-| ~~exportMetadataFile [optional]~~ |true; false                                                    | Decide whether metadata should be exported as a separate JSON file
+| ~~exportMetadataFile [optional]~~   |~~true; false~~                                                    | ~~Decide whether metadata should be exported as a separate JSON file~~
 | outIfcPropertySet [optional]      |true; false                                                    | Decide whether metadata should be stored in the exported IFC file as IfcPropertySet
 | exportMetadataDin91391 [optional] |true; false                                                    |Decide whether metadata (according to DIN SPEC 91391-2) should be exported (Condition: need to be given as seperate file or input via GUI)
 | exportMetadataDin18740 [optional] |true; false                                                    |Decide whether metadata (according to DIN 18740-6) should be exported (Condition: need to be given as seperate file or input via GUI)
@@ -156,8 +156,6 @@ Sample dataset:
 | breakline [optional]       | true; false | Decides whether break edges are to be processed (true). If this is not the case, the following line is not necessary! |
 | breakline_layer [optional] | string      | Name of the layer that contains the breakline. (only one layer is allowed) |
 | readPoints [optional] | true; false | Decide that only the Points / Coordinates will be read. A delaunay triangulation will be calculated!
-
-
 
 ### <a name="postgis"/> OGC - PostGIS
 
