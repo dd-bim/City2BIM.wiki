@@ -9,7 +9,7 @@
   - [Urban development plan (XPlanung)](XPlanung-Overview)
   - [IFC Export](City2BIM-IFC-Export)
   - DataCat
-  - Surveyorsplan2Revit
+  - [~~Surveyorsplan2Revit~~](City2BIM-Surveyorsplan2Revit)
 
 - [**IFCTerrain**](IFC-Terrain)
 
@@ -33,8 +33,8 @@
     - [City2IFC](City2IFC-Mindmap)
   - [IFCTerrain](IFCTerrain-Developer-Documentation)
     - [Code structure](IFCTerrain-Code-Structure)
-    - [User controler]
-    - [Databinding]
+    - [User controler](IFCTerrain-User-Controler)
+    - [Databinding](IFCTerrain-Databinding)
   - [BIMGISInteropLibs](BIMGIS-InteropLibs)
     - [Common Issues - Overview](Common-Issues)
     - [Setup and Debug](Setup-and-Debug)

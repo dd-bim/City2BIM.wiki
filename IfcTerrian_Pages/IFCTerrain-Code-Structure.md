@@ -40,4 +40,6 @@ can be found: [[User Controler|IFCTerrain-User-Controler]].
 #### **``GuiHandler``** 
 This project serves as "*storage location*" for different user controllers and 
 auxiliary (gui) functions. The user controllers stored here can be reused in other projects.
-projects. 
+projects. Nearly all user controler in the folder ``userControler`` are used in the project
+*IfcTerrainGUI* (``MainWindow.xaml``) <u>and</u> 
+*City2RVT* (``GUI/DTM2BIM/Terrain_ImportUI.xaml``). 
