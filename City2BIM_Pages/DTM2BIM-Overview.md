@@ -15,7 +15,7 @@ The settings can be made via the following user interface.
 
 ![RvtTerrain GUI](Resources/City2BIM/DTM2BIM/UserInterface.PNG)
 
-
+Information about the individual file formats can be found [[here|IFCTerrain-GUI]].
 
 - therefore, for performance reasons, you should not import an area that is too large
 - Categorization: Topography
