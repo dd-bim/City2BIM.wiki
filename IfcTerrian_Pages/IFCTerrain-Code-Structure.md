@@ -6,20 +6,20 @@ A brief overview is given below.
 In the following some main information about the included **projects** in connection 
 with IfcTerrain.
 
-#### **``BIMGISInteropLibs``**
+#### **BIMGISInteropLibs**
 This folder contains everything that is necessary for the 
 is necessary. The terrain readers (``ReaderTerrain.cs``) are located in the 
 appropriate folders according to the folders depending on the file format. 
 
-	Here the following folders are still particularly important:
-    - ``IfcTerrain`` (for control/ configuration of IfcTerrain)
-	- ``RvtTerrain`` (contains the interface between GUI and Reader/Writer 
-	for the use of DTM2BIM in the City2BIM plugin)
-	- ``Triangulator`` includes Class to calculate a *(constrained) Delaunay Triangulation*
-	- ``EPSG`` Classes for querying the EPSG.io REST API (only used in IfcTerrain GUI!) 
-	- ``Geometry/terrain.cs`` includes support functions for DTM processing
+Here the following folders are still particularly important:
+- ``IfcTerrain`` (for control/ configuration of IfcTerrain)
+- ``RvtTerrain`` (contains the interface between GUI and Reader/Writer 
+for the use of DTM2BIM in the City2BIM plugin)
+- ``Triangulator`` includes Class to calculate a *(constrained) Delaunay Triangulation*
+- ``EPSG`` Classes for querying the EPSG.io REST API (only used in IfcTerrain GUI!) 
+- ``Geometry/terrain.cs`` includes support functions for DTM processing
 
-#### **``IFCTerrainCommand``** 
+#### **IFCTerrainCommand** 
 Small console application for reading the settings via a * *.json* file.
 The program code is stored in ``Program.cs``.
 After file reading the function ``mapProcess(...)`` 
@@ -28,7 +28,7 @@ is started. Which will go on to the
 As soon as this process has been ended the this (``Programm.cs``) will 
 be called and "finish" the programm. 
 
-#### **``IFCTerrainGUI``** 
+#### **IFCTerrainGUI** 
 Here is the Windows - application as XAML (Extensible Application Markup Language). 
 To set up a Graphical User Interface.
 This includes, in addition to the XAML file <u>always</u> a "*code behind*", which are 
@@ -37,7 +37,7 @@ The GUI is divided into "smaller" parts, so-called "user controllers".
 This is for reusability & for better overview. More about this can be read here 
 can be found: [[User Controler|IFCTerrain-User-Controler]].
 
-#### **``GuiHandler``** 
+#### **GuiHandler** 
 This project serves as "*storage location*" for different user controllers and 
 auxiliary (gui) functions. The user controllers stored here can be reused in other projects.
 projects. Nearly all user controler in the folder ``userControler`` are used in the project
