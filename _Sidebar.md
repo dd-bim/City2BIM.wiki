@@ -27,11 +27,13 @@
   - [Batch](IFCTerrain-Command)
   - <a href="Resources/SampleData/IfcTerrain_SampleData.zip" download> Sample data - download (13 MB)</a>
 
-- for Developer:
+- for **Developer**:
 
   - [City2BIM](City2BIM-Developer-Documentation)
     - [City2IFC](City2IFC-Mindmap)
   - [IFCTerrain](IFCTerrain-Developer-Documentation)
+    - [Code structure](IFCTerrain-Code-Structure)
+    - [Databinding]()
   - [BIMGISInteropLibs](BIMGIS-InteropLibs)
     - [Common Issues - Overview](Common-Issues)
     - [Setup and Debug](Setup-and-Debug)
