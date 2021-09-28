@@ -38,4 +38,6 @@ This is for reusability & for better overview. More about this can be read here
 can be found: [[User Controler|IFCTerrain-User-Controler]].
 
 #### **``GuiHandler``** 
-
+This project serves as "*storage location*" for different user controllers and 
+auxiliary (gui) functions. The user controllers stored here can be reused in other projects.
+projects. 

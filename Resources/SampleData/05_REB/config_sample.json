@@ -1,11 +1,12 @@
 {
-  "filePath": "D:\\sample.reb",
+  "filePath": "D:\\00_Repositorys\\City2BIM_Wiki\\Resources\\SampleData\\05_REB\\sample.reb",
   "fileName": "sample.reb",
   "fileType": 6,
   "destFileName": "D:\\sample.ifc",
   "logFilePath": "D:\\",
   "verbosityLevel": 2,
   "outIFCType": 1,
+  "outFileType": 17,
   "outSurfaceType": 1,
   "geoElement": true,
   "siteName": "Terrain",
