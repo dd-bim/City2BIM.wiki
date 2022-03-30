@@ -49,3 +49,9 @@ For ALKIS and XPlanung a separate schema is created for each individual "Layer"
 | :------------------------ | :-------------------------------------------- | ------------------------------------------------------------ |
 | RefPlaneElementIdToString | map field<br />IDictionary<ElementId, string> | stores ElementIds for Refplane and corresponding name of the imported ALKIS / XPlanung layer |
 
+
+## Wix Installer Project
+If a new Installer for a new Revit Version is needed the Wix Installer Project has to be build.
+It is important to consider the following:
+* The name of the Year-Directory must be adjusted to the desired Revit version year.
+* If additional libraries or *.dlls are required for running the project, they must be added in the Product.wxs as a new Component.
