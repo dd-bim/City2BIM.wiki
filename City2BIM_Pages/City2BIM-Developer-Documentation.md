@@ -1,3 +1,6 @@
+## New GDAL Version
+If a new GDAL Version shall be used, possible changes in the original GDALConfiguration.cs have to be ported to `City2RVT.utils.configureOgr()`. This method enables all GDAL related functionality inside the Revit Context. For building a new WiX Installer Project the GDAL-Directory must be harvested. You can use the following command: `.\heat.exe dir City2RevitProjectFolder\bin\Debug\gdal\ -srd -sreg -out City2RevitProjectFolder\CityBIM_Installer\gdal_harvest.wxs -dr GDALSub -cg GDAL_comGroup -gg -g1` for harvesting all files. Then put the content of this file as a new component group into `GDAL_Components.wxs` inside the `CityBIM_Installer` project
+
 ## External DataCatalog Connection / DataCat
 
 The flowchart briefly summarizes how the (meta) information about IfcClassifications and IfcClassificationReferences are added during our Ifc-Export. 
