@@ -58,5 +58,6 @@ If a new Installer for a new Revit Version is needed the Wix Installer Project h
 It is important to consider the following:
 * The name of the Year-Directory must be adjusted to the desired Revit version year.
 * If additional libraries or *.dlls are required for running the project, they must be added in the Product.wxs as a new Component.
+* The UpgradeCode should never change for newer releases. The product id can be changed for new releases.
 
 Useful Information in book: _WiX 3.6: A Developer's Guide to Windows Installer XML_
