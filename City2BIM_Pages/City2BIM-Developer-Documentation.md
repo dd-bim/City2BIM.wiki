@@ -1,5 +1,9 @@
+## Compiling and Developing for new Revit Version
+In order to compile the Revit plugin, a reference to the RevitAPI.dll and RevitAPIUI.dll have to be specified. We substituted the reference to a local copy of the dlls to the usage of Nuget packages providing all recent Revit API versions. The used API version can be found in Visual Studio using _Manage NuGet Packages_ on the Installed tab. Choose the Revit-Packages and on the right select the specific Revit version for changing to the required version.
+
+
 ## New GDAL Version
-If a new GDAL Version shall be used, possible changes in the original GDALConfiguration.cs have to be ported to `City2RVT.utils.configureOgr()`. This method enables all GDAL related functionality inside the Revit Context. For building a new WiX Installer Project the GDAL-Directory must be harvested. You can use the following command: `.\heat.exe dir City2RevitProjectFolder\bin\Debug\gdal\ -srd -sreg -out City2RevitProjectFolder\CityBIM_Installer\gdal_harvest.wxs -dr GDALSub -cg GDAL_comGroup -gg -g1` for harvesting all files. Then put the content of this file as a new component group into `GDAL_Components.wxs` inside the `CityBIM_Installer` project
+If a new GDAL Version shall be used, possible changes in the original GDALConfiguration.cs have to be ported to `City2RVT.utils.configureOgr()`. This method enables all GDAL related functionality inside the Revit Context. 
 
 ## External DataCatalog Connection / DataCat
 
@@ -53,11 +57,13 @@ For ALKIS and XPlanung a separate schema is created for each individual "Layer"
 | RefPlaneElementIdToString | map field<br />IDictionary<ElementId, string> | stores ElementIds for Refplane and corresponding name of the imported ALKIS / XPlanung layer |
 
 
-## Wix Installer Project
-If a new Installer for a new Revit Version is needed the Wix Installer Project has to be build.
+## Wix Installer Project (Now using Wix4)
+If a new Installer for a new Revit Version is needed the Wix Installer Project has to be build. There is a Wix installer project for both the CityBIM plugin and the DataCat plugin. 
+
 It is important to consider the following:
-* The name of the Year-Directory must be adjusted to the desired Revit version year.
-* If additional libraries or *.dlls are required for running the project, they must be added in the Product.wxs as a new Component.
-* The UpgradeCode should never change for newer releases. The product id can be changed for new releases.
+* The plugin is installed to `ProgramData\Autodesk\Revit\Addins\RevitVersionYear`
+* The name of the Year-Directory must be adjusted to the desired Revit version year. This has to be done in the Package.wxs file that is specifying the directory structure of the plugins. Change the `Name`property in the Directory with `id=YearDir` to the corresponding Revit Version
+* The installer project uses the Wix utility `heat` to harvest the output directories of the referenced projects. Harvesting means that all files that are located in the bin directory of the referenced and built project are collected and added to the final installer. 
+* The UpgradeCode should never change for newer releases. 
 
 Useful Information in book: _WiX 3.6: A Developer's Guide to Windows Installer XML_
