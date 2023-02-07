@@ -5,6 +5,9 @@ In order to compile the Revit plugin, a reference to the RevitAPI.dll and RevitA
 ## New GDAL Version
 If a new GDAL Version shall be used, possible changes in the original GDALConfiguration.cs have to be ported to `City2RVT.utils.configureOgr()`. This method enables all GDAL related functionality inside the Revit Context. 
 
+## Shared Project CommonRevit
+We decided to seperate the DataCatPlugin from the CityBIMPlugin. However both plugins in parts use the same codebase, e.g. with respect to the IFC Export. Therefore we added the shared project `CommonRevit` to the solution. This enables the plugin projects to use the same code and makes maintaining easier since the code has to be changed only at one place. Shared projects do not produce any output themselves and can not be build. 
+
 ## External DataCatalog Connection / DataCat
 
 The flowchart briefly summarizes how the (meta) information about IfcClassifications and IfcClassificationReferences are added during our Ifc-Export. 
