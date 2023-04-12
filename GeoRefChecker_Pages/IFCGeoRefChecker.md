@@ -1,6 +1,8 @@
-# <p align="left">
+<p align="left">
 <img src="Resources/GeoRefChecker/icon_img.png" alt="GeoRefChecker-Icon"/>
-</p> IFCGeoRefChecker-Documentation 
+</p> 
+
+# IFCGeoRefChecker-Documentation 
 
 This document introduces a new concept for the evaluation of stored georeferencing attributes in IFC files.  It also provides description of the functionality of the introduced IFCGeoRefChecker tool in this document.
 
@@ -18,7 +20,11 @@ Consequently, an IFC-file can fulfill conditions of more than one "Level of GeoR
 
 The following subsections contain an explanation for every level of georef and provide the particular extract of the IFC schema that has to be fulfilled for the classification into the respective level.
 
-### ![Icon LogGoRef10](pic/icon_georef10.png) LoGeoRef 10
+<p align="left">
+<img src="Resources/GeoRefChecker/icon_georef10.png" alt="GeoRef10Icon">
+</p>
+
+### LoGeoRef 10
 
 The simplest way to describe where a site or a building is located is to add an address to the BIM project. Advantages are the easy human readability and the simple understanding of such an address. For georeferencing purposes, it is only a rough approximation for setting the location of the site or the building. Nevertheless, it can be helpful for integrating GIS data like adding data of surrounding city models.
 
@@ -26,29 +32,47 @@ The IFC schema provides an entity for storing  address data in an IFC-file. The 
 
 For better understanding, please refer to the following class diagram:
 
-![UML class diagramm LoGeoRef 10](pic/logeoref10.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/logeoref10.png" alt="UML class diagramm LoGeoRef 10">
+</p>
+
 
 A corresponding IFC-file with fulfilment of the "LoGeoRef10" conditions would contain the following instances:
 
-![IFC file fulfilling LoGeoRef 10](pic/ifc_georef10.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/ifc_georef10.png" alt="IFC file fulfilling LoGeoRef 10">
+</p>
+
 
 The file contains an instance of IfcPostalAddress with information for georeferencing highlighted in the green frame. In this case the address is referenced by an instance of IfcSite and an instance of IfcBuilding (red frames). Please note that for fulfilling LoGeoRef 10 the IfcPostalAdress does not has to be referenced in both entities. 
 
-### ![Icon LoGeoRef20](pic/icon_georef20.png) LoGeoRef 20
+<p align="left">
+<img src="Resources/GeoRefChecker/icon_georef20.png" alt="Icon LoGeoRef20">
+</p>
+
+### LoGeoRef 20
 
 There is another relative simple way for georeferencing IFC-files. For compliance with LoGeoref 20, instances of IfcSite must contain values for their attributes RefLatitude and RefLongitude. As their names suggest an IFC model is able to store one single point coordinate with longitude and latitude directly in IfcSite. According to the IFC schema definition its values are geographic coordinates with respect to  the World Geodetic System (WGS84 with EPSG:4326). Besides of that, it is also possible to store a value for the elevation in the corresponding attribute RefElevation. By definition, RefElevation should have a metric value related to a locally used datum relative to the sea level. However, there is no default possibility given to write the datum´s name explicit in the file. This also applies to latitude and longitude with its usage of WGS84.
 
 For better understanding, please refer to the following class diagram:
 
-![UML class diagramm LoGeoRef 20](pic/logeoref20.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/logeoref20.png" alt="UML class diagramm LoGeoRef 20">
+</p>
 
 The corresponding IFC-file only needs to contain an instance of IfcSite with the attributes RefLatitude / RefLongitude and RefElevation.
 
-![IFC file fulfilling LoGeoRef 20](pic/ifc_georef20.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/ifc_georef20.png" alt="IFC file fulfilling LoGeoRef 20">
+</p>
 
 Latitude and longitude are stored as comma-separated integers fulfilling the conditions of the IFC-type IfcCompoundPlaneAngleMeasure. There can be three or four integers describing the required angle. The first value stands for the degree, the second for the minutes, the third for the seconds and the optional fourth for the millionth-seconds part of the angle. This shows that it is possible to set a point coordinate for IfcSite in a very accurate way. LoGeoRef20 does not include possibilities to store any rotation parameters, though.
 
-### ![Icon LoGeoRef30](pic/icon_georef30.png) LoGeoRef 30
+<p align="left">
+<img src="Resources/GeoRefChecker/icon_georef30.png" alt="Icon LoGeoRef30">
+</p>
+
+### LoGeoRef 30
 
 This level describes the possibility to store the location of any IfcSpatialStructureElement directly in its LocalPlacement-object. Subclasses that can be instantiated in an IFC-file are IfcSite, IfcBuilding, IfcBuildingStorey or IfcSpace. As an important constraint, this level applies only to those spatial structure elements that do not have a relative placement to another spatial structure element. Therefore, the attribute PlacmentRelTo of the IfcLocalPlacement-object belonging to the IfcSpatialStructureElement should be empty. Usually this is the same spatial element which is also the uppermost element in the spatial hierarchy. According to the IFC schema definition this should always be an IfcSite-object.
 
@@ -58,15 +82,23 @@ This makes it possible to store both georeferenced coordinates in the attribute 
 
 For better understanding, please refer to the following class diagram:
 
-![UML class diagramm LoGeoRef 30](pic/logeoref30.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/logeoref30.png" alt="UML class diagramm LoGeoRef 30">
+</p>
 
 A corresponding IFC-file contains the following instances for satisfying this level:
 
-![IFC file fulfilling LoGeoRef 30](pic/ifc_georef30.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/ifc_georef30.png" alt="IFC file fulfilling LoGeoRef 30">
+</p>
 
 The example above contains the definitions for an IfcSite-object which is georeferenced by an Location stored in IfcCartesianPoint. The file also applies values for a rotation of the X-axis (#69184). There is no rotation of the Z-axis but nevertheless the default direction must be stored in an IfcDirection instance (#69183). Please keep in mind that this level also contains no information whether the stored location and rotation is local or referred to a global coordinate reference system.
 
-### ![Icon LoGeoRef40](pic/icon_georef40.png) LoGeoRef 40
+<p align="left">
+<img src="Resources/GeoRefChecker/icon_georef40.png" alt="Icon LoGeoRef40">
+</p>
+
+### LoGeoRef 40
 
 This level provides two main attributes to store georeferencing attributes in an IFC-file. Both WolrdCoordinateSystem and TrueNorth are part of the IfcGeometricRepresentationContext of an instantiated IfcProject. According to the IFC schema defintion every IFC-file contains an IfcProject and also at least one referenced IfcGeometricRepresentationContext with the attribute ContextType given as "Model". 
 
@@ -78,11 +110,15 @@ As a second main attribute there is the TrueNorth attribute. This attribute is u
 
 For better understanding, please refer to the following class diagram:
 
-![UML class diagramm LoGeoRef 40](pic/logeoref40.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/logeoref40.png" alt="UML class diagramm LoGeoRef 40">
+</p>
 
 IFC-files with instances from above could look like the following:
 
-![IFC file fulfilling LoGeoRef 40](pic/ifc_georef40.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/ifc_georef40.png" alt="IFC file fulfilling LoGeoRef 40">
+</p>
 
 In the example the IfcGeometricRepresentationContext contains a georeferenced location in IfcCartesianPoint. Its directions are optional and not explicitly given. That means they use their default directions for X-axis (1/0/0) and Z-axis (0/0/1). In addition, there is a rotation towards the XY-plane given in IfcDirection (#91).
 
@@ -90,7 +126,11 @@ In the example the IfcGeometricRepresentationContext contains a georeferenced lo
 
 However, those options could be confusing and redundant when direction attributes are set at WorldCoordinateSystem and TrueNorth.
 
-### ![Icon LoGeoRef50](pic/icon_georef50.png) LoGeoRef 50
+<p align="left">
+<img src="Resources/GeoRefChecker/icon_georef50.png" alt="Icon LoGeoRef50">
+</p>
+
+### LoGeoRef 50
 
 This level provides the highest quality regarding the georeferencing of an IFC-file. It is only available in IFC-files since IFC schema version 4. So it is important to note that no IFC-file previous to IFC4 can fulfill this level.
 
@@ -100,11 +140,15 @@ The connection to the project is made by the attribute SourceCRS that inherited 
 
 For better understanding, please refer to the following class diagram:
 
-![UML class diagramm LoGeoRef 50](pic/logeoref50.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/logeoref50.png" alt="UML class diagramm LoGeoRef 50">
+</p>
 
 A corresponding IFC-file of schema version 4 contains the following instances for satisfying LoGeoRef50:
 
-![IFC file fulfilling LoGeoRef 50](pic/ifc_georef50.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/ifc_georef50.png" alt="IFC file fulfilling LoGeoRef 50">
+</p>
 
 The sample file shows that this level does not need any Placement-entities but uses extra entities for georeferencing. So it is possible to handle conversions between a local enginering system and a coordinate reference system.
 
@@ -112,7 +156,10 @@ The sample file shows that this level does not need any Placement-entities but u
 
 This application serves as lightweight checking tool for the LoGeoRef concept outlined above. It is written in C# using .NET 6.
 
-![GUI before import an IFC-file](pic/IfcGeoRefCheckerMainWindow.png)
+<p align="center">
+<img src="Resources/GeoRefChecker/IfcGeoRefCheckerMainWindow.png" alt="GUI before import an IFC-file">
+</p>
+
 
 The tool is able to read and check all attributes with georeferencing content in the choosen IFC-file.
 At first, the user has to set the working directory to a directory where you have the permission to write and delete files. The checker tool will need these permissions for full functionality.
