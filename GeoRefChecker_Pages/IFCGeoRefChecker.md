@@ -1,5 +1,5 @@
 # <p align="left">
-<img src="Resources/City2BIM/Icons/dtm2bim.png" alt="DTM2BIM-Icon"/>
+<img src="Resources/GeoRefChecker/icon_img.png" alt="GeoRefChecker-Icon"/>
 </p> IFCGeoRefChecker-Documentation 
 
 This document introduces a new concept for the evaluation of stored georeferencing attributes in IFC files.  It also provides description of the functionality of the introduced IFCGeoRefChecker tool in this document.
