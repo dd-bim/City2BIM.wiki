@@ -11,6 +11,8 @@
   - DataCat
   - [~~Surveyorsplan2Revit~~](City2BIM-Surveyorsplan2Revit)
 
+- [**IFCGeoRefChecker**](IFCGeoRefChecker)
+
 - [**IFCTerrain**](IFC-Terrain)
 
   *Theory background*:
