@@ -60,6 +60,14 @@ For ALKIS and XPlanung a separate schema is created for each individual "Layer"
 | RefPlaneElementIdToString | map field<br />IDictionary<ElementId, string> | stores ElementIds for Refplane and corresponding name of the imported ALKIS / XPlanung layer |
 
 
+### `HTWDD_GeorefSchema`
+
+| Field Name                | Field Type                                    | Explanation                                                  |
+| :------------------------ | :-------------------------------------------- | ------------------------------------------------------------ |
+| ProjectScale | simple field double | stores project scale for the conversion between geo coordinates and BIM system |
+EPSGCode | simple field int | stores EPSG Code for the coordinates of the PBP|
+
+
 ## Wix Installer Project (Now using Wix4)
 If a new Installer for a new Revit Version is needed the Wix Installer Project has to be build. There is a Wix installer project for both the CityBIM plugin and the DataCat plugin. 
 
