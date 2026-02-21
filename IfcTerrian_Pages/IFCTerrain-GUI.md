@@ -10,7 +10,8 @@ The IFCTerrainGUI application is for inexperienced users who have not worked wit
   - [**REB** data (formats DA45, DA49 _or_ DA58)](#reb)
   - [Elevation Grid (**xyz**|**txt**)](#grid)
   - [**Grafbat** (GEOgraf)](#grafbat)
-  - [**PostGIS** database](#postgis)
+  - ~~[**PostGIS** database](#postgis)~~
+- [**Filter settings**](#filter)
 - [**Export settings**](#export)
   - [**Ifc Version** & **Shape Representation**](#version&shape)
   - [Level of **Georeferencing**](#logeoref)
@@ -144,7 +145,7 @@ The official documentation can be found [here](https://vps2.hhk.de/geograf/Hilfe
 
 - Processing of **break edges** are available! Here a line type containing the break lines is still to be specified
 
-### <a name="postgis"/> **PostGIS**
+### <a name="postgis"/> **~~PostGIS -currently removed~~**
 
 Database - connection to an object-relational database and the PostGIS essay. (Other database types are not supported!)
 
@@ -176,6 +177,15 @@ Input the follwoing information:
 - <u>Custom query</u>: you can input your custom query string here! 
 And enable another string to query the breakline data! 
 
+## <a name="filter"/> **Filter settings**
+
+Filter settings allow cropping the input data to a defined **extend** in **x** and **y**, relative to origin.
+To set extend a user-defined origin has to be set (see [**Level of Georeferencing**](#logeoref)).
+Also a single axis can be cropped, 0.0 disables extend for an axis.
+
+Further a **zFilter** can be set. This defines a threshold for removing points with less impact to the resulting elevation-mesh than the given value.
+Both setting can be used to reduce vertex/triangle count if errors occur on export.
+ 
 
 ## <a name="export"/> **Export settings**
 
