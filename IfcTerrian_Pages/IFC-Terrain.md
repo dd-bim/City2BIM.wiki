@@ -29,4 +29,5 @@ The [developer documentation](IFCTerrain-Developer-Documentation) provides impor
 - [NetTopologySuite](https://github.com/NetTopologySuite/NetTopologySuite) (geometric calculations)
 - [Serilog](https://serilog.net/) (Logging)
 - [RestSharp](https://restsharp.dev/) (REST API querys)
+- [Triangle.NET](https://github.com/specklesystems/Triangle.NET) (Delaunay triangulations)
 
