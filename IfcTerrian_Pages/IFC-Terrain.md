@@ -16,7 +16,7 @@ The [developer documentation](IFCTerrain-Developer-Documentation) provides impor
 
 ## Built With
 
--  .NET Framework and Visual Studio 2019
+-  .NET 8.0 Framework and Visual Studio 2022
 
 ## Dependencies
 
