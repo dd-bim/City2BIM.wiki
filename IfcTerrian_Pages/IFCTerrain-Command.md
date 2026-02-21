@@ -37,8 +37,12 @@ Keep in mind!: Upper and lower case must be observed!
 | destFileName [obligatory]         | valid file path [string]                                      | Path and filename of the output file                         |
 | outIFCType [optional]             | IFC2x3 (0); IFC4 (1); [string OR (integer)]                   | Sets the IFC version of the output file                      |
 | outFileType [optional]            | Step (0); ifcXML (1), ifcZip (2); WKT (17); WKB (18) <br />[string OR integer]   | Sets the file format of the output file. Step --> *.ifc; ifcXML --> *.ifcxml, ifcZip ---> *.zip (contains the *.ifc file) |
-| outSurfaceType [obligatory]       | GCS (0); SBSM (1); TFS (2) <br />[string OR (integer)]        | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
+| outSurfaceType [obligatory]       | SBSM (0); GCS (1); TFS (2) <br />[string OR (integer)]        | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
 | geoElement [optional]             | true; false                                                   | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
+|**Filtering**                      |-                                                              | Filter settings to reduce point/polycount 
+| xExtend [optional]                | 0.0  +inf   | Extend to crop data in x-direction relative to origin (custom origin must be set). 0.0 -> no cropping |
+| yExtend [optional]                | 0.0  +inf   | Extend to crop data in y-direction relative to origin (custom origin must be set). 0.0 -> no cropping |
+| zFilter [optional]                | double | Threshold for removing point with less impact to terrain than given value |
 |**Metaddata**                      |-                                                              | Below settings for 'general' metadata
 |siteName [optional]                | string                                                        | The title of the dtm in the ouput IFC file |
 | projectName  [optional]           | string                                                        | The project name in the output IFC file                      |
@@ -157,7 +161,7 @@ Sample dataset:
 | breakline_layer [optional] | string      | Name of the layer that contains the breakline. (only one layer is allowed) |
 | readPoints [optional] | true; false | Decide that only the Points / Coordinates will be read. A delaunay triangulation will be calculated!
 
-### <a name="postgis"/> OGC - PostGIS
+### <a name="postgis"/> ~~OGC - PostGIS~~
 
 | attribute        | value range     | description                                                  |
 | ---------------- | --------------- | ------------------------------------------------------------ |
