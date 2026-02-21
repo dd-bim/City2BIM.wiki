@@ -186,16 +186,11 @@ Sample dataset:
 ### <a name="grid"/> Elevation Grid
 
 Sample dataset: 
-- "Sample - Bounding Box" <a href="Resources/SampleData/04_Raster_XYZ/bounding_box.xyz" download tyoe="application/json">xyz file</a>
-| <a href="Resources/SampleData/04_Raster_XYZ/config_bounding_box.json" mimetype="application/json"  download>config</a>
-
 - "Elevation Grid" <a href="Resources/SampleData/04_Raster_XYZ/ElevationGrid.txt" download tyoe="application/json">txt file</a>
 | <a href="Resources/SampleData/04_Raster_XYZ/config_ElevationGrid.json" mimetype="application/json"  download>config</a>
 
 | attribute                        | value range     | description                                                  |
 | -------------------------------- | --------------- | ------------------------------------------------------------ |
-| bBox [optional]                             | true; false    | Decides on the use of the BoundingBox. If the BoundingBox is to be used (true), the following fields must be provided with values. |
-| bbP1X, bbP1Y, bbP2X, bbP2Y [optional] | double          | Values of BoundingBox. *P1* - Point in North East & *P2* in South West                                       |
 | invertedCRS [optional] | true; false| Decide if CRS is: right handed (XYZ)[FALSE]; left handed (YXZ) [TRUE]
 
 ### <a name="geojson"/> GeoJSON
