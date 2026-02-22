@@ -28,9 +28,9 @@ In this version we <u>add</u> the support of:
 
 
 
-## IFC 4.3 [WIP! currently not supported]
+## IFC 4.3 (ISO 16739-1)
 
-In the future we would like to support IFC4.3 as well. This is still in draft and can be read here: [IFC 4.3 - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_3/RC2/HTML/)
+We support FC4.3, details can be read here: [IFC 4.3 - buildingSMART](https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/)
 
-We want to add the support of the shape representation: IFCTriangulatedIrregularNetwork (more information 
+- support of the shape representation: IFCTriangulatedIrregularNetwork (more information 
 [here - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_2/FINAL/HTML/schema/ifcgeometricmodelresource/lexical/ifctriangulatedirregularnetwork.htm))

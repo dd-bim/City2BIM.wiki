@@ -69,6 +69,6 @@ The IfcTriangulatedFaceSet is a tessellated face set with all faces being bound 
 
 ## <a name="ifctin"/> IfcTriangulatedIrregularNetwork
 
-Is planned, but not implemented yet.
+Most efficient and memory saving datatype.
 
 [IfcTriangulatedIrregularNetwork - buildingSMART](https://standards.buildingsmart.org/IFC/DEV/IFC4_2/FINAL/HTML/schema/ifcgeometricmodelresource/lexical/ifctriangulatedirregularnetwork.htm)

@@ -8,7 +8,7 @@ with IfcTerrain.
 
 #### **BIMGISInteropLibs**
 This folder contains everything that is necessary for the 
-is necessary. The terrain readers (``ReaderTerrain.cs``) are located in the 
+conversion. The terrain readers (``ReaderTerrain.cs``) are located in the 
 appropriate folders according to the folders depending on the file format. 
 
 Here the following folders are still particularly important:

@@ -40,8 +40,8 @@ Keep in mind!: Upper and lower case must be observed!
 | outSurfaceType [obligatory]       | SBSM (0); GCS (1); TFS (2) <br />[string OR (integer)]        | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
 | geoElement [optional]             | true; false                                                   | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
 |**Filtering**                      |-                                                              | Filter settings to reduce point/polycount 
-| xExtend [optional]                | 0.0  +inf   | Extend to crop data in x-direction relative to origin (custom origin must be set). 0.0 -> no cropping |
-| yExtend [optional]                | 0.0  +inf   | Extend to crop data in y-direction relative to origin (custom origin must be set). 0.0 -> no cropping |
+| xExtend [optional]                | 0.0  +inf   | Extend to crop data in x-direction relative to origin (custom origin must be set). 0.0/inf -> no cropping |
+| yExtend [optional]                | 0.0  +inf   | Extend to crop data in y-direction relative to origin (custom origin must be set). 0.0/inf -> no cropping |
 | zFilter [optional]                | double | Threshold for removing point with less impact to terrain than given value |
 |**Metaddata**                      |-                                                              | Below settings for 'general' metadata
 |siteName [optional]                | string                                                        | The title of the dtm in the ouput IFC file |
@@ -212,21 +212,3 @@ Sample dataset:
 | -------------------------------- | --------------- | ------------------------------------------------------------ |
 | geometryType [obligatory] | MultiPoint (1); MultiPolygon (2); GeometryCollection (3) [string OR (integer)]| Set the *geometry type* which will be used in the file. 
 
-
-
-## <a name="testing"/> ~~Testing software for developer~~ [not up to date]
-
-The windows-batch program is a executive testing software. 
-It reads from the ~~``IFCTerrainTestData``~~ the config data 
-(``[...]``) and is exporting the results of the test data 
-to the export folder (``[...]``). 
-This folder will be opened automatically. 
-It creates test IFC-data for:
-
-- [ ] TIN (LandXML, CityGML)
-- [ ] CAD (DXF)
-- [ ] GRID (XYZ)
-- [ ] REB (DA45, DA49, DA58)
-- [ ] GEOgraf (OUT)
-- [ ] GeoJSON (JSON)
-- [ ] ~~Database (PostGIS)~~ (currently not available) 
