@@ -33,11 +33,11 @@ Keep in mind!: Upper and lower case must be observed!
 | ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | filePath [obligatory]             | valid file path [string]                                      | Path of the input file                                       |
 | fileName [obligatory]             | valid file name [string]                                      | Filename of the input file (without file extension)          |
-| fileType [obligatory]             | DXF (0), LandXML (1), CityGML (2), Grafbat (3), PostGIS (4), Grid (5), REB (6), GeoJSON (7) [string OR (integer)] | File format of the input file                                |
+| fileType [obligatory]             | DXF (0), LandXML (1), CityGML (2), Grafbat (3), PostGIS (4), Grid (5), REB (6), GeoJSON (7), GeoTIFF (8) [string OR (integer)] | File format of the input file                                |
 | destFileName [obligatory]         | valid file path [string]                                      | Path and filename of the output file                         |
-| outIFCType [optional]             | IFC2x3 (0); IFC4 (1); [string OR (integer)]                   | Sets the IFC version of the output file                      |
+| outIFCType [optional]             | IFC2x3 (0), IFC4 (1), IFC4dot3 (2) [string OR (integer)]                   | Sets the IFC version of the output file                      |
 | outFileType [optional]            | Step (0); ifcXML (1), ifcZip (2); WKT (17); WKB (18) <br />[string OR integer]   | Sets the file format of the output file. Step --> *.ifc; ifcXML --> *.ifcxml, ifcZip ---> *.zip (contains the *.ifc file) |
-| outSurfaceType [obligatory]       | SBSM (0); GCS (1); TFS (2) <br />[string OR (integer)]        | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
+| outSurfaceType [obligatory]       | SBSM (0); GCS (1); TFS (2); TIN (3) <br />[string OR (integer)]        | Sets the terrain model type for the output IFC file: GCS=GeometricCurveSet; SBSM=ShellBasesSurfaceModel; TFS=TriangulatedFaceSet |
 | geoElement [optional]             | true; false                                                   | Setting, that decides whether the output IFC file should contain an IfcGeographicElement of the terrain or not |
 |**Filtering**                      |-                                                              | Filter settings to reduce point/polycount 
 | xExtend [optional]                | 0.0  +inf   | Extend to crop data in x-direction relative to origin (custom origin must be set). 0.0/inf -> no cropping |

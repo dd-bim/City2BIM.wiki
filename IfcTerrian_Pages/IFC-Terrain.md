@@ -30,4 +30,5 @@ The [developer documentation](IFCTerrain-Developer-Documentation) provides impor
 - [Serilog](https://serilog.net/) (Logging)
 - [RestSharp](https://restsharp.dev/) (REST API querys)
 - [Triangle.NET](https://github.com/specklesystems/Triangle.NET) (Delaunay triangulations)
+- [GDAL](https://www.nuget.org/packages/GDAL/3.12.1) (GeoTiff reading)
 

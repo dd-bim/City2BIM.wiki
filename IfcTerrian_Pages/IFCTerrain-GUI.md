@@ -121,8 +121,6 @@ Then **select** the *layer* in which the *break lines* are stored.
 ![Grid import](Resources/IFCTerrain/IFCTerrain_GRID.PNG)
 
 - **Open** the grid file (you may have to distinguish between: *.xyz and *.txt when opening)
-- Furthermore, a **bounding box** can be set by ticking the field, 
-entering the corresponding values (unit: metre)
 
 
 ### <a name="grafbat"/> **Grafbat (GEOgraf)**
@@ -176,6 +174,10 @@ Input the follwoing information:
 
 - <u>Custom query</u>: you can input your custom query string here! 
 And enable another string to query the breakline data! 
+
+### <a name="geotiff"/> **GeoTiff**
+
+TIFF file, specifically an georeferenced elevation grid consisting of pixels with a regular size.
 
 ## <a name="filter"/> **Filter settings**
 
